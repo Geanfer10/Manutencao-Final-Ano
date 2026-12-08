@@ -1,5 +1,5 @@
 {
- "atualizado": "08/12/2026 08:54",
+ "atualizado": "08/12/2026 09:44",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -10,6 +10,8 @@
      "id": "13568408830",
      "nome": "Mespack E",
      "departamento": "Mecânica",
+     "impacto": "Alto Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568486845",
@@ -20,6 +22,8 @@
        "executantes": [
         "Weder-Marivarley"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -27,8 +31,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568486847",
@@ -39,6 +42,8 @@
        "executantes": [
         "Weder-Marivarley"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -46,8 +51,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568486848",
@@ -58,6 +62,8 @@
        "executantes": [
         "Weder-Marivarley"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -65,8 +71,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568486849",
@@ -77,6 +82,8 @@
        "executantes": [
         "Weder-Marivarley"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -84,8 +91,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568486850",
@@ -96,6 +102,8 @@
        "executantes": [
         "Weder-Marivarley"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -103,8 +111,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568554690",
@@ -115,6 +122,8 @@
        "executantes": [
         "Weder-Marivarley"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:46",
@@ -122,8 +131,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568475006",
@@ -134,6 +142,8 @@
        "executantes": [
         "Weder-Marivarley"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:46",
@@ -141,8 +151,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568489975",
@@ -154,6 +163,8 @@
         "Weder",
         "Weder-Marivarley"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:46",
@@ -161,17 +172,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Alto Impacto"
+     ]
     },
     {
      "id": "13568401137",
      "nome": "Mespack F",
      "departamento": "Mecânica",
+     "impacto": "Alto Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568486851",
@@ -182,6 +192,8 @@
        "executantes": [
         "Gian-Jose Bedeu"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -189,8 +201,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568486896",
@@ -201,6 +212,8 @@
        "executantes": [
         "Gian-Jose Bedeu"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -208,8 +221,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568486897",
@@ -220,6 +232,8 @@
        "executantes": [
         "Gian-Jose Bedeu"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -227,8 +241,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568486898",
@@ -239,6 +252,8 @@
        "executantes": [
         "Gian-Jose Bedeu"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -246,8 +261,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568486899",
@@ -258,6 +272,8 @@
        "executantes": [
         "Gian-Jose Bedeu"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -265,8 +281,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568471313",
@@ -277,6 +292,8 @@
        "executantes": [
         "Gian-Jose Bedeu"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:48",
@@ -284,8 +301,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568471298",
@@ -296,6 +312,8 @@
        "executantes": [
         "Gian-Jose Bedeu"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:48",
@@ -303,8 +321,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568471321",
@@ -315,6 +332,8 @@
        "executantes": [
         "Gian-Jose Bedeu"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:48",
@@ -322,17 +341,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Alto Impacto"
+     ]
     },
     {
      "id": "13568411371",
      "nome": "Formadora de caixa Atomatados",
      "departamento": "Mecânica",
+     "impacto": "Baixo Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568428120",
@@ -343,6 +361,8 @@
        "executantes": [
         "Edmar-Anderson"
        ],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:38",
@@ -350,17 +370,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Baixo Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Baixo Impacto"
+     ]
     },
     {
      "id": "13568401438",
      "nome": "Armadora de caixa Atomatados",
      "departamento": "Mecânica",
+     "impacto": "Baixo Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568429059",
@@ -371,6 +390,8 @@
        "executantes": [
         "Edmar-Anderson"
        ],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:38",
@@ -378,17 +399,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Baixo Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Baixo Impacto"
+     ]
     },
     {
      "id": "13568425958",
      "nome": "Esteiras de transporte de caixa e sachê Atomatados",
      "departamento": "Mecânica",
+     "impacto": "Alto Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568486900",
@@ -399,6 +419,8 @@
        "executantes": [
         "Edmar-Anderson"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -406,8 +428,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568486902",
@@ -418,6 +439,8 @@
        "executantes": [
         "Edmar-Anderson"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -425,8 +448,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568486903",
@@ -437,6 +459,8 @@
        "executantes": [
         "Edmar-Anderson"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -444,8 +468,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568486904",
@@ -456,6 +479,8 @@
        "executantes": [
         "Edmar-Anderson"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -463,12 +488,9 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Alto Impacto"
+     ]
     }
    ]
   },
@@ -480,6 +502,8 @@
      "id": "13568411369",
      "nome": "Mespack R1",
      "departamento": "Mecânica",
+     "impacto": "Alto Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568482585",
@@ -490,6 +514,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -497,8 +523,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482586",
@@ -509,6 +534,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -516,8 +543,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482587",
@@ -528,6 +554,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -535,8 +563,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482588",
@@ -547,6 +574,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -554,8 +583,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482589",
@@ -566,6 +594,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -573,8 +603,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482591",
@@ -585,6 +614,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -592,8 +623,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482592",
@@ -604,6 +634,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -611,17 +643,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Alto Impacto"
+     ]
     },
     {
      "id": "13568408809",
      "nome": "Mespack R2",
      "departamento": "Mecânica",
+     "impacto": "Alto Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568482594",
@@ -632,6 +663,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -639,8 +672,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482595",
@@ -651,6 +683,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -658,8 +692,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482596",
@@ -670,6 +703,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -677,8 +712,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482725",
@@ -689,6 +723,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -696,8 +732,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482726",
@@ -708,6 +743,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -715,8 +752,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482727",
@@ -727,6 +763,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -734,8 +772,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       },
       {
        "id": "13568482728",
@@ -746,6 +783,8 @@
        "executantes": [
         "Elizeu- Jose Romulo"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -753,17 +792,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Alto Impacto"
+     ]
     },
     {
      "id": "13568426002",
      "nome": "Formadora de caixa Vegetais",
      "departamento": "Mecânica",
+     "impacto": "Baixo Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568420410",
@@ -774,6 +812,8 @@
        "executantes": [
         "Lucimar-Levi"
        ],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -781,17 +821,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Baixo Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Baixo Impacto"
+     ]
     },
     {
      "id": "13568435988",
      "nome": "Armadora de caixa Vegetais",
      "departamento": "Mecânica",
+     "impacto": "Baixo Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568420606",
@@ -802,6 +841,8 @@
        "executantes": [
         "Lucimar-Levi"
        ],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -809,17 +850,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Baixo Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Baixo Impacto"
+     ]
     },
     {
      "id": "13568411486",
      "nome": "Carro transfer de bandeja",
      "departamento": "Mecânica",
+     "impacto": "Crítico",
+     "unico": false,
      "atividades": [
       {
        "id": "13568479742",
@@ -830,6 +870,8 @@
        "executantes": [
         "Jose romulo- Jose Rafel"
        ],
+       "departamento": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -837,8 +879,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Crítico"
+       ]
       },
       {
        "id": "13568479744",
@@ -849,6 +890,8 @@
        "executantes": [
         "Jose romulo- Jose Rafel"
        ],
+       "departamento": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -856,8 +899,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Crítico"
+       ]
       },
       {
        "id": "13568479746",
@@ -868,6 +910,8 @@
        "executantes": [
         "Jose romulo- Jose Rafel"
        ],
+       "departamento": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -875,8 +919,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Crítico"
+       ]
       },
       {
        "id": "13568479747",
@@ -887,6 +930,8 @@
        "executantes": [
         "Jose romulo- Jose Rafel"
        ],
+       "departamento": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -894,17 +939,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Crítico"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Crítico"
+     ]
     },
     {
      "id": "13568411370",
      "nome": "Correntes transferidoras de bandeja",
      "departamento": "Mecânica",
+     "impacto": "Crítico",
+     "unico": false,
      "atividades": [
       {
        "id": "13568479748",
@@ -915,6 +959,8 @@
        "executantes": [
         "Equipe Geral"
        ],
+       "departamento": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -922,8 +968,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Crítico"
+       ]
       },
       {
        "id": "13568479749",
@@ -934,6 +979,8 @@
        "executantes": [
         "Equipe Geral"
        ],
+       "departamento": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -941,8 +988,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Crítico"
+       ]
       },
       {
        "id": "13568479822",
@@ -953,6 +999,8 @@
        "executantes": [
         "Equipe Geral"
        ],
+       "departamento": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -960,8 +1008,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Crítico"
+       ]
       },
       {
        "id": "13568479824",
@@ -972,6 +1019,8 @@
        "executantes": [
         "Equipe Geral"
        ],
+       "departamento": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -979,8 +1028,7 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Crítico"
+       ]
       },
       {
        "id": "13568479826",
@@ -991,6 +1039,8 @@
        "executantes": [
         "Equipe Geral"
        ],
+       "departamento": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -998,39 +1048,90 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Crítico"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Crítico"
+     ]
     },
     {
      "id": "13568600270",
      "nome": "Troca dos modulos da esteira sainda fechadora de caixa",
      "departamento": "Mecânica",
-     "unico": true,
+     "impacto": "Baixo Impacto",
+     "unico": false,
      "atividades": [
       {
-       "id": "13568600270",
-       "nome": "Troca dos modulos da esteira sainda fechadora de caixa",
+       "id": "13740192140",
+       "nome": "Troca modulos da esteira",
        "status": "Programada",
        "data": "",
        "os": "",
        "executantes": [],
        "departamento": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
-         "quando": "2026-11-17 09:59",
+         "quando": "2026-12-08 08:56",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Baixo Impacto"
+       ]
+      },
+      {
+       "id": "13740163745",
+       "nome": "Verificar engrenagem",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-08 08:56",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13740192382",
+       "nome": "Verificar rolamentos",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-08 08:56",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13740192301",
+       "nome": "Verificar MotorRedutor",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-08 08:56",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
       }
-     ],
-     "impacto": "Baixo Impacto"
+     ]
     }
    ]
   },
@@ -1042,6 +1143,8 @@
      "id": "13568425916",
      "nome": "Enchedeira 60L2",
      "departamento": "Mecânica",
+     "impacto": "Alto Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568420937",
@@ -1052,6 +1155,8 @@
        "executantes": [
         "Jose dos Santos"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -1059,17 +1164,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Alto Impacto"
+     ]
     },
     {
      "id": "13568435823",
      "nome": "Recravadeira 60L1",
      "departamento": "Mecânica",
+     "impacto": "Alto Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568449205",
@@ -1080,6 +1184,8 @@
        "executantes": [
         "Luiz Gonzaga"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -1087,12 +1193,9 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Alto Impacto"
+     ]
     },
     {
      "id": "13740033674",
@@ -1133,6 +1236,8 @@
      "id": "13568425549",
      "nome": "Esteirão de milho",
      "departamento": "Mecânica",
+     "impacto": "Crítico",
+     "unico": false,
      "atividades": [
       {
        "id": "13568449696",
@@ -1143,6 +1248,8 @@
        "executantes": [
         "Marcelo- montagem"
        ],
+       "departamento": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -1150,17 +1257,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Crítico"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Crítico"
+     ]
     },
     {
      "id": "13568408810",
      "nome": "Cabeçotes",
      "departamento": "Mecânica",
+     "impacto": "Baixo Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568418711",
@@ -1171,6 +1277,8 @@
        "executantes": [
         "Dones"
        ],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -1178,17 +1286,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Baixo Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Baixo Impacto"
+     ]
     },
     {
      "id": "13568401439",
      "nome": "Esteiras de abastecimento",
      "departamento": "Mecânica",
+     "impacto": "Alto Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568421122",
@@ -1199,6 +1306,8 @@
        "executantes": [
         "Marcelo-montagem"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -1206,17 +1315,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Alto Impacto"
+     ]
     },
     {
      "id": "13568436305",
      "nome": "Bombas BL do flotador",
      "departamento": "Mecânica",
+     "impacto": "Alto Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568449204",
@@ -1227,6 +1335,8 @@
        "executantes": [
         "Welligton"
        ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -1234,17 +1344,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Alto Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Alto Impacto"
+     ]
     },
     {
      "id": "13568425815",
      "nome": "Branqueador",
      "departamento": "Mecânica",
+     "impacto": "Baixo Impacto",
+     "unico": false,
      "atividades": [
       {
        "id": "13568420826",
@@ -1255,6 +1364,8 @@
        "executantes": [
         "Montagem-terceiro"
        ],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -1262,12 +1373,9 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Baixo Impacto"
+       ]
       }
-     ],
-     "unico": false,
-     "impacto": "Baixo Impacto"
+     ]
     }
    ]
   },
@@ -1279,6 +1387,7 @@
      "id": "13569811289",
      "nome": "Construção de parede encaixotamento atomatados",
      "departamento": "Const.Civil",
+     "impacto": "Baixo Impacto",
      "unico": true,
      "atividades": [
       {
@@ -1293,6 +1402,7 @@
         "Hudson"
        ],
        "departamento": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-11-17 11:40",
@@ -1300,16 +1410,15 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Baixo Impacto"
+       ]
       }
-     ],
-     "impacto": "Baixo Impacto"
+     ]
     },
     {
      "id": "13569842732",
      "nome": "pintura setor atomatados",
      "departamento": "Const.Civil",
+     "impacto": "Baixo Impacto",
      "unico": true,
      "atividades": [
       {
@@ -1323,6 +1432,7 @@
         "Odair"
        ],
        "departamento": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-11-17 11:41",
@@ -1330,16 +1440,15 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Baixo Impacto"
+       ]
       }
-     ],
-     "impacto": "Baixo Impacto"
+     ]
     },
     {
      "id": "13569851314",
      "nome": "pintura setor vegetais",
      "departamento": "Const.Civil",
+     "impacto": "Baixo Impacto",
      "unico": true,
      "atividades": [
       {
@@ -1353,6 +1462,7 @@
         "Guilherme"
        ],
        "departamento": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-11-17 11:41",
@@ -1360,16 +1470,15 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Baixo Impacto"
+       ]
       }
-     ],
-     "impacto": "Baixo Impacto"
+     ]
     },
     {
      "id": "13569865174",
      "nome": "construção de caixas de saida de agua no setor do despalhamento",
      "departamento": "Const.Civil",
+     "impacto": "Baixo Impacto",
      "unico": true,
      "atividades": [
       {
@@ -1383,6 +1492,7 @@
         "Leonardo"
        ],
        "departamento": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-11-17 11:41",
@@ -1390,11 +1500,151 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ],
-       "impacto": "Baixo Impacto"
+       ]
       }
-     ],
-     "impacto": "Baixo Impacto"
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Utilidades",
+   "cor": "#cab641",
+   "maquinas": [
+    {
+     "id": "13740334315",
+     "nome": "Retirada de lenha em sobradinho",
+     "departamento": "Utilidades",
+     "impacto": "Baixo Impacto",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13740325168",
+       "nome": "Buscar lenha",
+       "status": "Programada",
+       "data": "2026-12-22",
+       "os": "",
+       "executantes": [
+        "Equipe Geral"
+       ],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-08 09:20",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13740330837",
+     "nome": "Caldeiras",
+     "departamento": "Utilidades",
+     "impacto": "Alto Impacto",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13740312345",
+       "nome": "Limpeza caldeira secamaq",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [
+        "Equipe Geral"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-08 09:20",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13740312430",
+       "nome": "Limpeza caldeira H-Bremmer",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [
+        "Equipe Geral"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-08 09:21",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13740325949",
+     "nome": "Caixa de água de 1 Milhão",
+     "departamento": "Utilidades",
+     "impacto": "Alto Impacto",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13740353346",
+       "nome": "Limpeza",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [
+        "Equipe Geral"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-08 09:21",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13740342404",
+     "nome": "Serviço terceirizado",
+     "departamento": "Utilidades",
+     "impacto": "Alto Impacto",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13740353923",
+       "nome": "Limpeza de caixa d'agua potavel-Industrial-Clarificada",
+       "status": "Programada",
+       "data": "2026-12-30",
+       "os": "",
+       "executantes": [
+        "Tercerizado"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-08 09:22",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
     }
    ]
   }
