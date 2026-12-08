@@ -1,5 +1,5 @@
 {
- "atualizado": "08/12/2026 09:45",
+ "atualizado": "08/12/2026 09:54",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1369,6 +1369,33 @@
        "historico": [
         {
          "quando": "2026-11-17 09:39",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13740579993",
+     "nome": "Preventiva dos Motores",
+     "departamento": "Elétrica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13740579993",
+       "nome": "Preventiva dos Motores",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-08 09:54",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
