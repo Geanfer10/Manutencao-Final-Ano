@@ -1382,11 +1382,29 @@
      "nome": "Preventiva dos Motores",
      "departamento": "Elétrica",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13740579993",
-       "nome": "Preventiva dos Motores",
+       "id": "13740580695",
+       "nome": "Revisão dos motores da desgranadeiras",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-08 09:54",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13740599352",
+       "nome": "Revisão dos motores da despalhadeiras",
        "status": "Programada",
        "data": "",
        "os": "",
