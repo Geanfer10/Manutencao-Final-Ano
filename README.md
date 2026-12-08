@@ -11,9 +11,11 @@ automaticamente pelo board **Manutenção de Final de Ano 2026** do Monday.com.
    - **Subelemento** = atividade (Status, Data, Nº OS, Executantes)
    - Elemento sem subelementos (ex.: Construção Civil) é tratado como uma atividade única
    - Comentários (atualizações) e mudanças de status viram o **histórico** de cada atividade no painel
-2. O GitHub Actions (`.github/workflows/atualizar_manutencao.yml`) roda a cada 10 minutos, das 06h às 20h,
-   executa `parse_manutencao.py` e grava `data/manutencao.json`.
-3. O `index.html` (GitHub Pages) lê o JSON e se atualiza sozinho a cada 5 minutos.
+2. A cada mudança no board, o Monday avisa (webhook) o Worker do Cloudflare
+   `manutencao-monday-webhook`, que dispara o GitHub Actions (`.github/workflows/atualizar_manutencao.yml`).
+   O workflow executa `parse_manutencao.py` e grava `data/manutencao.json`. Como segurança,
+   ele também roda 1 vez por hora, das 06h às 20h.
+3. O `index.html` (GitHub Pages) confere o JSON a cada 30 segundos. Uma mudança no Monday aparece no painel em cerca de 1 minuto.
 
 ## Modo TV
 

@@ -2,8 +2,10 @@ name: Atualizar dados da manutencao de final de ano (Monday)
 
 on:
   schedule:
-    # A cada 10 minutos, das 06h as 20h (horario UTC = horario de Brasilia + 3)
-    - cron: "*/10 9-23 * * *"
+    # Seguranca: 1 vez por hora, das 06h as 20h (horario UTC = horario de Brasilia + 3).
+    # A atualizacao normal e instantanea: o Monday avisa o Worker do Cloudflare
+    # (manutencao-monday-webhook), que dispara este workflow a cada mudanca no board.
+    - cron: "0 9-23 * * *"
   workflow_dispatch: {}
 
 permissions:
