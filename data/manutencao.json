@@ -1381,7 +1381,7 @@
      "id": "13740579993",
      "nome": "Preventiva dos Motores",
      "departamento": "Elétrica",
-     "impacto": "",
+     "impacto": "Crítico",
      "unico": false,
      "atividades": [
       {
@@ -1392,7 +1392,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-12-08 09:54",
@@ -1410,7 +1410,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-12-08 09:54",
@@ -1428,7 +1428,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-12-08 09:54",
