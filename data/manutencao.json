@@ -1,5 +1,5 @@
 {
- "atualizado": "08/12/2026 09:54",
+ "atualizado": "08/12/2026 09:55",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1405,6 +1405,24 @@
       {
        "id": "13740599352",
        "nome": "Revisão dos motores da despalhadeiras",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-08 09:54",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13740594506",
+       "nome": "Revisão dos motores da bomba BL",
        "status": "Programada",
        "data": "",
        "os": "",
