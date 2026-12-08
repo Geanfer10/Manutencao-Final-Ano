@@ -15,6 +15,12 @@ automaticamente pelo board **Manutenção de Final de Ano 2026** do Monday.com.
    executa `parse_manutencao.py` e grava `data/manutencao.json`.
 3. O `index.html` (GitHub Pages) lê o JSON e se atualiza sozinho a cada 5 minutos.
 
+## Modo TV
+
+Para exibir na TV, abra o painel com `#tv` no final do endereço
+(`https://geanfer10.github.io/Manutencao-Final-Ano/#tv`) e aperte F11.
+O painel é montado em 1920×1080 e se ajusta exatamente à resolução da TV.
+
 ## Arquivos
 
 | Arquivo | Função |

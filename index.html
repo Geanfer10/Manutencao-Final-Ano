@@ -3,420 +3,625 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Manutenção de Final de Ano 2026 · Painel Executivo</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<title>Painel Executivo de Manutenção · Encerramento do Ano 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;500;600;700;800&family=Saira+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --verde:#0B6B3A; --verde2:#14894C; --verde-claro:#E8F5EC; --bg:#F4F7F5; --card:#fff;
-  --txt:#16231B; --mut:#66756B; --borda:#E1E8E3;
+  --fundo:#EEF5F0; --painel:#FFFFFF; --painel2:#FFFFFF; --linha:#D6E6DB; --texto:#16301F; --mut:#5F7466;
+  --verdeGV:#0B6B3A; --verdeGV2:#1E9350; --suave:#F3F8F4; --trilho:#E2EEE6;
+  --azul:#2F8CFF; --ciano:#22C3E6; --verde:#22C55E; --amarelo:#F5B700; --vermelho:#EF4444; --laranja:#F97316; --cinza:#94A3B8; --roxo:#8B5CF6;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--txt);font-size:14px}
-.mono{font-family:'JetBrains Mono',monospace}
-header{background:linear-gradient(120deg,var(--verde),var(--verde2));color:#fff;padding:18px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-header .marca{font-size:11px;letter-spacing:.18em;opacity:.85;font-weight:600}
-header h1{font-size:22px;font-weight:800;margin-top:2px}
-header .sub{font-size:13px;opacity:.9;margin-top:2px}
-header .dir{text-align:right;font-size:12px;opacity:.95;line-height:1.5}
-header .dir b{font-family:'JetBrains Mono',monospace;font-size:13px}
-header a{color:#fff}
-main{padding:20px 28px 40px;max-width:1500px;margin:0 auto}
-.kpis{display:grid;grid-template-columns:1.6fr repeat(5,1fr);gap:12px}
-.kpi{background:var(--card);border:1px solid var(--borda);border-radius:12px;padding:14px 16px;cursor:pointer;transition:.15s;position:relative;overflow:hidden}
-.kpi:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.06)}
-.kpi.ativo{outline:2px solid var(--verde)}
-.kpi .rot{font-size:11px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
-.kpi .val{font-family:'JetBrains Mono',monospace;font-size:30px;font-weight:700;margin-top:4px}
-.kpi .bar{position:absolute;left:0;top:0;bottom:0;width:4px}
-.kpi.avanco{cursor:default}
-.kpi.avanco:hover{transform:none;box-shadow:none}
-.kpi.avanco .val{font-size:36px;color:var(--verde)}
-.prog{height:10px;background:#E4ECE6;border-radius:6px;overflow:hidden;margin-top:8px;display:flex}
-.prog span{display:block;height:100%}
-.prog.fino{height:6px;margin-top:0}
-.leg{display:flex;gap:10px;margin-top:6px;font-size:11px;color:var(--mut);flex-wrap:wrap}
-.secao{margin-top:18px}
-.secao>h2{font-size:15px;font-weight:800;margin-bottom:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.secao>h2 small{font-weight:500;color:var(--mut);font-size:12px}
-.bloco{background:var(--card);border:1px solid var(--borda);border-radius:12px;padding:16px}
-/* linhas */
-.linhas{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
-.linha{background:var(--card);border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;transition:.15s;border-top:4px solid var(--c)}
-.linha:hover{box-shadow:0 4px 14px rgba(0,0,0,.06);transform:translateY(-1px)}
-.linha.sel{outline:2px solid var(--c)}
-.linha .ln{font-weight:800;font-size:13px;display:flex;justify-content:space-between;align-items:center}
-.linha .lp{font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:700;color:var(--c)}
-.linha .lm{font-size:11px;color:var(--mut);margin-top:6px}
-.linha .lm b{font-family:'JetBrains Mono',monospace;color:var(--txt)}
-.linha .alerta{font-size:11px;color:#C62839;font-weight:700;margin-top:4px}
-/* dias */
-.dias{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
-.dia{flex:1;min-width:54px;border:1px solid var(--borda);border-radius:10px;padding:8px 4px 6px;text-align:center;cursor:pointer;transition:.15s;background:#FAFCFB}
-.dia:hover{border-color:var(--verde2)}
-.dia.hoje{border:2px solid var(--verde)}
-.dia.sel{background:var(--verde);color:#fff;border-color:var(--verde)}
-.dia .dsem{font-size:10px;text-transform:uppercase;color:var(--mut);font-weight:600}
-.dia.sel .dsem{color:#D4EEDD}
-.dia .dnum{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:15px}
-.dia .pilha{height:40px;display:flex;flex-direction:column-reverse;margin:6px auto 4px;width:16px;border-radius:3px;overflow:hidden;background:#EEF2EF}
-.dia .qtd{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700}
-.semdata{display:flex;align-items:center;gap:12px;color:var(--mut);font-size:13px}
-.semdata b{font-family:'JetBrains Mono',monospace;color:var(--txt);font-size:18px}
-/* filtros */
-.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
-.filtros input,.filtros select{border:1px solid var(--borda);border-radius:8px;padding:8px 10px;font:inherit;background:#fff}
-.filtros input{min-width:260px}
-.chipf{background:var(--verde-claro);color:var(--verde);border-radius:20px;padding:5px 10px;font-size:12px;font-weight:600;cursor:pointer}
-.chipf:hover{background:#D3ECDB}
-.btn-l{border:1px solid var(--borda);background:#fff;border-radius:8px;padding:8px 10px;font:inherit;font-size:12px;cursor:pointer;color:var(--mut)}
-/* máquinas */
-.grupo-linha{margin-bottom:14px}
-.gl-tit{display:flex;align-items:center;gap:8px;font-weight:800;font-size:14px;color:var(--c);margin:4px 0 8px}
-.gl-tit small{color:var(--mut);font-weight:500;font-size:12px}
-.maq{background:#fff;border:1px solid var(--borda);border-left:4px solid var(--c);border-radius:10px;margin-bottom:8px;overflow:hidden}
-.maq-h{display:grid;grid-template-columns:24px 1fr 220px 120px;gap:12px;align-items:center;padding:12px 14px;cursor:pointer}
-.maq-h:hover{background:#F7FBF8}
-.seta{transition:.2s;color:var(--mut);font-size:12px}
-.maq.aberta .seta{transform:rotate(90deg)}
-.maq.unico .seta{font-size:9px;color:var(--c)}
-.maq-n{font-weight:700}
-.dep{font-size:10px;font-weight:700;padding:2px 7px;border-radius:5px;color:#fff;vertical-align:2px;margin-left:4px}
-.maq-n small{display:block;font-weight:500;color:var(--mut);font-size:11px;margin-top:2px}
-.maq-p{font-size:11px;color:var(--mut)}
-.maq-p .t{display:flex;justify-content:space-between;margin-bottom:4px}
-.maq-p b{font-family:'JetBrains Mono',monospace;color:var(--txt)}
-.maq-s{text-align:right}
-.maq-b{display:none;border-top:1px solid var(--borda)}
-.maq.aberta .maq-b{display:block}
-table{width:100%;border-collapse:collapse}
-th{background:#F7FAF8;text-align:left;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);padding:8px 12px;font-weight:700}
-td{padding:9px 12px;border-top:1px solid #EEF2EF;vertical-align:middle;font-size:13px}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-family:Saira,system-ui,sans-serif;background:linear-gradient(180deg,#E3F1E8 0%,#F4F8F5 260px,#F4F8F5 100%);color:var(--texto);font-size:14px;min-height:100vh}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--verdeGV2);outline-offset:2px}
+.wrap{padding:12px clamp(10px,1.4vw,22px) 0;display:flex;flex-direction:column;gap:12px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:12px;box-shadow:0 2px 8px rgba(11,107,58,.06);padding:14px 16px;position:relative;overflow:hidden}
+.card h2{font-size:17px;font-weight:700;display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.card h2 svg{width:22px;height:22px;flex-shrink:0}
+.card h2 .acao{margin-left:auto;font-size:12px;font-weight:600;background:var(--suave);color:var(--verdeGV);border:1px solid var(--linha);border-radius:6px;padding:4px 10px;cursor:pointer}
+.card h2 .acao:hover{border-color:var(--verdeGV2)}
+
+/* ---------- cabeçalho ---------- */
+header{position:relative;height:160px;color:#fff;background:linear-gradient(100deg,#0B6B3A 0%,#14894C 45%,#3DB36B 100%);overflow:hidden;display:flex;align-items:center;padding:0 clamp(14px,2vw,30px);gap:24px}
+.skyline{position:absolute;right:0;bottom:0;height:100%;width:62%;pointer-events:none}
+header .logo{display:flex;align-items:center;gap:14px;position:relative;z-index:1}
+header .logo svg{width:86px;height:86px}
+header .logo b{display:block;font-size:44px;font-weight:800;line-height:.9;letter-spacing:.01em}
+header .logo span{font-size:19px;font-weight:500}
+header .sep{width:3px;height:96px;background:#BFF2D2;border-radius:2px;position:relative;z-index:1}
+header .tit{position:relative;z-index:1}
+header h1{font-size:clamp(22px,2.6vw,38px);font-weight:700;line-height:1.05}
+header h1 em{display:block;font-style:normal;color:#C9F7D9;font-size:.9em}
+header .lema{font-style:italic;font-size:clamp(14px,1.5vw,22px);margin-top:6px;color:#EFFFF4}
+.atual{margin-left:auto;position:relative;z-index:1;color:var(--texto);background:rgba(255,255,255,.95);border:1px solid #CFE8D7;border-radius:10px;padding:10px 16px;display:flex;gap:12px;align-items:flex-start}
+.atual svg{width:28px;height:28px;color:var(--verdeGV)}
+.atual small{display:block;font-size:13px;color:var(--mut)}
+.atual b{font-size:16px}
+.atual .ok{display:flex;align-items:center;gap:6px;font-size:13px;margin-top:4px}
+.atual .ok i{width:9px;height:9px;border-radius:50%;background:var(--verde);box-shadow:0 0 8px var(--verde)}
+
+/* ---------- filtros ---------- */
+.filtros{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) auto;gap:12px}
+.filtro{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--linha);border-radius:12px;box-shadow:0 2px 8px rgba(11,107,58,.06);padding:8px 14px}
+.filtro svg{width:28px;height:28px;color:var(--verdeGV);flex-shrink:0}
+.filtro label{display:block;font-weight:600;font-size:14px}
+.filtro select{width:100%;background:var(--suave);border:1px solid var(--linha);border-radius:6px;padding:3px 8px;margin-top:2px;font-size:13px;cursor:pointer}
+.demo{background:#fff;border:1px dashed var(--mut);border-radius:10px;color:var(--mut);padding:0 14px;cursor:pointer;font-size:12px}
+
+/* ---------- KPIs ---------- */
+.kpis{display:grid;grid-template-columns:1.25fr 1.1fr 1fr 1.1fr 1.1fr;gap:12px}
+.kpi{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:start;cursor:pointer;transition:border-color .15s}
+.kpi:hover{border-color:#9FD3B2}
+.kpi.sel{border-color:var(--c)}
+.kpi .ic{width:44px;height:44px;grid-row:1/3;display:grid;place-items:center}
+.kpi .ic svg{width:44px;height:44px}
+.kpi .rot{font-size:18px;font-weight:600}
+.kpi .val{font-size:clamp(30px,3.2vw,46px);font-weight:700;line-height:1;display:flex;align-items:baseline;gap:10px}
+.kpi .val small{font-size:20px;font-weight:600;color:var(--c)}
+.kpi .barra{grid-column:1/-1;height:9px;border-radius:5px;background:var(--trilho);margin-top:12px;overflow:hidden}
+.kpi .barra i{display:block;height:100%;border-radius:5px;background:var(--c)}
+.kpi .pe{grid-column:1/-1;display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-top:4px}
+.kpi.verde{background:linear-gradient(135deg,#E6F6EC,#fff 70%);border-color:#BFE3CC}
+.kpi.vermelho{background:linear-gradient(135deg,#FDECEC,#fff 70%);border-color:#F5C6C6}
+.kpi .selo{display:inline-flex;align-items:center;gap:6px;background:var(--selo,#16A34A);color:#fff;font-weight:700;border-radius:20px;padding:4px 14px;margin-top:10px;font-size:15px}
+.kpi.prev{cursor:default}
+
+/* ---------- grade ---------- */
+.g1{display:grid;grid-template-columns:1.25fr 1fr 1.35fr;gap:12px}
+.g2{display:grid;grid-template-columns:1.15fr 1.05fr 0.95fr 0.55fr;gap:12px}
+.graf{height:210px;position:relative}
+.dep{display:grid;grid-template-columns:170px 1fr;gap:14px;align-items:center}
+.dep .graf{height:180px}
+.leg{display:flex;flex-direction:column;gap:9px}
+.leg div{display:grid;grid-template-columns:14px 1fr auto;gap:8px;align-items:center;font-size:14px;cursor:pointer}
+.leg i{width:14px;height:14px;border-radius:50%}
+.leg b{font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;font-weight:600;background:#E6F2EA;color:#16301F;padding:7px 8px;white-space:nowrap}
+td{padding:6px 8px;line-height:1.25;border-top:1px solid #E6EEE8;vertical-align:middle}
 tbody tr{cursor:pointer}
-tbody tr:hover{background:#F7FBF8}
-.vazio-c{color:#B5C0B9;font-size:12px}
-.st{font-size:11px;font-weight:700;padding:4px 9px;border-radius:20px;color:#fff;white-space:nowrap;display:inline-block}
-.pes{display:inline-block;background:#EEF3F0;border-radius:12px;padding:2px 8px;font-size:11px;margin:1px 2px 1px 0;font-weight:600;cursor:pointer}
-.pes:hover{background:var(--verde);color:#fff}
-.vazio{text-align:center;color:var(--mut);padding:30px}
-/* drawer */
-.fundo{position:fixed;inset:0;background:rgba(10,20,14,.45);opacity:0;pointer-events:none;transition:.2s;z-index:10}
-.fundo.on{opacity:1;pointer-events:auto}
-.drawer{position:fixed;top:0;right:0;height:100%;width:min(540px,100%);background:#fff;z-index:11;transform:translateX(100%);transition:.25s;display:flex;flex-direction:column;box-shadow:-10px 0 30px rgba(0,0,0,.15)}
-.drawer.on{transform:none}
-.dh{padding:18px 20px;border-bottom:1px solid var(--borda);display:flex;gap:12px;align-items:flex-start}
-.dh h3{font-size:17px;font-weight:800}
-.dh .x{margin-left:auto;border:none;background:#F0F5F1;width:32px;height:32px;border-radius:8px;font-size:18px;cursor:pointer;flex-shrink:0}
-.db{padding:16px 20px;overflow-y:auto;flex:1}
-.sub-at{font-size:12px;color:var(--mut)}
-.grid-info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
-.grid-info div{background:#F6F9F7;border-radius:8px;padding:8px 10px}
-.grid-info span{display:block;font-size:10px;text-transform:uppercase;color:var(--mut);font-weight:700;letter-spacing:.05em}
-.grid-info b{font-size:13px}
-.db h4{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:18px 0 10px}
+tbody tr:hover td{background:#F1F8F3}
+.stt{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.stt i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.risco{display:inline-block;border-radius:10px;padding:1px 10px;font-weight:700;font-size:12px;background:var(--c);color:#fff}
+.mini{height:8px;border-radius:4px;background:var(--trilho);overflow:hidden;min-width:70px}
+.mini i{display:block;height:100%;background:var(--verde);border-radius:4px}
+.crit{background:linear-gradient(135deg,#FDECEC,#fff 60%);border-color:#F5C6C6}
+.crit h2{color:#C62828}
+.crit th{background:#FBE1E1}
+.tag-crit{display:inline-block;font-size:10px;font-weight:700;color:#fff;background:#DC2626;border-radius:4px;padding:0 5px;vertical-align:1px}
+.vazio{color:var(--mut);font-size:13px;padding:14px 4px}
+.dest{display:flex;flex-direction:column;gap:10px}
+.dest div{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;font-size:14px;line-height:1.35}
+.dest svg{width:22px;height:22px}
+.slogan{position:relative;display:flex;align-items:center;justify-content:center;text-align:center}
+.slogan p{color:var(--verdeGV);font-size:clamp(20px,1.8vw,28px);font-weight:800;font-style:italic;line-height:1.1;transform:rotate(-5deg)}
+.slogan p em{display:block;color:var(--verdeGV2);font-size:1.15em}
+.slogan svg{position:absolute;bottom:22%;left:12%;width:76%}
+footer{margin-top:12px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:18px;color:#fff;background:linear-gradient(100deg,#0B6B3A,#1E9350);padding:14px clamp(14px,2vw,30px);font-size:15px}
+footer div{display:flex;align-items:center;gap:12px}
+footer svg{width:30px;height:30px;color:#C9F7D9}
+footer div:last-child{justify-content:flex-end}
+
+/* ---------- gaveta de detalhes ---------- */
+.veu{position:fixed;inset:0;background:rgba(10,40,22,.45);backdrop-filter:blur(2px);opacity:0;pointer-events:none;transition:.2s;z-index:20}
+.veu.on{opacity:1;pointer-events:auto}
+.gaveta{position:fixed;top:50%;left:50%;width:min(760px,94vw);max-height:86vh;background:#F7FBF8;border:1px solid var(--linha);border-radius:14px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(10,40,22,.28);z-index:21;transform:translate(-50%,-47%) scale(.97);opacity:0;pointer-events:none;
+  transition:transform .2s,opacity .2s;display:flex;flex-direction:column}
+.gaveta.on{transform:translate(-50%,-50%) scale(1);opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion:reduce){.gaveta{transition:none}}
+@media (max-width:600px){.gaveta{width:96vw;max-height:92vh}}
+.g-top{padding:16px 18px;border-bottom:1px solid var(--linha);border-top:5px solid var(--verdeGV);background:#fff;display:flex;gap:12px;align-items:flex-start}
+.g-top button{border:1px solid var(--linha);background:var(--suave);width:34px;height:34px;border-radius:6px;cursor:pointer;font-size:18px;flex-shrink:0}
+.g-top .fechar{margin-left:auto}
+.g-top small{color:var(--mut);font-size:13px}
+.g-top h3{font-size:21px;font-weight:700;line-height:1.15}
+.g-corpo{padding:16px 18px 30px;overflow-y:auto;flex:1}
+.g-corpo h4{font-size:15px;font-weight:700;margin:18px 0 8px;color:var(--verdeGV)}
+.g-corpo h4:first-child{margin-top:0}
+.dados{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dados div{background:#fff;border:1px solid var(--linha);border-radius:8px;padding:8px 12px}
+.dados span{display:block;font-size:12px;color:var(--mut)}
+.dados .risco{display:inline-block;color:#fff;font-size:12px;margin-top:2px}
+.pes{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--linha);border-radius:20px;padding:4px 12px 4px 4px;margin:0 6px 6px 0;cursor:pointer;font-weight:600}
+.pes i{width:26px;height:26px;border-radius:50%;color:#fff;background:var(--verdeGV2);font-style:normal;font-size:11px;display:grid;place-items:center}
+.pes:hover{border-color:var(--verdeGV2)}
 .tl{position:relative;padding-left:22px}
-.tl:before{content:"";position:absolute;left:7px;top:4px;bottom:4px;width:2px;background:#E1E8E3}
+.tl:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--linha)}
 .ev{position:relative;margin-bottom:14px}
-.ev .pt{position:absolute;left:-20px;top:3px;width:12px;height:12px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 2px #E1E8E3}
-.ev .qd{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--mut)}
-.ev .tx{margin-top:2px;line-height:1.45}
-.ev .ref{font-size:11px;color:var(--verde);font-weight:600;cursor:pointer;margin-top:2px}
-.dia-sep{font-size:11px;font-weight:800;color:var(--verde);margin:14px 0 8px;text-transform:uppercase;letter-spacing:.05em}
-.mini{border:1px solid var(--borda);border-radius:8px;padding:8px 10px;margin-bottom:6px;cursor:pointer;display:flex;gap:8px;align-items:center}
-.mini:hover{border-color:var(--verde2)}
-.av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:15px;flex-shrink:0}
-.link-m{display:inline-block;margin-top:14px;font-size:12px;color:var(--verde);font-weight:700;text-decoration:none}
-.link-m:hover{text-decoration:underline}
-.dica{font-size:12px;color:var(--mut);background:#F6F9F7;border-radius:8px;padding:10px 12px;line-height:1.5}
-@media(max-width:1100px){.kpis{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:700px){main,header{padding-left:14px;padding-right:14px}.kpis{grid-template-columns:1fr 1fr}.maq-h{grid-template-columns:20px 1fr 90px}.maq-p{display:none}.col-m{display:none}}
+.ev:before{content:"";position:absolute;left:-21px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px #F7FBF8}
+.ev .q{font-size:12px;color:var(--mut)}
+.ev .lk{background:none;border:none;color:var(--verdeGV);cursor:pointer;font-size:13px;font-weight:600;padding:0}
+.fbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px;background:#fff;border:1px solid var(--linha);border-radius:10px;padding:10px}
+.fl span{display:block;font-size:12px;color:var(--mut);margin-bottom:2px}
+.fl select,.fl input{width:100%;border:1px solid var(--linha);background:var(--suave);border-radius:6px;padding:5px 8px;font-size:13px}
+.fbusca{grid-column:1/-1}
+.limpar{grid-column:1/-1;justify-self:end;background:none;border:none;color:var(--verdeGV);font-weight:600;font-size:13px;cursor:pointer}
+.maq-c{border:1px solid var(--linha);border-radius:8px;background:#fff;margin-bottom:6px;overflow:hidden}
+.maq-h{width:100%;display:grid;grid-template-columns:16px 1fr auto;gap:8px;align-items:center;padding:10px 12px;background:none;border:none;cursor:pointer;text-align:left}
+.maq-h:hover{background:var(--suave)}
+.maq-h .seta{transition:transform .15s;color:var(--mut);font-size:18px;line-height:1}
+.maq-c.aberta .seta{transform:rotate(90deg)}
+.maq-h .mn{font-weight:600}
+.maq-h .mc{font-size:12px;color:var(--mut)}
+.maq-l{display:none;padding:0 8px 6px}
+.maq-c.aberta .maq-l{display:block}
+@media (max-width:600px){.fbar{grid-template-columns:1fr 1fr}}
+.grupo-t{font-weight:700;margin:16px 0 6px;color:var(--c,#fff)}
+.maq-t{font-size:13px;color:var(--mut);margin:10px 0 4px}
+.lin{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:8px 10px;border:1px solid var(--linha);border-radius:8px;margin-bottom:5px;cursor:pointer;background:#fff;width:100%;text-align:left}
+.lin:hover{border-color:var(--verdeGV2)}
+.lin small{display:block;color:var(--mut);font-size:12px}
+.nota{font-size:13px;color:var(--mut);background:#fff;border:1px solid var(--linha);border-radius:8px;padding:10px 12px;margin-top:8px}
+.ir{display:inline-block;margin-top:14px;color:var(--verdeGV);font-weight:700}
+
+@media (max-width:1250px){
+  .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .g1,.g2{grid-template-columns:1fr 1fr}
+  .slogan{display:none}
+}
+@media (max-width:760px){
+  header{height:auto;flex-wrap:wrap;padding:16px;gap:12px}
+  header .sep,.skyline{display:none}
+  header .logo svg{width:56px;height:56px}
+  header .logo b{font-size:30px}
+  .atual{margin-left:0;width:100%}
+  .filtros{grid-template-columns:1fr 1fr}
+  .demo{grid-column:1/-1;padding:10px}
+  .kpis{grid-template-columns:1fr 1fr}
+  .kpis .kpi:first-child{grid-column:1/-1}
+  .g1,.g2{grid-template-columns:1fr}
+  .dep{grid-template-columns:140px 1fr}
+  .tabw{overflow-x:auto}
+  footer{grid-template-columns:1fr;text-align:left}
+  footer div:last-child{justify-content:flex-start}
+  .tabw table{min-width:560px}
+}
+@media (max-width:480px){
+  .kpis{grid-template-columns:1fr}
+  .dep{grid-template-columns:1fr}
+}
+
+/* ---------- modo TV: tela fixa 1920x1080 escalada para caber exatamente na TV ---------- */
+html.tvroot{overflow:hidden;height:100%}
+html.tvroot body.tv{overflow:hidden;height:1080px;min-height:1080px}
+html.tvroot{background:#0B6B3A}
+body.tv{width:1920px;height:1080px;position:fixed;top:0;left:0;transform-origin:0 0;overflow:hidden;display:flex;flex-direction:column}
+body.tv.ocioso,body.tv.ocioso *{cursor:none!important}
+body.tv header{height:150px;flex:0 0 150px;flex-wrap:nowrap}
+body.tv header .sep,body.tv .skyline{display:block}
+body.tv .wrap{flex:1;min-height:0;display:grid;grid-template-rows:auto auto minmax(0,1fr) minmax(0,1fr);padding-bottom:12px}
+body.tv .filtros{grid-template-columns:repeat(5,minmax(0,1fr)) auto}
+body.tv .demo{display:none}
+body.tv .kpis{grid-template-columns:1.25fr 1.1fr 1fr 1.1fr 1.1fr}
+body.tv .kpis .kpi:first-child{grid-column:auto}
+body.tv .kpi{padding:12px 16px}
+body.tv .g1{grid-template-columns:1.25fr 1fr 1.35fr;min-height:0}
+body.tv .g2{grid-template-columns:1.15fr 1.05fr 0.95fr 0.55fr;min-height:0}
+body.tv .slogan{display:flex}
+body.tv .g1>.card,body.tv .g2>.card{min-height:0;display:flex;flex-direction:column}
+body.tv .graf{flex:1;height:auto;min-height:0}
+body.tv .dep{flex:1;min-height:0;grid-template-columns:200px 1fr}
+body.tv .dep .graf{height:100%}
+body.tv .tabw{flex:1;min-height:0;overflow:hidden}
+body.tv table{table-layout:fixed}
+body.tv td{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.tv footer{margin-top:0;flex:0 0 56px;padding-top:0;padding-bottom:0;grid-template-columns:1fr auto 1fr}
+body.tv footer div:last-child{justify-content:flex-end}
+.btn-tv{position:relative;z-index:1;margin-left:12px;align-self:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:8px;padding:8px 14px;font-weight:600;cursor:pointer;white-space:nowrap}
+.btn-tv:hover{background:rgba(255,255,255,.28)}
+body.tv .btn-tv{opacity:0;transition:opacity .3s}
+body.tv:not(.ocioso) .btn-tv{opacity:1}
+
+/* gráficos desenhados em HTML/CSS (nítidos em qualquer tela e no modo TV) */
+.barras{display:grid;grid-template-columns:36px 1fr;grid-template-rows:1fr auto;gap:0 6px;padding-top:6px}
+.barras .eixo{grid-row:1;display:flex;flex-direction:column;justify-content:space-between;font-size:11px;color:var(--mut);text-align:right;margin:-7px 0}
+.barras .area{grid-row:1;grid-column:2;position:relative;display:flex;align-items:flex-end;justify-content:space-around;gap:4%;padding:0 3%;border-bottom:1px solid #C9DCCF}
+.barras .grade{position:absolute;left:0;right:0;height:1px;background:#E4EEE7}
+.barras .col{position:relative;flex:1;max-width:70px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;background:none;border:none;cursor:pointer;padding:0}
+.barras .br{display:block;width:100%;border-radius:4px 4px 0 0;min-height:2px;transition:height .4s}
+.barras .vl{font-weight:700;font-size:14px;margin-bottom:3px;color:var(--texto)}
+.barras .col:hover .br{filter:brightness(1.1)}
+.barras .rots{grid-column:2;display:flex;justify-content:space-around;gap:4%;padding:6px 3% 0}
+.barras .rots span{flex:1;max-width:110px;text-align:center;font-size:12px;color:#3E5546;line-height:1.15}
+.rosca{position:relative;height:100%;max-height:180px;aspect-ratio:1;margin:auto;border-radius:50%;display:grid;place-items:center}
+.rosca .miolo{width:64%;height:64%;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.rosca .miolo b{font-size:24px;line-height:1.1}
+.rosca .miolo span{font-size:13px;color:var(--verdeGV2)}
+.dep .graf{display:flex;align-items:center;justify-content:center}
+body.tv .rosca{height:auto;width:100%;max-width:200px;max-height:none}
 </style>
 </head>
 <body>
+
 <header>
-  <div>
-    <div class="marca">GOIÁS VERDE · PCM LUZIÂNIA</div>
-    <h1>Manutenção de Final de Ano 2026</h1>
-    <div class="sub" id="periodo"></div>
+  <svg class="skyline" viewBox="0 0 900 160" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="ceu" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#ffffff" stop-opacity=".12"/></linearGradient>
+      <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#14894C"/><stop offset=".35" stop-color="#14894C" stop-opacity="0"/></linearGradient>
+      <radialGradient id="luz"><stop offset="0" stop-color="#FFD27A"/><stop offset="1" stop-color="#FFD27A" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="900" height="160" fill="url(#ceu)"/>
+    <g fill="#0A5A30" opacity=".55">
+      <rect x="260" y="70" width="70" height="90"/><rect x="335" y="95" width="40" height="65"/>
+      <rect x="390" y="40" width="14" height="120"/><rect x="410" y="55" width="10" height="105"/>
+      <rect x="430" y="85" width="120" height="75"/><path d="M440 85 l15 -18 h40 l15 18z"/>
+      <rect x="560" y="30" width="22" height="130"/><rect x="556" y="26" width="30" height="8"/>
+      <rect x="590" y="60" width="16" height="100"/>
+      <rect x="615" y="75" width="90" height="85"/><rect x="630" y="50" width="12" height="25"/><rect x="660" y="44" width="12" height="31"/>
+      <rect x="715" y="20" width="18" height="140"/><rect x="740" y="45" width="26" height="115"/><rect x="738" y="40" width="30" height="7"/>
+      <rect x="775" y="90" width="125" height="70"/><rect x="800" y="60" width="14" height="30"/><rect x="840" y="35" width="16" height="55"/>
+      <path d="M330 100 h260 v4 h-260z M600 70 h120 v3 h-120z"/>
+    </g>
+    <g fill="#FFC864">
+      <rect x="270" y="80" width="4" height="3"/><rect x="290" y="95" width="4" height="3"/><rect x="310" y="110" width="4" height="3"/><rect x="450" y="100" width="4" height="3"/>
+      <rect x="480" y="115" width="4" height="3"/><rect x="520" y="105" width="4" height="3"/><rect x="630" y="90" width="4" height="3"/><rect x="670" y="105" width="4" height="3"/>
+      <rect x="690" y="88" width="4" height="3"/><rect x="790" y="105" width="4" height="3"/><rect x="830" y="120" width="4" height="3"/><rect x="870" y="100" width="4" height="3"/>
+      <rect x="565" y="60" width="3" height="3"/><rect x="565" y="90" width="3" height="3"/><rect x="720" y="50" width="3" height="3"/><rect x="720" y="80" width="3" height="3"/><rect x="845" y="60" width="3" height="3"/>
+    </g>
+    <circle cx="571" cy="28" r="10" fill="url(#luz)"/><circle cx="724" cy="18" r="10" fill="url(#luz)"/><circle cx="848" cy="33" r="9" fill="url(#luz)"/>
+    <rect width="900" height="160" fill="url(#fade)"/>
+  </svg>
+  <div class="logo">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <path fill="#FFFFFF" d="M50 6l7 1 2 10 7 3 8-6 6 5 5 6-6 8 3 7 10 2 1 7v7l-10 2-3 7 6 8-5 6-6 5-8-6-7 3-2 10-7 1h-7l-2-10-7-3-8 6-6-5-5-6 6-8-3-7-10-2-1-7v-7l10-2 3-7-6-8 5-6 6-5 8 6 7-3 2-10z"/>
+      <circle cx="50" cy="50" r="27" fill="#14894C"/>
+      <path fill="#FFFFFF" d="M66 31a12 12 0 0 0-15 15L31 66a5 5 0 0 0 7 7l20-20a12 12 0 0 0 15-15l-7 7-6-1-1-6z"/>
+    </svg>
+    <div><b>PCM</b><span>Manutenção</span></div>
   </div>
-  <div class="dir">Atualizado em <b id="atualizado"></b><br><a id="lkBoard" target="_blank" rel="noopener">Abrir board no Monday ↗</a></div>
+  <div class="sep"></div>
+  <div class="tit">
+    <h1>Painel Executivo de Manutenção<em>Encerramento do Ano – 2026</em></h1>
+    <div class="lema">Planejar &nbsp;•&nbsp; Executar &nbsp;•&nbsp; Concluir</div>
+  </div>
+  <div class="atual">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M7 13h2M11 13h2M15 13h2M7 17h2M11 17h2"/></svg>
+    <div><small>Última atualização</small><b id="atualizado">—</b><div class="ok"><i></i>Atualizado</div></div>
+  </div>
+  <button class="btn-tv" id="btTV" title="Encaixa o painel na tela da TV (1920×1080)">Modo TV</button>
 </header>
 
-<main>
+<div class="wrap">
+  <div class="filtros">
+    <div class="filtro"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 21V10l5 3V10l5 3V10l5 3V4h4v17z"/></svg><div style="flex:1"><label for="fLocal">Local</label><select id="fLocal"></select></div></div>
+    <div class="filtro"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 3h5v5H3zM10 3h5v5h-5zM17 3h4v5h-4zM3 10h5v5H3zM10 10h5v5h-5zM17 10h4v5h-4zM3 17h5v4H3zM10 17h5v4h-5zM17 17h4v4h-4z"/></svg><div style="flex:1"><label for="fDep">Departamento</label><select id="fDep"></select></div></div>
+    <div class="filtro"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4" fill="currentColor"/><path d="M7 12l3.5 3.5L17 9" stroke="#fff" stroke-width="2.6" fill="none"/></svg><div style="flex:1"><label for="fSt">Status</label><select id="fSt"></select></div></div>
+    <div class="filtro"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L1 21h22zM11 9h2v6h-2zm0 8h2v2h-2z"/></svg><div style="flex:1"><label for="fImp">Impacto</label><select id="fImp"></select></div></div>
+    <div class="filtro"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="7" r="5"/><path d="M2 22c1-6 5-9 10-9s9 3 10 9z"/></svg><div style="flex:1"><label for="fResp">Responsável</label><select id="fResp"></select></div></div>
+    <button class="demo" id="demo" hidden>Ver exemplo com a parada em andamento</button>
+  </div>
+
   <div class="kpis" id="kpis"></div>
 
-  <div class="secao">
-    <h2>Linhas da fábrica <small>clique para filtrar</small></h2>
-    <div class="linhas" id="linhas"></div>
+  <div class="g1">
+    <div class="card"><h2><svg viewBox="0 0 24 24" fill="#1E9350"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="10" y="6" width="4" height="15" rx="1"/><rect x="17" y="9" width="4" height="12" rx="1"/></svg>Por local</h2><div class="graf barras" id="gLocal" role="img" aria-label="Percentual concluído por local"></div></div>
+    <div class="card"><h2><svg viewBox="0 0 24 24" fill="none" stroke="#1E9350" stroke-width="2.4"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Por departamento</h2>
+      <div class="dep"><div class="graf"><div class="rosca" id="gDep" role="img" aria-label="Atividades por departamento"><div class="miolo"><b id="gDepPct">0%</b><span>Geral</span></div></div></div><div class="leg" id="legDep"></div></div></div>
+    <div class="card"><h2><svg viewBox="0 0 24 24" fill="none" stroke="#1E9350" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Cronograma<button class="acao" id="verTodas">Ver detalhes ›</button></h2>
+      <div class="tabw"><table><thead><tr><th style="width:40%">Atividade</th><th style="width:16%">Local</th><th style="width:15%">Depto.</th><th style="width:9%">Data</th><th style="width:20%">Status</th></tr></thead><tbody id="tCron"></tbody></table></div></div>
   </div>
 
-  <div class="secao">
-    <h2>Linha do tempo da parada <small id="tlSub"></small></h2>
-    <div class="bloco" id="timeline"></div>
+  <div class="g2">
+    <div class="card crit"><h2><svg viewBox="0 0 24 24"><path d="M12 2L1 21h22z" fill="#EF4444"/><path d="M12 9v5M12 17v1" stroke="#fff" stroke-width="2.4"/></svg>Pendências críticas</h2>
+      <div class="tabw"><table><thead><tr><th style="width:38%">Descrição</th><th style="width:16%">Local</th><th style="width:22%">Status</th><th style="width:10%">Data</th><th style="width:14%">Impacto</th></tr></thead><tbody id="tCrit"></tbody></table></div></div>
+    <div class="card"><h2><svg viewBox="0 0 24 24" fill="#1E9350"><circle cx="8" cy="8" r="3.5"/><circle cx="16.5" cy="8.5" r="3"/><path d="M1 20c.6-4.5 3.4-7 7-7s6.4 2.5 7 7zM14 13.4c.8-.3 1.6-.4 2.5-.4 3.3 0 5.7 2.2 6.3 6.5H16"/></svg>Resumo por departamento</h2>
+      <div class="tabw"><table><thead><tr><th>Departamento</th><th>Total</th><th>Concluídas</th><th colspan="2">%</th></tr></thead><tbody id="tDep"></tbody></table></div></div>
+    <div class="card"><h2><svg viewBox="0 0 24 24" fill="#F5B700"><path d="M12 2l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.8 5.7 21.4l1.5-7.1L1.8 9.4 9 8.6z"/></svg>Destaques do período</h2><div class="dest" id="dest"></div></div>
+    <div class="slogan"><p>Juntos finalizamos mais um ano com<em>excelência!</em></p>
+      <svg viewBox="0 0 200 20" aria-hidden="true"><path d="M4 16 Q100 0 196 6" stroke="#1E9350" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
   </div>
+</div>
 
-  <div class="secao">
-    <h2>Máquinas e atividades <small id="contagem"></small></h2>
-    <div class="filtros">
-      <input id="busca" placeholder="Buscar máquina, atividade, OS ou executante…">
-      <select id="fLinha"><option value="">Todas as linhas</option></select>
-      <select id="fDep"><option value="">Todos os departamentos</option></select>
-      <select id="fSt"><option value="">Todos os status</option></select>
-      <button class="btn-l" id="btAbrir">Expandir todas</button>
-      <span id="chips"></span>
-    </div>
-    <div id="maquinas"></div>
-  </div>
-</main>
+<footer>
+  <div><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="12" width="4" height="9" rx="1"/><rect x="10" y="6" width="4" height="15" rx="1"/><rect x="17" y="9" width="4" height="12" rx="1"/></svg>PCM – Manutenção &nbsp;|&nbsp; Encerramento do Ano 2026</div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="#EF4444"/></svg>Compromisso com a Confiabilidade Operacional</div>
+  <div><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 21V10l5 3V10l5 3V10l5 3V4h4v17z"/></svg>Manutenção Forte, Produção Contínua</div>
+</footer>
 
-<div class="fundo" id="fundo"></div>
-<aside class="drawer" id="drawer"><div class="dh" id="dHead"></div><div class="db" id="dBody"></div></aside>
+<div class="veu" id="veu"></div>
+<aside class="gaveta" id="gaveta" aria-hidden="true"><div class="g-top" id="gTop"></div><div class="g-corpo" id="gCorpo"></div></aside>
 
 <script>
-/* Dados no formato do data/manutencao.json que o GitHub Actions vai gerar a partir do Monday */
-let DATA = {linhas:[]};
-let ATIV = [];
-let corLinha = {};
-let datasAll = [];
+const DADOS_EMBUTIDOS = {"atualizado": "08/12/2026 08:54", "board_url": "https://messigean18s-team.monday.com/boards/18440329593", "linhas": [{"nome": "Linha Atomatados", "cor": "#D32F2F", "maquinas": [{"id": "13568408830", "nome": "Mespack E", "departamento": "Mecânica", "atividades": [{"id": "13568486845", "nome": "Revisão do carro móvel", "status": "Programada", "data": "", "os": "", "executantes": ["Weder-Marivarley"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568486847", "nome": "Revisão do bico de dosagem", "status": "Programada", "data": "", "os": "", "executantes": ["Weder-Marivarley"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568486848", "nome": "Revisão do esticador", "status": "Programada", "data": "", "os": "", "executantes": ["Weder-Marivarley"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568486849", "nome": "Revisão da mordaça superior", "status": "Programada", "data": "", "os": "", "executantes": ["Weder-Marivarley"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568486850", "nome": "Revisão da faca", "status": "Programada", "data": "", "os": "", "executantes": ["Weder-Marivarley"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568554690", "nome": "Esteira taliscada", "status": "Programada", "data": "", "os": "", "executantes": ["Weder-Marivarley"], "historico": [{"quando": "2026-11-17 09:46", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568475006", "nome": "Empurrador de embalagem", "status": "Programada", "data": "", "os": "", "executantes": ["Weder-Marivarley"], "historico": [{"quando": "2026-11-17 09:46", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568489975", "nome": "Esteira indexada", "status": "Programada", "data": "", "os": "", "executantes": ["Weder", "Weder-Marivarley"], "historico": [{"quando": "2026-11-17 09:46", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}], "unico": false, "impacto": "Alto Impacto"}, {"id": "13568401137", "nome": "Mespack F", "departamento": "Mecânica", "atividades": [{"id": "13568486851", "nome": "Revisão do carro móvel", "status": "Programada", "data": "", "os": "", "executantes": ["Gian-Jose Bedeu"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568486896", "nome": "Revisão do bico de dosagem", "status": "Programada", "data": "", "os": "", "executantes": ["Gian-Jose Bedeu"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568486897", "nome": "Revisão do esticador", "status": "Programada", "data": "", "os": "", "executantes": ["Gian-Jose Bedeu"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568486898", "nome": "Revisão da mordaça superior", "status": "Programada", "data": "", "os": "", "executantes": ["Gian-Jose Bedeu"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568486899", "nome": "Revisão da faca", "status": "Programada", "data": "", "os": "", "executantes": ["Gian-Jose Bedeu"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568471313", "nome": "Esteira taliscada", "status": "Programada", "data": "", "os": "", "executantes": ["Gian-Jose Bedeu"], "historico": [{"quando": "2026-11-17 09:48", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568471298", "nome": "Empurrador de embalagem", "status": "Programada", "data": "", "os": "", "executantes": ["Gian-Jose Bedeu"], "historico": [{"quando": "2026-11-17 09:48", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568471321", "nome": "Esteira indexada", "status": "Programada", "data": "", "os": "", "executantes": ["Gian-Jose Bedeu"], "historico": [{"quando": "2026-11-17 09:48", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}], "unico": false, "impacto": "Alto Impacto"}, {"id": "13568411371", "nome": "Formadora de caixa Atomatados", "departamento": "Mecânica", "atividades": [{"id": "13568428120", "nome": "Revisão geral", "status": "Programada", "data": "", "os": "", "executantes": ["Edmar-Anderson"], "historico": [{"quando": "2026-11-17 09:38", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Baixo Impacto"}], "unico": false, "impacto": "Baixo Impacto"}, {"id": "13568401438", "nome": "Armadora de caixa Atomatados", "departamento": "Mecânica", "atividades": [{"id": "13568429059", "nome": "Revisão geral", "status": "Programada", "data": "", "os": "", "executantes": ["Edmar-Anderson"], "historico": [{"quando": "2026-11-17 09:38", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Baixo Impacto"}], "unico": false, "impacto": "Baixo Impacto"}, {"id": "13568425958", "nome": "Esteiras de transporte de caixa e sachê Atomatados", "departamento": "Mecânica", "atividades": [{"id": "13568486900", "nome": "Verificar esteiras", "status": "Programada", "data": "", "os": "", "executantes": ["Edmar-Anderson"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568486902", "nome": "Verificar rolamentos", "status": "Programada", "data": "", "os": "", "executantes": ["Edmar-Anderson"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568486903", "nome": "Verificar rodas dentadas", "status": "Programada", "data": "", "os": "", "executantes": ["Edmar-Anderson"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568486904", "nome": "Verificar redutor", "status": "Programada", "data": "", "os": "", "executantes": ["Edmar-Anderson"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}], "unico": false, "impacto": "Alto Impacto"}]}, {"nome": "Linha Vegetais", "cor": "#00C875", "maquinas": [{"id": "13568411369", "nome": "Mespack R1", "departamento": "Mecânica", "atividades": [{"id": "13568482585", "nome": "Revisão do carro móvel", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482586", "nome": "Revisão do bico de dosagem", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482587", "nome": "Revisão do esticador", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482588", "nome": "Revisão da mordaça superior", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482589", "nome": "Revisão da faca", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482591", "nome": "Revisão do mexedor", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482592", "nome": "Revisão da mordaça vertical", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}], "unico": false, "impacto": "Alto Impacto"}, {"id": "13568408809", "nome": "Mespack R2", "departamento": "Mecânica", "atividades": [{"id": "13568482594", "nome": "Revisão do carro móvel", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482595", "nome": "Revisão do bico de dosagem", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482596", "nome": "Revisão do esticador", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482725", "nome": "Revisão da mordaça superior", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482726", "nome": "Revisão da faca", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:42", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482727", "nome": "Revisão do mexedor", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:43", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}, {"id": "13568482728", "nome": "Revisão da mordaça vertical", "status": "Programada", "data": "", "os": "", "executantes": ["Elizeu- Jose Romulo"], "historico": [{"quando": "2026-11-17 09:43", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}], "unico": false, "impacto": "Alto Impacto"}, {"id": "13568426002", "nome": "Formadora de caixa Vegetais", "departamento": "Mecânica", "atividades": [{"id": "13568420410", "nome": "Revisão geral", "status": "Programada", "data": "", "os": "", "executantes": ["Lucimar-Levi"], "historico": [{"quando": "2026-11-17 09:39", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Baixo Impacto"}], "unico": false, "impacto": "Baixo Impacto"}, {"id": "13568435988", "nome": "Armadora de caixa Vegetais", "departamento": "Mecânica", "atividades": [{"id": "13568420606", "nome": "Revisão geral", "status": "Programada", "data": "", "os": "", "executantes": ["Lucimar-Levi"], "historico": [{"quando": "2026-11-17 09:39", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Baixo Impacto"}], "unico": false, "impacto": "Baixo Impacto"}, {"id": "13568411486", "nome": "Carro transfer de bandeja", "departamento": "Mecânica", "atividades": [{"id": "13568479742", "nome": "Troca das engrenagens principais", "status": "Programada", "data": "", "os": "", "executantes": ["Jose romulo- Jose Rafel"], "historico": [{"quando": "2026-11-17 09:43", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Crítico"}, {"id": "13568479744", "nome": "Troca das roldanas", "status": "Programada", "data": "", "os": "", "executantes": ["Jose romulo- Jose Rafel"], "historico": [{"quando": "2026-11-17 09:43", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Crítico"}, {"id": "13568479746", "nome": "Verificação das correntes", "status": "Programada", "data": "", "os": "", "executantes": ["Jose romulo- Jose Rafel"], "historico": [{"quando": "2026-11-17 09:43", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Crítico"}, {"id": "13568479747", "nome": "Verificação dos guias", "status": "Programada", "data": "", "os": "", "executantes": ["Jose romulo- Jose Rafel"], "historico": [{"quando": "2026-11-17 09:43", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Crítico"}], "unico": false, "impacto": "Crítico"}, {"id": "13568411370", "nome": "Correntes transferidoras de bandeja", "departamento": "Mecânica", "atividades": [{"id": "13568479748", "nome": "Verificar roldanas", "status": "Programada", "data": "", "os": "", "executantes": ["Equipe Geral"], "historico": [{"quando": "2026-11-17 09:43", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Crítico"}, {"id": "13568479749", "nome": "Troca das correntes", "status": "Programada", "data": "", "os": "", "executantes": ["Equipe Geral"], "historico": [{"quando": "2026-11-17 09:43", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Crítico"}, {"id": "13568479822", "nome": "Troca dos rolamentos", "status": "Programada", "data": "", "os": "", "executantes": ["Equipe Geral"], "historico": [{"quando": "2026-11-17 09:43", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Crítico"}, {"id": "13568479824", "nome": "Troca da guia UHMW", "status": "Programada", "data": "", "os": "", "executantes": ["Equipe Geral"], "historico": [{"quando": "2026-11-17 09:43", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Crítico"}, {"id": "13568479826", "nome": "Revisar redutores", "status": "Programada", "data": "", "os": "", "executantes": ["Equipe Geral"], "historico": [{"quando": "2026-11-17 09:43", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Crítico"}], "unico": false, "impacto": "Crítico"}, {"id": "13568600270", "nome": "Troca dos modulos da esteira sainda fechadora de caixa", "departamento": "Mecânica", "unico": true, "atividades": [{"id": "13568600270", "nome": "Troca dos modulos da esteira sainda fechadora de caixa", "status": "Programada", "data": "", "os": "", "executantes": [], "departamento": "", "historico": [{"quando": "2026-11-17 09:59", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Baixo Impacto"}], "impacto": "Baixo Impacto"}]}, {"nome": "Linha de Lata", "cor": "#579BFC", "maquinas": [{"id": "13568425916", "nome": "Enchedeira 60L2", "departamento": "Mecânica", "atividades": [{"id": "13568420937", "nome": "Revisão geral", "status": "Programada", "data": "", "os": "", "executantes": ["Jose dos Santos"], "historico": [{"quando": "2026-11-17 09:39", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}], "unico": false, "impacto": "Alto Impacto"}, {"id": "13568435823", "nome": "Recravadeira 60L1", "departamento": "Mecânica", "atividades": [{"id": "13568449205", "nome": "Revisão geral", "status": "Programada", "data": "", "os": "", "executantes": ["Luiz Gonzaga"], "historico": [{"quando": "2026-11-17 09:39", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}], "unico": false, "impacto": "Alto Impacto"}, {"id": "13740033674", "nome": "Encestador-Desencestador", "departamento": "Mecânica", "impacto": "Alto Impacto", "unico": false, "atividades": [{"id": "13740024710", "nome": "Montagem é desmontagem", "status": "Programada", "data": "", "os": "", "executantes": ["Lucimar-Levi"], "departamento": "", "impacto": "Alto Impacto", "historico": [{"quando": "2026-12-08 08:23", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}]}]}]}, {"nome": "Beneficiamento de Milho", "cor": "#E0A800", "maquinas": [{"id": "13568425549", "nome": "Esteirão de milho", "departamento": "Mecânica", "atividades": [{"id": "13568449696", "nome": "Troca da corrente e engrenagem", "status": "Programada", "data": "", "os": "", "executantes": ["Marcelo- montagem"], "historico": [{"quando": "2026-11-17 09:39", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Crítico"}], "unico": false, "impacto": "Crítico"}, {"id": "13568408810", "nome": "Cabeçotes", "departamento": "Mecânica", "atividades": [{"id": "13568418711", "nome": "Revisão dos cabeçotes", "status": "Programada", "data": "", "os": "", "executantes": ["Dones"], "historico": [{"quando": "2026-11-17 09:39", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Baixo Impacto"}], "unico": false, "impacto": "Baixo Impacto"}, {"id": "13568401439", "nome": "Esteiras de abastecimento", "departamento": "Mecânica", "atividades": [{"id": "13568421122", "nome": "Troca dos guias", "status": "Programada", "data": "", "os": "", "executantes": ["Marcelo-montagem"], "historico": [{"quando": "2026-11-17 09:39", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}], "unico": false, "impacto": "Alto Impacto"}, {"id": "13568436305", "nome": "Bombas BL do flotador", "departamento": "Mecânica", "atividades": [{"id": "13568449204", "nome": "Revisão das bombas", "status": "Programada", "data": "", "os": "", "executantes": ["Welligton"], "historico": [{"quando": "2026-11-17 09:39", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Alto Impacto"}], "unico": false, "impacto": "Alto Impacto"}, {"id": "13568425815", "nome": "Branqueador", "departamento": "Mecânica", "atividades": [{"id": "13568420826", "nome": "Troca do branqueador", "status": "Programada", "data": "", "os": "", "executantes": ["Montagem-terceiro"], "historico": [{"quando": "2026-11-17 09:39", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Baixo Impacto"}], "unico": false, "impacto": "Baixo Impacto"}]}, {"nome": "Construção Civil", "cor": "#7F5347", "maquinas": [{"id": "13569811289", "nome": "Construção de parede encaixotamento atomatados", "departamento": "Const.Civil", "unico": true, "atividades": [{"id": "13569811289", "nome": "Construção de parede encaixotamento atomatados", "status": "Programada", "data": "", "os": "", "executantes": ["Andre", "João Carlos", "Hudson"], "departamento": "", "historico": [{"quando": "2026-11-17 11:40", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Baixo Impacto"}], "impacto": "Baixo Impacto"}, {"id": "13569842732", "nome": "pintura setor atomatados", "departamento": "Const.Civil", "unico": true, "atividades": [{"id": "13569842732", "nome": "pintura setor atomatados", "status": "Programada", "data": "", "os": "", "executantes": ["Diones", "Odair"], "departamento": "", "historico": [{"quando": "2026-11-17 11:41", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Baixo Impacto"}], "impacto": "Baixo Impacto"}, {"id": "13569851314", "nome": "pintura setor vegetais", "departamento": "Const.Civil", "unico": true, "atividades": [{"id": "13569851314", "nome": "pintura setor vegetais", "status": "Programada", "data": "", "os": "", "executantes": ["Silvestre", "Guilherme"], "departamento": "", "historico": [{"quando": "2026-11-17 11:41", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Baixo Impacto"}], "impacto": "Baixo Impacto"}, {"id": "13569865174", "nome": "construção de caixas de saida de agua no setor do despalhamento", "departamento": "Const.Civil", "unico": true, "atividades": [{"id": "13569865174", "nome": "construção de caixas de saida de agua no setor do despalhamento", "status": "Programada", "data": "", "os": "", "executantes": ["Wellington", "Leonardo"], "departamento": "", "historico": [{"quando": "2026-11-17 11:41", "quem": "Gean Carlos", "tipo": "criou", "texto": "Atividade cadastrada"}], "impacto": "Baixo Impacto"}], "impacto": "Baixo Impacto"}]}]};
+const MODO_ARTEFATO = false;
 
-const STATUS = {
-  "Programada":          "#579BFC",
-  "Em Andamento":        "#FDAB3D",
-  "Aguardando Material": "#DF2F4A",
-  "Concluída":           "#00C875",
-  "Cancelada":           "#9D50DD"
+const ST = {
+  "Concluída":           "#22C55E",
+  "Em Andamento":        "#2F8CFF",
+  "Aguardando Material": "#EF4444",
+  "Atrasada":            "#F97316",
+  "Programada":          "#94A3B8",
+  "Cancelada":           "#8B5CF6"
 };
-const DEP = {"Mecânica":"#1E9350","Elétrica":"#2E6FD9","Automação":"#E08A1E"};
-const ORDEM_ST = ["Concluída","Em Andamento","Aguardando Material","Programada"];
+const IMP = {"Crítico":"#DC2626","Alto Impacto":"#F97316","Baixo Impacto":"#16A34A"};
+const DEPC = {"Const.Civil":"#8B5CF6","Mecânica":"#2F8CFF","Elétrica":"#F5B700","Automação":"#22C55E","Civil":"#8B5CF6","Utilidades":"#22C3E6","Sem departamento":"#64748B"};
+const CORES_EXTRA = ["#F97316","#EC4899","#14B8A6","#A3E635"];
 const SUB_URL = "https://messigean18s-team.monday.com/boards/18440339616/pulses/";
 
-/* ---------- achatar: cada atividade conhece sua máquina e sua linha ---------- */
+let DATA={linhas:[]}, ATIV=[], original=null;
+const filtro={local:"",dep:"",st:"",resp:"",imp:"",kpi:""};
 
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const hojeISO=(()=>{const d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)})();
+const dBR=iso=>iso?`${iso.slice(8,10)}/${iso.slice(5,7)}/${iso.slice(0,4)}`:"";
+const dCurta=iso=>iso?`${iso.slice(8,10)}/${iso.slice(5,7)}`:"—";
+const pctFmt=v=>v.toLocaleString("pt-BR",{minimumFractionDigits:1,maximumFractionDigits:1})+"%";
+const ini=n=>n.split(" ").map(p=>p[0]).slice(0,2).join("").toUpperCase();
+const corDep=d=>DEPC[d]||CORES_EXTRA[[...d].reduce((a,c)=>a+c.charCodeAt(0),0)%CORES_EXTRA.length];
+/* atrasada = tem data, já passou e não está concluída nem cancelada */
+const efetivo=a=>(a.status!=="Concluída"&&a.status!=="Cancelada"&&a.data&&a.data<hojeISO)?"Atrasada":a.status;
+const stHTML=a=>{const s=efetivo(a);return `<span class="stt" style="--c:${ST[s]||"#94A3B8"}"><i></i>${esc(s)}</span>`;};
+const rotulo=a=>a.unico?a.nome:`${a.nome} – ${a.maquina}`;
+const aberta=a=>a.status!=="Concluída"&&a.status!=="Cancelada";
+/* crítica = aguardando material, atrasada, ou impacto Crítico ainda não concluída */
+const ehCritica=a=>aberta(a)&&(["Aguardando Material","Atrasada"].includes(efetivo(a))||a.impacto==="Crítico");
+const impHTML=i=>i?`<span class="risco" style="--c:${IMP[i]||"#64748B"}">${esc(i.replace(" Impacto",""))}</span>`:`<span style="color:var(--mut)">—</span>`;
 
-/* ---------- utilidades ---------- */
-const $ = s=>document.querySelector(s);
-const dBR = iso=>{ if(!iso) return ""; const [y,m,d]=iso.slice(0,10).split("-"); return `${d}/${m}/${y}`; };
-const dtBR = s=>`${dBR(s)} ${s.slice(11,16)}`;
-const SEM = ["dom","seg","ter","qua","qui","sex","sáb"];
-const toDate = iso=>new Date(iso+"T12:00:00");
-const hojeISO = (()=>{const d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)})();
-const CORES_AV = ["#0B6B3A","#2E6FD9","#E08A1E","#9D50DD","#DF2F4A","#007EB5","#7F5347","#14894C","#C2185B"];
-const ini = n=>n.split(" ").map(p=>p[0]).slice(0,2).join("").toUpperCase();
-const corAv = n=>CORES_AV[[...n].reduce((a,c)=>a+c.charCodeAt(0),0)%CORES_AV.length];
-const esc = s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const pctDe = lista=>{const v=lista.filter(a=>a.status!=="Cancelada");return v.length?Math.round(v.filter(a=>a.status==="Concluída").length/v.length*100):0};
-const barra = lista=>{const v=lista.filter(a=>a.status!=="Cancelada");return ORDEM_ST.map(s=>{const n=v.filter(a=>a.status===s).length;return n?`<span style="width:${n/v.length*100}%;background:${STATUS[s]}"></span>`:""}).join("")};
-const pill = s=>`<span class="st" style="background:${STATUS[s]||"#999"}">${esc(s||"—")}</span>`;
-
-const BASE = ()=>ATIV.filter(a=>!filtro.dep||a.dep===filtro.dep);
-const datasF = ()=>BASE().map(a=>a.data).filter(Boolean).sort();
-let filtro = {status:"",dia:"",linha:"",busca:"",exec:"",dep:""};
-const abertas = new Set();
-
-/* ---------- carga dos dados (data/manutencao.json, gerado pelo GitHub Actions) ---------- */
-function opcoes(sel, valores, rotuloTodos){
-  const atual = $(sel).value;
-  $(sel).innerHTML = `<option value="">${rotuloTodos}</option>` + valores.map(v=>`<option>${esc(v)}</option>`).join("");
-  $(sel).value = valores.includes(atual) ? atual : "";
-}
-function aplicarDados(d){
-  DATA = d;
-  ATIV = [];
-  DATA.linhas.forEach(l=>l.maquinas.forEach(m=>m.atividades.forEach(a=>ATIV.push({...a, maquina:m.nome, maqId:m.id, unico:!!m.unico, linha:l.nome, cor:l.cor, dep:a.departamento||m.departamento||"Sem departamento"}))));
-  corLinha = Object.fromEntries(DATA.linhas.map(l=>[l.nome,l.cor]));
-  datasAll = ATIV.map(a=>a.data).filter(Boolean).sort();
-  $("#periodo").textContent = datasAll.length ? `Parada programada de ${dBR(datasAll[0])} a ${dBR(datasAll[datasAll.length-1])}` : "Período da parada: datas ainda não definidas";
-  $("#atualizado").textContent = DATA.atualizado || "—";
-  if(DATA.board_url) $("#lkBoard").href = DATA.board_url;
-  opcoes("#fLinha", DATA.linhas.map(l=>l.nome), "Todas as linhas");
-  opcoes("#fDep", [...new Set([...Object.keys(DEP),...ATIV.map(a=>a.dep)])], "Todos os departamentos");
-  filtro.linha = $("#fLinha").value; filtro.dep = $("#fDep").value;
-  tudo();
-}
-function carregar(){
-  return fetch("data/manutencao.json?v="+Date.now(), {cache:"no-store"})
-    .then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
-    .then(aplicarDados)
-    .catch(e=>{ if(!ATIV.length) $("#maquinas").innerHTML = `<div class="vazio bloco">Não foi possível carregar os dados (${esc(e.message)}). Tente atualizar a página.</div>`; });
-}
-Object.keys(STATUS).forEach(s=>$("#fSt").insertAdjacentHTML("beforeend",`<option>${s}</option>`));
-
-/* ---------- KPIs ---------- */
-function renderKpis(){
-  const val = BASE().filter(a=>a.status!=="Cancelada");
-  const ok = val.filter(a=>a.status==="Concluída").length;
-  const n = s=>BASE().filter(a=>a.status===s).length;
-  const nMaq = new Set(BASE().map(a=>a.maqId)).size;
-  let h = `<div class="kpi avanco"><div class="rot">Avanço da parada</div><div class="val">${pctDe(BASE())}%</div>
-    <div class="prog">${barra(BASE())}</div>
-    <div class="leg"><span><b class="mono">${ok}</b> de <b class="mono">${val.length}</b> atividades concluídas</span><span>· <b class="mono">${nMaq}</b> máquinas</span></div></div>`;
-  h += `<div class="kpi ${filtro.status===""?"ativo":""}" data-st=""><div class="bar" style="background:var(--verde)"></div><div class="rot">Atividades</div><div class="val">${BASE().length}</div></div>`;
-  ORDEM_ST.forEach(s=>{
-    h += `<div class="kpi ${filtro.status===s?"ativo":""}" data-st="${s}"><div class="bar" style="background:${STATUS[s]}"></div><div class="rot">${s}</div><div class="val" style="color:${STATUS[s]}">${n(s)}</div></div>`;
-  });
-  $("#kpis").innerHTML = h;
-  document.querySelectorAll(".kpi[data-st]").forEach(k=>k.onclick=()=>{filtro.status=k.dataset.st;$("#fSt").value=filtro.status;tudo();});
+function aplicar(d){
+  DATA=d; ATIV=[];
+  DATA.linhas.forEach(l=>l.maquinas.forEach(m=>m.atividades.forEach(a=>ATIV.push({...a,maquina:m.nome,maqId:m.id,unico:!!m.unico,linha:l.nome,lc:l.cor,dep:a.departamento||m.departamento||"Sem departamento",impacto:a.impacto||m.impacto||""}))));
+  const sel=(id,vals,atual)=>{$(id).innerHTML=`<option value="">Todos</option>`+vals.map(v=>`<option ${v===atual?"selected":""}>${esc(v)}</option>`).join("");};
+  sel("#fLocal",DATA.linhas.map(l=>l.nome),filtro.local);
+  sel("#fDep",[...new Set(ATIV.map(a=>a.dep))].sort(),filtro.dep);
+  sel("#fSt",Object.keys(ST),filtro.st);
+  sel("#fImp",Object.keys(IMP),filtro.imp);
+  sel("#fResp",[...new Set(ATIV.flatMap(a=>a.executantes))].sort((a,b)=>a.localeCompare(b)),filtro.resp);
+  $("#atualizado").textContent=DATA.atualizado||"—";
+  $("#demo").hidden=!(MODO_ARTEFATO&&(original||ATIV.every(a=>a.status==="Programada")));
+  render();
 }
 
-/* ---------- linhas ---------- */
-function renderLinhas(){
-  $("#linhas").innerHTML = DATA.linhas.map(l=>{
-    const at = BASE().filter(a=>a.linha===l.nome);
-    const n = s=>at.filter(a=>a.status===s).length;
-    const maqs = l.maquinas.filter(m=>at.some(a=>a.maqId===m.id));
-    const maqOk = maqs.filter(m=>at.filter(a=>a.maqId===m.id).every(a=>a.status==="Concluída"||a.status==="Cancelada")).length;
-    return `<div class="linha ${filtro.linha===l.nome?"sel":""}" style="--c:${l.cor}" data-l="${esc(l.nome)}">
-      <div class="ln"><span>${esc(l.nome)}</span><span class="lp">${pctDe(at)}%</span></div>
-      <div class="prog">${barra(at)}</div>
-      <div class="lm"><b>${n("Concluída")}</b>/<b>${at.filter(a=>a.status!=="Cancelada").length}</b> atividades · <b>${maqOk}</b>/<b>${maqs.length}</b> máquinas liberadas</div>
-      ${n("Em Andamento")?`<div class="lm" style="color:#B86E00;font-weight:700">● ${n("Em Andamento")} em andamento</div>`:""}
-      ${n("Aguardando Material")?`<div class="alerta">● ${n("Aguardando Material")} aguardando material</div>`:""}
-    </div>`;
-  }).join("");
-  document.querySelectorAll(".linha").forEach(x=>x.onclick=()=>{filtro.linha = filtro.linha===x.dataset.l?"":x.dataset.l;$("#fLinha").value=filtro.linha;tudo();});
+function base(){
+  return ATIV.filter(a=>(!filtro.local||a.linha===filtro.local)&&(!filtro.dep||a.dep===filtro.dep)&&(!filtro.st||efetivo(a)===filtro.st)&&(!filtro.resp||a.executantes.includes(filtro.resp))&&(!filtro.imp||a.impacto===filtro.imp));
 }
 
-/* ---------- linha do tempo ---------- */
-function renderTimeline(){
-  const datas = datasF();
-  const sem = BASE().filter(a=>!a.data).length;
-  if(!datas.length){
-    $("#tlSub").textContent = "";
-    $("#timeline").innerHTML = `<div class="semdata"><b>${sem}</b> atividades ainda sem data programada. Assim que a coluna <b style="font-size:13px;font-family:Inter">Data</b> for preenchida nos subelementos do Monday, os dias da parada aparecem aqui.</div>`;
-    return;
-  }
-  $("#tlSub").textContent = "clique num dia para filtrar" + (sem?` · ${sem} sem data`:"");
-  let h="", d=toDate(datas[0]), fim=toDate(datas[datas.length-1]);
-  const max = Math.max(1,...datas.map(x=>datas.filter(y=>y===x).length));
-  while(d<=fim){
-    const iso = d.toISOString().slice(0,10);
-    const doDia = BASE().filter(a=>a.data===iso);
-    const pilha = ORDEM_ST.map(s=>{const n=doDia.filter(a=>a.status===s).length;return n?`<span style="height:${n/max*100}%;background:${STATUS[s]}"></span>`:""}).join("");
-    h+=`<div class="dia ${iso===hojeISO?"hoje":""} ${filtro.dia===iso?"sel":""}" data-d="${iso}">
-      <div class="dsem">${iso===hojeISO?"hoje":SEM[d.getDay()]}</div><div class="dnum">${iso.slice(8,10)}</div>
-      <div class="pilha">${pilha}</div><div class="qtd">${doDia.length||"–"}</div></div>`;
-    d.setDate(d.getDate()+1);
-  }
-  $("#timeline").innerHTML = `<div class="dias">${h}</div>`;
-  document.querySelectorAll(".dia").forEach(x=>x.onclick=()=>{filtro.dia = filtro.dia===x.dataset.d?"":x.dataset.d;tudo();});
-}
-
-/* ---------- máquinas ---------- */
-function passa(a){
-  const b = filtro.busca.toLowerCase();
-  return (!filtro.status||a.status===filtro.status)&&(!filtro.dia||a.data===filtro.dia)&&(!filtro.linha||a.linha===filtro.linha)
-    &&(!filtro.exec||a.executantes.includes(filtro.exec))&&(!filtro.dep||a.dep===filtro.dep)
-    &&(!b||[a.nome,a.maquina,a.os,a.linha,...a.executantes].join(" ").toLowerCase().includes(b));
-}
-function renderMaquinas(){
-  const filtrando = filtro.status||filtro.dia||filtro.busca||filtro.exec||filtro.dep;
-  let total=0, html="";
-  DATA.linhas.forEach(l=>{
-    if(filtro.linha && filtro.linha!==l.nome) return;
-    let bl="";
-    l.maquinas.forEach(m=>{
-      const ats = ATIV.filter(a=>a.maqId===m.id);
-      const vis = ats.filter(passa);
-      if(!vis.length) return;
-      total += vis.length;
-      const ok = ats.filter(a=>a.status==="Concluída").length, val = ats.filter(a=>a.status!=="Cancelada").length;
-      const stM = ok===val&&val ? "Concluída" : ats.some(a=>a.status==="Aguardando Material") ? "Aguardando Material" : ats.some(a=>a.status==="Em Andamento"||a.status==="Concluída") ? "Em Andamento" : "Programada";
-      if(m.unico){
-        const a = vis[0];
-        bl += `<div class="maq unico" style="--c:${l.cor}"><div class="maq-h" data-a="${a.id}"><span class="seta">●</span>
-          <div class="maq-n">${esc(a.nome)} <span class="dep" style="background:${DEP[a.dep]||"#888"}">${esc(a.dep)}</span>
-            <small>${a.data?dBR(a.data):"sem data"}${a.os?" · OS "+esc(a.os):""}</small></div>
-          <div class="maq-p">${a.executantes.length?a.executantes.map(n=>`<span class="pes" data-n="${esc(n)}">${esc(n)}</span>`).join(""):'<span class="vazio-c">executantes a definir</span>'}</div>
-          <div class="maq-s">${pill(a.status)}</div></div></div>`;
-        return;
-      }
-      const aberta = abertas.has(m.id) || filtrando;
-      bl += `<div class="maq ${aberta?"aberta":""}" style="--c:${l.cor}" data-m="${m.id}">
-        <div class="maq-h"><span class="seta">▶</span>
-          <div class="maq-n">${esc(m.nome)} ${[...new Set(ats.map(a=>a.dep))].map(d=>`<span class="dep" style="background:${DEP[d]||"#888"}">${esc(d)}</span>`).join(" ")}<small>${ats.length} atividade${ats.length>1?"s":""}${filtrando&&vis.length!==ats.length?` · ${vis.length} no filtro`:""}</small></div>
-          <div class="maq-p"><div class="t"><span><b>${ok}</b>/<b>${val}</b> concluídas</span><b>${pctDe(ats)}%</b></div><div class="prog fino">${barra(ats)}</div></div>
-          <div class="maq-s">${pill(stM)}</div></div>
-        <div class="maq-b"><table><thead><tr><th>Atividade</th><th>Data</th><th class="col-m">OS</th><th>Executantes</th><th>Status</th></tr></thead><tbody>
-        ${vis.map(a=>`<tr data-a="${a.id}"><td>${esc(a.nome)}</td>
-          <td class="mono" style="font-size:12px">${a.data?dBR(a.data):'<span class="vazio-c">sem data</span>'}</td>
-          <td class="mono col-m" style="font-size:12px">${a.os?esc(a.os):'<span class="vazio-c">—</span>'}</td>
-          <td>${a.executantes.length?a.executantes.map(n=>`<span class="pes" data-n="${esc(n)}">${esc(n)}</span>`).join(""):'<span class="vazio-c">a definir</span>'}</td>
-          <td>${pill(a.status)}</td></tr>`).join("")}
-        </tbody></table></div></div>`;
-    });
-    if(bl) html += `<div class="grupo-linha"><div class="gl-tit" style="--c:${l.cor}">● ${esc(l.nome)}</div>${bl}</div>`;
-  });
-  $("#maquinas").innerHTML = html || `<div class="vazio bloco">Nenhuma atividade com esses filtros.</div>`;
-  $("#contagem").textContent = `${total} de ${BASE().length} atividades`;
-  document.querySelectorAll(".maq.unico .maq-h").forEach(h=>h.onclick=()=>abrirAtiv(h.dataset.a));
-  document.querySelectorAll(".maq.unico .pes").forEach(p=>p.onclick=e=>{e.stopPropagation();abrirExec(p.dataset.n);});
-  document.querySelectorAll(".maq:not(.unico) .maq-h").forEach(h=>h.onclick=()=>{const id=h.parentElement.dataset.m;abertas.has(id)?abertas.delete(id):abertas.add(id);h.parentElement.classList.toggle("aberta");});
-  document.querySelectorAll(".maq-b tr[data-a]").forEach(r=>r.onclick=()=>abrirAtiv(r.dataset.a));
-  document.querySelectorAll(".maq-b .pes").forEach(p=>p.onclick=e=>{e.stopPropagation();abrirExec(p.dataset.n);});
-  const c=[];
-  if(filtro.dia) c.push(["dia",`Dia ${dBR(filtro.dia)}`]);
-  if(filtro.exec) c.push(["exec",filtro.exec]);
-  $("#chips").innerHTML = c.map(([k,t])=>`<span class="chipf" data-k="${k}">${esc(t)} ✕</span>`).join(" ");
-  document.querySelectorAll(".chipf").forEach(x=>x.onclick=()=>{filtro[x.dataset.k]="";tudo();});
-}
-$("#btAbrir").onclick=()=>{
-  const todas = DATA.linhas.flatMap(l=>l.maquinas.filter(m=>!m.unico).map(m=>m.id));
-  if(abertas.size>=todas.length){abertas.clear();$("#btAbrir").textContent="Expandir todas";}
-  else{todas.forEach(i=>abertas.add(i));$("#btAbrir").textContent="Recolher todas";}
-  renderMaquinas();
+const ICON={
+  avanco:`<svg viewBox="0 0 44 44"><rect x="5" y="7" width="34" height="33" rx="4" fill="#0B6B3A"/><rect x="13" y="3" width="4" height="9" rx="2" fill="#7FCB9C"/><rect x="27" y="3" width="4" height="9" rx="2" fill="#7FCB9C"/><path d="M13 25l6 6 12-12" stroke="#fff" stroke-width="4" fill="none"/></svg>`,
+  ok:`<svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="#22C55E"/><path d="M12 22l7 7 13-14" stroke="#fff" stroke-width="4.5" fill="none"/></svg>`,
+  and:`<svg viewBox="0 0 44 44"><path d="M8 4l32 18L8 40z" fill="#2F8CFF"/></svg>`,
+  crit:`<svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="#EF4444"/><path d="M22 11v14M22 30v3" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/></svg>`,
+  prev:`<svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="17" fill="none" stroke="#1E9350" stroke-width="4"/><path d="M22 12v11l7 5" stroke="#1E9350" stroke-width="4" fill="none" stroke-linecap="round"/></svg>`
 };
 
-/* ---------- drawer ---------- */
-const corEv = h=> h.tipo==="criou"?"#9FB3A7": h.tipo==="update"?"#2E6FD9" : (STATUS[(h.texto.split("→ ")[1]||"").trim()]||"#666");
-const iconeEv = t=> t==="criou"?"📝": t==="update"?"💬":"🔄";
-const txtEv = h=> h.tipo==="status"?`Status: <b>${esc(h.texto)}</b>`:esc(h.texto);
-function abrir(){ $("#drawer").classList.add("on"); $("#fundo").classList.add("on"); }
-function fechar(){ $("#drawer").classList.remove("on"); $("#fundo").classList.remove("on"); }
-$("#fundo").onclick=fechar; document.addEventListener("keydown",e=>{if(e.key==="Escape")fechar()});
+function render(){
+  const B=base(), val=B.filter(a=>a.status!=="Cancelada"), tot=val.length||0;
+  const n=s=>val.filter(a=>efetivo(a)===s).length;
+  const ok=n("Concluída"), and=n("Em Andamento"), crit=val.filter(ehCritica).length, critImp=val.filter(a=>aberta(a)&&a.impacto==="Crítico").length;
+  const p=v=>tot?v/tot*100:0;
+  const datas=val.map(a=>a.data).filter(Boolean).sort(), fim=datas.at(-1);
+  const prazoOk=!n("Atrasada");
+  $("#kpis").innerHTML=`
+    <div class="card kpi" style="--c:var(--verdeGV2)"><div class="ic">${ICON.avanco}</div><div class="rot">Avanço geral</div><div class="val">${pctFmt(p(ok))}</div>
+      <div class="barra"><i style="width:${p(ok)}%"></i></div><div class="pe"><span>${val.length} atividades</span><span>Meta: 100%</span></div></div>
+    <div class="card kpi verde ${filtro.kpi==="Concluída"?"sel":""}" data-k="Concluída" style="--c:var(--verde)"><div class="ic">${ICON.ok}</div><div class="rot">Atividades concluídas</div><div class="val">${ok}<small>(${pctFmt(p(ok))})</small></div>
+      <div class="barra"><i style="width:${p(ok)}%"></i></div><div class="pe"><span></span><span>Total: ${tot}</span></div></div>
+    <div class="card kpi ${filtro.kpi==="Em Andamento"?"sel":""}" data-k="Em Andamento" style="--c:var(--azul)"><div class="ic">${ICON.and}</div><div class="rot">Em andamento</div><div class="val" style="color:#1F6FD6">${and}<small>(${pctFmt(p(and))})</small></div>
+      <div class="barra"><i style="width:${p(and)}%"></i></div></div>
+    <div class="card kpi vermelho ${filtro.kpi==="crit"?"sel":""}" data-k="crit" style="--c:var(--vermelho)"><div class="ic">${ICON.crit}</div><div class="rot">Pendentes / críticas</div><div class="val">${crit}<small>(${pctFmt(p(crit))})</small></div>
+      <div class="barra"><i style="width:${p(crit)}%"></i></div><div class="pe"><span>${critImp} de impacto crítico · ${n("Aguardando Material")} aguard. material · ${n("Atrasada")} atrasadas</span><span></span></div></div>
+    <div class="card kpi prev" style="--c:var(--verdeGV2)"><div class="ic">${ICON.prev}</div><div class="rot">Previsão de conclusão</div>
+      <div class="val" style="font-size:clamp(24px,2.4vw,34px)">${fim?dBR(fim):"A definir"}</div>
+      <div style="grid-column:2">${fim?`<span class="selo" style="--selo:${prazoOk?"#16A34A":"#EA580C"}">${prazoOk?"✓ No prazo":"⚠ Com atrasos"}</span>`:`<span class="selo" style="--selo:#334155">Datas não lançadas</span>`}</div></div>`;
+  document.querySelectorAll(".kpi[data-k]").forEach(k=>k.onclick=()=>abrirLista(k.dataset.k));
 
-function abrirAtiv(id){
-  const a = ATIV.find(x=>x.id===id);
-  $("#dHead").innerHTML = `<div><div class="sub-at" style="color:${a.cor};font-weight:700">${esc(a.linha)}</div>
-     <h3 style="margin-top:2px">${esc(a.maquina)}</h3>${a.unico?"":`<div style="font-size:14px;margin-top:2px">${esc(a.nome)}</div>`}</div><button class="x" onclick="fechar()">×</button>`;
-  $("#dBody").innerHTML = `${pill(a.status)}
-    <div class="grid-info"><div style="grid-column:1/-1"><span>Departamento</span><b style="color:${DEP[a.dep]||"inherit"}">${esc(a.dep)}</b></div><div><span>Data programada</span><b class="mono">${a.data?dBR(a.data):"—"}</b></div><div><span>Ordem de Serviço</span><b class="mono">${a.os?esc(a.os):"—"}</b></div></div>
-    <h4>Executantes</h4>
-    ${a.executantes.length?a.executantes.map(n=>`<div class="mini" onclick="abrirExec('${esc(n)}')"><div class="av" style="background:${corAv(n)};width:30px;height:30px;font-size:11px">${ini(n)}</div><b>${esc(n)}</b><span style="margin-left:auto;font-size:11px;color:var(--verde);font-weight:600">ver histórico ›</span></div>`).join(""):`<div class="dica">Nenhum executante definido ainda.</div>`}
-    <h4>Histórico</h4>
-    <div class="tl">${[...a.historico].reverse().map(h=>`<div class="ev"><div class="pt" style="background:${corEv(h)}"></div>
-       <div class="qd">${dtBR(h.quando)} · ${esc(h.quem)}</div><div class="tx">${iconeEv(h.tipo)} ${txtEv(h)}</div></div>`).join("")}</div>
-    <div class="dica">O histórico mostra as mudanças de status e os comentários (atualizações) feitos nesta atividade no Monday.</div>
-    <a class="link-m" href="${a.unico?(DATA.board_url+"/pulses/"):SUB_URL}${a.id}" target="_blank" rel="noopener">Abrir no Monday ↗</a>`;
-  abrir();
+  /* por local */
+  const linhas=DATA.linhas.filter(l=>!filtro.local||l.nome===filtro.local);
+  const pl=linhas.map(l=>{const v=B.filter(a=>a.linha===l.nome&&a.status!=="Cancelada");return v.length?Math.round(v.filter(a=>a.status==="Concluída").length/v.length*1000)/10:0;});
+  const nomesL=linhas.map(l=>l.nome.replace("Linha ","").replace("Beneficiamento de ","Benef. "));
+  $("#gLocal").innerHTML=`<div class="eixo">${[100,80,60,40,20,0].map(v=>`<span>${v}%</span>`).join("")}</div>
+    <div class="area">${[100,80,60,40,20,0].map(v=>`<i class="grade" style="bottom:${v}%"></i>`).join("")}
+      ${linhas.map((l,i)=>`<button class="col" data-l="${esc(l.nome)}" title="${esc(l.nome)}: ${pctFmt(pl[i])} concluído"><span class="vl">${Math.round(pl[i])}%</span><span class="br" style="height:${pl[i]}%;background:${l.cor}"></span></button>`).join("")}</div>
+    <div class="rots">${nomesL.map(n=>`<span>${esc(n)}</span>`).join("")}</div>`;
+  document.querySelectorAll("#gLocal .col").forEach(b=>b.onclick=()=>abrirLinha(b.dataset.l));
+
+  /* por departamento: rosca desenhada com conic-gradient */
+  const deps=[...new Set(B.map(a=>a.dep))];
+  const dd=deps.map(d=>{const v=B.filter(a=>a.dep===d&&a.status!=="Cancelada");return {d,tot:v.length,ok:v.filter(a=>a.status==="Concluída").length};});
+  const totD=dd.reduce((s,x)=>s+x.tot,0)||1; let ac=0;
+  const fatias=dd.map(x=>{const de=ac/totD*360; ac+=x.tot; const ate=ac/totD*360; return `${corDep(x.d)} ${de}deg ${Math.max(de,ate-1.5)}deg, #fff ${Math.max(de,ate-1.5)}deg ${ate}deg`;});
+  $("#gDep").style.background=dd.length?`conic-gradient(${fatias.join(",")})`:"var(--trilho)";
+  $("#gDepPct").textContent=pctFmt(p(ok));
+  $("#legDep").innerHTML=dd.map(x=>`<div data-d="${esc(x.d)}"><i style="background:${corDep(x.d)}"></i><span>${esc(x.d)}</span><b>${pctFmt(x.tot?x.ok/x.tot*100:0)}</b></div>`).join("")||`<div class="vazio">Sem atividades no filtro.</div>`;
+  document.querySelectorAll("#legDep [data-d]").forEach(e=>e.onclick=()=>{filtro.dep=filtro.dep===e.dataset.d?"":e.dataset.d;$("#fDep").value=filtro.dep;render();});
+
+  /* cronograma: em andamento primeiro, depois próximas datas, depois sem data */
+  const ordem=a=>({"Em Andamento":0,"Atrasada":1,"Aguardando Material":2,"Programada":3,"Concluída":4,"Cancelada":5})[efetivo(a)];
+  const cron=[...B].sort((x,y)=>ordem(x)-ordem(y)||(x.data||"9").localeCompare(y.data||"9")).slice(0,5);
+  $("#tCron").innerHTML=cron.map(a=>`<tr data-a="${a.id}"><td>${a.impacto==="Crítico"?'<span class="tag-crit">Crítico</span> ':''}${esc(rotulo(a))}</td><td>${esc(a.linha.replace("Linha ",""))}</td><td>${esc(a.dep)}</td><td>${dCurta(a.data)}</td><td>${stHTML(a)}</td></tr>`).join("")||`<tr><td colspan="5" class="vazio">Sem atividades no filtro.</td></tr>`;
+
+  /* pendências críticas */
+  const pesoImp={"Crítico":0,"Alto Impacto":1,"Baixo Impacto":2};
+  const pesoSt=a=>({"Aguardando Material":0,"Atrasada":1})[efetivo(a)]??2;
+  const crits=B.filter(ehCritica).sort((x,y)=>pesoSt(x)-pesoSt(y)||(pesoImp[x.impacto]??3)-(pesoImp[y.impacto]??3)||(x.data||"9").localeCompare(y.data||"9"));
+  $("#tCrit").innerHTML=crits.slice(0,6).map(a=>`<tr data-a="${a.id}"><td>${esc(rotulo(a))}</td><td>${esc(a.linha.replace("Linha ",""))}</td><td>${stHTML(a)}</td><td>${dCurta(a.data)}</td><td>${impHTML(a.impacto)}</td></tr>`).join("")
+    +(crits.length>6?`<tr class="mais"><td colspan="5" style="color:var(--verdeGV);font-weight:600">+ ${crits.length-6} pendências · ver todas</td></tr>`:"")
+    ||`<tr><td colspan="5" class="vazio">Nenhuma pendência crítica.</td></tr>`;
+  const mais=$("#tCrit .mais"); if(mais) mais.onclick=()=>abrirLista("crit");
+
+  /* resumo por departamento */
+  $("#tDep").innerHTML=dd.map(x=>{const pc=x.tot?x.ok/x.tot*100:0;return `<tr data-d="${esc(x.d)}"><td><span class="stt" style="--c:${corDep(x.d)}"><i></i>${esc(x.d)}</span></td><td>${x.tot}</td><td>${x.ok}</td><td style="width:40%"><div class="mini"><i style="width:${pc}%"></i></div></td><td>${pctFmt(pc)}</td></tr>`;}).join("");
+  document.querySelectorAll("#tDep tr").forEach(r=>r.onclick=()=>{filtro.dep=filtro.dep===r.dataset.d?"":r.dataset.d;$("#fDep").value=filtro.dep;render();});
+
+  /* destaques gerados a partir dos dados */
+  const chk=`<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#22C55E"/><path d="M6.5 12.5l3.5 3.5 7.5-8" stroke="#fff" stroke-width="2.6" fill="none"/></svg>`;
+  const alerta=`<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#F97316"/><path d="M12 6v8M12 17v1" stroke="#fff" stroke-width="2.6"/></svg>`;
+  const maqs=new Set(val.map(a=>a.maqId)), lib=[...maqs].filter(id=>val.filter(a=>a.maqId===id).every(a=>a.status==="Concluída")).length;
+  const linhasOk=linhas.filter((l,i)=>pl[i]===100).map(l=>l.nome);
+  const sem=val.filter(a=>!a.data).length, semEx=val.filter(a=>!a.executantes.length).length;
+  const d=[[chk,`${pctFmt(p(ok))} das atividades do encerramento concluídas.`],[chk,`${lib} de ${maqs.size} máquinas e serviços liberados.`]];
+  if(linhasOk.length) d.push([chk,`${linhasOk.join(", ")} com 100% concluído.`]);
+  if(fim) d.push([prazoOk?chk:alerta,prazoOk?`Previsão de conclusão em ${dBR(fim)}.`:`${n("Atrasada")} atividade(s) passaram da data programada.`]);
+  if(critImp) d.push([alerta,`${critImp} atividades de impacto crítico ainda em aberto.`]);
+  if(crit>critImp) d.push([alerta,`Atenção às ${crit} pendências críticas.`]);
+  if(sem) d.push([alerta,sem===1?"1 atividade ainda sem data no Monday.":`${sem} atividades ainda sem data no Monday.`]);
+  if(semEx) d.push([alerta,semEx===1?"1 atividade ainda sem executante definido.":`${semEx} atividades ainda sem executante definido.`]);
+  $("#dest").innerHTML=d.slice(0,5).map(([i,t])=>`<div>${i}<span>${esc(t)}</span></div>`).join("");
+
+  document.querySelectorAll("tr[data-a]").forEach(r=>r.onclick=()=>abrirAtividade(r.dataset.a));
 }
 
-function abrirExec(n){
-  const at = ATIV.filter(a=>a.executantes.includes(n));
-  const c = s=>at.filter(a=>a.status===s).length;
-  const evs = at.flatMap(a=>a.historico.map(h=>({h,a}))).sort((x,y)=>y.h.quando.localeCompare(x.h.quando));
-  let tl="", dAtual="";
-  evs.forEach(({h,a})=>{
-    const d=h.quando.slice(0,10);
-    if(d!==dAtual){dAtual=d;tl+=`<div class="dia-sep">${SEM[toDate(d).getDay()]} · ${dBR(d)}</div>`;}
-    tl+=`<div class="ev"><div class="pt" style="background:${corEv(h)}"></div><div class="qd">${h.quando.slice(11,16)} · ${esc(a.maquina)}</div>
-      <div class="tx">${iconeEv(h.tipo)} <b>${esc(a.nome)}</b> — ${h.tipo==="status"?"status "+esc(h.texto):esc(h.texto)}</div>
-      <div class="ref" onclick="abrirAtiv('${a.id}')">abrir atividade ›</div></div>`;
+/* ---------- gaveta ---------- */
+let pilha=[];
+function mostrar(top,corpo){
+  $("#gTop").innerHTML=(pilha.length>1?`<button class="voltar" aria-label="Voltar">‹</button>`:"")+top+`<button class="fechar" aria-label="Fechar">×</button>`;
+  $("#gCorpo").innerHTML=corpo; $("#gCorpo").scrollTop=0;
+  $("#gaveta").classList.add("on"); $("#veu").classList.add("on"); $("#gaveta").setAttribute("aria-hidden","false");
+  const v=$("#gTop .voltar"); if(v) v.onclick=()=>{pilha.pop();const f=pilha.pop();f&&f();};
+  $("#gTop .fechar").onclick=fechar;
+  document.querySelectorAll("#gCorpo [data-a]").forEach(b=>b.onclick=()=>abrirAtividade(b.dataset.a));
+  document.querySelectorAll("#gCorpo [data-n]").forEach(b=>b.onclick=()=>abrirExecutante(b.dataset.n));
+}
+function fechar(){$("#gaveta").classList.remove("on");$("#veu").classList.remove("on");$("#gaveta").setAttribute("aria-hidden","true");pilha=[];}
+$("#veu").onclick=fechar; document.addEventListener("keydown",e=>{if(e.key==="Escape")fechar();});
+
+function listaAgrupada(ats,recolher){
+  let h="";
+  DATA.linhas.forEach(l=>{
+    const al=ats.filter(a=>a.linha===l.nome); if(!al.length) return;
+    h+=`<div class="grupo-t" style="--c:${l.cor}">${esc(l.nome)}</div>`;
+    l.maquinas.forEach(m=>{
+      const am=al.filter(a=>a.maqId===m.id); if(!am.length) return;
+      const linhas=am.map(a=>`<button class="lin" data-a="${a.id}"><span>${esc(a.nome)}<small>${a.data?dBR(a.data):"sem data"}${a.os?" · OS "+esc(a.os):""}${a.executantes.length?" · "+esc(a.executantes.join(", ")):""}</small></span>${stHTML(a)}</button>`).join("");
+      if(m.unico){ h+=linhas; return; }
+      const ok=am.filter(a=>a.status==="Concluída").length;
+      if(recolher) h+=`<div class="maq-c"><button class="maq-h" aria-expanded="false"><span class="seta">›</span><span class="mn">${esc(m.nome)} ${m.impacto?impHTML(m.impacto):""}</span><span class="mc">${ok}/${am.length} concluídas</span></button><div class="maq-l">${linhas}</div></div>`;
+      else h+=`<div class="maq-t">${esc(m.nome)} ${m.impacto?impHTML(m.impacto):""}</div>`+linhas;
+    });
   });
-  $("#dHead").innerHTML = `<div class="av" style="background:${corAv(n)}">${ini(n)}</div><div><h3>${esc(n)}</h3><div class="sub-at">${at.length} atividade(s) · ${c("Concluída")} concluída(s)</div></div><button class="x" onclick="fechar()">×</button>`;
-  $("#dBody").innerHTML = `<h4 style="margin-top:4px">Atividades</h4>
-    ${at.map(a=>`<div class="mini" onclick="abrirAtiv('${a.id}')"><span style="flex:1"><b>${esc(a.maquina)}</b><br><span class="sub-at">${a.unico?esc(a.linha):esc(a.nome)}${a.data?" · "+dBR(a.data):""}</span></span>${pill(a.status)}</div>`).join("")}
-    <span class="chipf" style="display:inline-block;margin-top:6px" onclick="filtro.exec='${esc(n)}';fechar();tudo();">Filtrar a lista por ${esc(n.split(" ")[0])}</span>
-    <h4>Histórico — o que foi feito e quando</h4><div class="tl">${tl}</div>`;
-  abrir();
+  return h||`<div class="vazio">Nenhuma atividade com esses filtros.</div>`;
+}
+function ligarLista(el){
+  el.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>abrirAtividade(b.dataset.a));
+  el.querySelectorAll(".maq-h").forEach(b=>b.onclick=()=>{const c=b.parentElement;c.classList.toggle("aberta");b.setAttribute("aria-expanded",c.classList.contains("aberta"));});
+}
+/* lista com filtros próprios: abre recolhida por máquina; ao filtrar, mostra as atividades encontradas */
+let filtroLista={busca:"",local:"",maq:"",st:"",imp:"",resp:""};
+function abrirLista(k,inicial){
+  if(k){ // atalhos dos indicadores: lista já filtrada pelo indicador
+    const B=base();
+    const ats=k==="crit"?B.filter(ehCritica):B.filter(a=>efetivo(a)===k);
+    const tit=k==="crit"?"Pendentes / críticas":k;
+    pilha.push(()=>abrirLista(k));
+    mostrar(`<div><small>${ats.length} atividade(s)</small><h3>${esc(tit)}</h3></div>`,listaAgrupada(ats,false));
+    return;
+  }
+  if(inicial) filtroLista={busca:"",local:"",maq:"",st:"",imp:"",resp:"",...inicial};
+  pilha.push(()=>abrirLista("",null));
+  const op=(id,rot,vals,atual)=>`<label class="fl"><span>${rot}</span><select data-f="${id}"><option value="">Todos</option>${vals.map(v=>`<option ${v===atual?"selected":""}>${esc(v)}</option>`).join("")}</select></label>`;
+  const maqs=[...new Set(ATIV.filter(a=>!a.unico&&(!filtroLista.local||a.linha===filtroLista.local)).map(a=>a.maquina))];
+  mostrar(`<div><small id="lCont"></small><h3>Atividades</h3></div>`,
+    `<div class="fbar">
+       <label class="fl fbusca"><span>Buscar</span><input data-f="busca" type="search" placeholder="Atividade, máquina, OS ou responsável" value="${esc(filtroLista.busca)}"></label>
+       ${op("local","Local",DATA.linhas.map(l=>l.nome),filtroLista.local)}
+       ${op("maq","Máquina",maqs,filtroLista.maq)}
+       ${op("st","Status",Object.keys(ST),filtroLista.st)}
+       ${op("imp","Impacto",Object.keys(IMP),filtroLista.imp)}
+       ${op("resp","Responsável",[...new Set(ATIV.flatMap(a=>a.executantes))].sort((a,b)=>a.localeCompare(b)),filtroLista.resp)}
+       <button class="limpar" id="lLimpar">Limpar filtros</button>
+     </div><div id="lRes"></div>`);
+  const desenhar=()=>{
+    const f=filtroLista, b=f.busca.toLowerCase();
+    const ats=ATIV.filter(a=>(!f.local||a.linha===f.local)&&(!f.maq||a.maquina===f.maq)&&(!f.st||efetivo(a)===f.st)&&(!f.imp||a.impacto===f.imp)&&(!f.resp||a.executantes.includes(f.resp))
+      &&(!b||[a.nome,a.maquina,a.os,...a.executantes].join(" ").toLowerCase().includes(b)));
+    const filtrando=Object.values(f).some(Boolean);
+    $("#lCont").textContent=filtrando?`${ats.length} de ${ATIV.length} atividades`:`${ATIV.length} atividades · escolha um filtro ou abra uma máquina`;
+    $("#lRes").innerHTML=listaAgrupada(ats,!filtrando);
+    ligarLista($("#lRes"));
+  };
+  document.querySelectorAll("#gCorpo [data-f]").forEach(el=>{
+    const ev=el.tagName==="INPUT"?"oninput":"onchange";
+    el[ev]=()=>{filtroLista[el.dataset.f]=el.value; if(el.dataset.f==="local"){filtroLista.maq="";pilha.pop();abrirLista("",null);return;} desenhar();};
+  });
+  $("#lLimpar").onclick=()=>{pilha.pop();abrirLista("",{});};
+  desenhar();
+}
+function abrirLinha(nome){ abrirLista("",{local:nome}); }
+function corEv(h){return h.tipo==="status"?(ST[(h.texto.split("→")[1]||"").trim()]||"#94A3B8"):h.tipo==="update"?"#22C3E6":"#64748B";}
+function txtEv(h){return h.tipo==="status"?`Status: ${esc(h.texto)}`:h.tipo==="update"?`“${esc(h.texto)}”`:esc(h.texto);}
+function abrirAtividade(id){
+  const a=ATIV.find(x=>x.id===id); if(!a) return;
+  pilha.push(()=>abrirAtividade(id));
+  mostrar(`<div><small>${esc(a.linha)}${a.unico?"":" · "+esc(a.maquina)}</small><h3>${esc(a.nome)}</h3></div>`,
+   `${stHTML(a)}
+    <div class="dados" style="margin-top:10px"><div><span>Data</span><b>${a.data?dBR(a.data):"—"}</b></div><div><span>Ordem de serviço</span><b>${a.os?esc(a.os):"—"}</b></div><div><span>Departamento</span><b>${esc(a.dep)}</b></div><div><span>Impacto</span><b>${a.impacto?impHTML(a.impacto):"—"}</b></div></div>
+    <h4>Responsáveis</h4>${a.executantes.length?a.executantes.map(n=>`<button class="pes" data-n="${esc(n)}"><i>${ini(n)}</i>${esc(n)}</button>`).join(""):`<div class="nota">Sem executante definido no Monday.</div>`}
+    <h4>Histórico</h4><div class="tl">${[...a.historico].reverse().map(h=>`<div class="ev" style="--c:${corEv(h)}"><div class="q">${dBR(h.quando)} às ${h.quando.slice(11,16)} · ${esc(h.quem)}</div><div>${txtEv(h)}</div></div>`).join("")}</div>
+    <div class="nota">Mudanças de status e comentários feitos no Monday aparecem aqui automaticamente.</div>
+    <a class="ir" href="${a.unico?(DATA.board_url+"/pulses/"):SUB_URL}${a.id}" target="_blank" rel="noopener">Abrir no Monday ↗</a>`);
+}
+function abrirExecutante(n){
+  pilha.push(()=>abrirExecutante(n));
+  const ats=ATIV.filter(a=>a.executantes.includes(n));
+  const evs=ats.flatMap(a=>a.historico.map(h=>({h,a}))).sort((x,y)=>y.h.quando.localeCompare(x.h.quando));
+  let tl="",dia="";
+  evs.forEach(({h,a})=>{const d=h.quando.slice(0,10);if(d!==dia){dia=d;tl+=`<div class="grupo-t" style="--c:var(--verdeGV);font-size:14px">${dBR(d)}</div>`;}
+    tl+=`<div class="ev" style="--c:${corEv(h)}"><div class="q">${h.quando.slice(11,16)} · ${esc(a.unico?a.linha:a.maquina)}</div><div><b>${esc(a.nome)}</b>: ${txtEv(h)}</div><button class="lk" data-a="${a.id}">Ver atividade</button></div>`;});
+  mostrar(`<div><small>Responsável · ${ats.filter(a=>a.status==="Concluída").length} de ${ats.length} concluídas</small><h3>${esc(n)}</h3></div>`,
+    `<h4>Atividades</h4>${listaAgrupada(ats)}<h4>O que fez e quando</h4><div class="tl">${tl}</div>`);
 }
 
 /* ---------- filtros ---------- */
-$("#busca").oninput=e=>{filtro.busca=e.target.value;renderMaquinas();};
-$("#fLinha").onchange=e=>{filtro.linha=e.target.value;tudo();};
-$("#fDep").onchange=e=>{filtro.dep=e.target.value;tudo();};
-$("#fSt").onchange=e=>{filtro.status=e.target.value;tudo();};
-function tudo(){renderKpis();renderLinhas();renderTimeline();renderMaquinas();}
+[["#fLocal","local"],["#fDep","dep"],["#fSt","st"],["#fImp","imp"],["#fResp","resp"]].forEach(([id,k])=>$(id).onchange=e=>{filtro[k]=e.target.value;render();});
+$("#verTodas").onclick=()=>abrirLista("",{});
+
+/* exemplo para avaliação (só no protótipo; não altera o Monday) */
+$("#demo").onclick=()=>{
+  if(original){const o=original;original=null;$("#demo").textContent="Ver exemplo com a parada em andamento";aplicar(o);return;}
+  original=DATA; const d=JSON.parse(JSON.stringify(DATA)); let k=0;
+  const nomes=["Carlos","João Pedro","Marcos","Rafael","Diego","Paulo"];
+  d.linhas.forEach(l=>l.maquinas.forEach((m,i)=>m.atividades.forEach((a,j)=>{
+    k++; const r=(k*37+i*11+j*7)%100;
+    a.status=r<58?"Concluída":r<74?"Em Andamento":r<80?"Aguardando Material":"Programada";
+    a.data=`2026-12-${String(1+(k%15)).padStart(2,"0")}`; a.os=a.os||`OS-${48200+k}`;
+    if(!a.executantes.length) a.executantes=[nomes[k%6],nomes[(k+2)%6]].slice(0,1+(k%2));
+    if(a.status!=="Programada") a.historico.push({quando:`${a.data} 07:${String(10+k%40).padStart(2,"0")}`,quem:"Wesley",tipo:"status",texto:"Programada → Em Andamento"});
+    if(a.status==="Concluída") a.historico.push({quando:`${a.data} 15:${String(10+k%40).padStart(2,"0")}`,quem:"Wesley",tipo:"status",texto:"Em Andamento → Concluída"});
+    if(a.status==="Aguardando Material") a.historico.push({quando:`${a.data} 10:05`,quem:"Wesley",tipo:"update",texto:"Peça de reposição ainda não chegou ao almoxarifado."});
+  })));
+  $("#demo").textContent="Voltar aos dados reais"; aplicar(d);
+};
+
+function carregar(){
+  return fetch("data/manutencao.json?v="+Date.now(),{cache:"no-store"})
+    .then(r=>{if(!r.ok) throw 0;return r.json();})
+    .then(d=>{if(!original) aplicar(d); ajustarTV();})
+    .catch(()=>{if(!ATIV.length) aplicar(DADOS_EMBUTIDOS);});
+}
+
+/* ---------- modo TV ---------- */
+/* zoom faz o navegador redesenhar o texto no tamanho final (nítido); transform só é usado se o navegador não tiver zoom */
+const ZOOM_OK = CSS.supports && CSS.supports("zoom","1");
+function ajustarTV(){
+  const B=document.body;
+  if(!B.classList.contains("tv")) return;
+  const s=Math.min(innerWidth/1920, innerHeight/1080);
+  const dx=(innerWidth-1920*s)/2, dy=(innerHeight-1080*s)/2;
+  if(ZOOM_OK){ B.style.transform=""; B.style.zoom=s; B.style.left=(dx/s)+"px"; B.style.top=(dy/s)+"px"; }
+  else { B.style.transform=`translate(${dx}px,${dy}px) scale(${s})`; }
+}
+function modoTV(ligar){
+  document.body.classList.toggle("tv",ligar);
+  document.documentElement.classList.toggle("tvroot",ligar);
+  if(!ligar){ const B=document.body; B.style.transform=""; B.style.zoom=""; B.style.left=""; B.style.top=""; }
+  $("#btTV").textContent = ligar ? "Sair do modo TV" : "Modo TV";
+  try{ history.replaceState(null,"",ligar?"#tv":location.pathname+location.search); }catch(e){}
+  ajustarTV();
+}
+$("#btTV").onclick=()=>{
+  const ligar=!document.body.classList.contains("tv");
+  modoTV(ligar);
+  try{ if(ligar&&!document.fullscreenElement) document.documentElement.requestFullscreen().catch(()=>{}); if(!ligar&&document.fullscreenElement) document.exitFullscreen().catch(()=>{}); }catch(e){}
+};
+addEventListener("resize",()=>{ ajustarTV(); });
+/* esconde o cursor depois de 3 s parado */
+let tOcioso; addEventListener("mousemove",()=>{ document.body.classList.remove("ocioso"); clearTimeout(tOcioso); tOcioso=setTimeout(()=>document.body.classList.add("ocioso"),3000); });
+if(location.hash==="#tv") modoTV(true);
 carregar();
-setInterval(()=>{ if(!$("#drawer").classList.contains("on")) carregar(); }, 5*60*1000); // atualiza sozinho a cada 5 min
+setInterval(()=>{if(!$("#gaveta").classList.contains("on")) carregar();},5*60*1000);
 </script>
 </body>
 </html>
