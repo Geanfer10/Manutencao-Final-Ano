@@ -621,7 +621,7 @@ addEventListener("resize",()=>{ ajustarTV(); });
 let tOcioso; addEventListener("mousemove",()=>{ document.body.classList.remove("ocioso"); clearTimeout(tOcioso); tOcioso=setTimeout(()=>document.body.classList.add("ocioso"),3000); });
 if(location.hash==="#tv") modoTV(true);
 carregar();
-setInterval(()=>{if(!$("#gaveta").classList.contains("on")) carregar();},5*60*1000);
+setInterval(()=>{if(!$("#gaveta").classList.contains("on")) carregar();},30*1000); // só lê o arquivo do próprio site; não consulta o Monday
 </script>
 </body>
 </html>
