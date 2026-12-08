@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manutenção de Final de Ano 2026 · Painel Executivo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#0B6B3A; --verde2:#14894C; --verde-claro:#E8F5EC; --bg:#F4F7F5; --card:#fff;
+  --txt:#16231B; --mut:#66756B; --borda:#E1E8E3;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--txt);font-size:14px}
+.mono{font-family:'JetBrains Mono',monospace}
+header{background:linear-gradient(120deg,var(--verde),var(--verde2));color:#fff;padding:18px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+header .marca{font-size:11px;letter-spacing:.18em;opacity:.85;font-weight:600}
+header h1{font-size:22px;font-weight:800;margin-top:2px}
+header .sub{font-size:13px;opacity:.9;margin-top:2px}
+header .dir{text-align:right;font-size:12px;opacity:.95;line-height:1.5}
+header .dir b{font-family:'JetBrains Mono',monospace;font-size:13px}
+header a{color:#fff}
+main{padding:20px 28px 40px;max-width:1500px;margin:0 auto}
+.kpis{display:grid;grid-template-columns:1.6fr repeat(5,1fr);gap:12px}
+.kpi{background:var(--card);border:1px solid var(--borda);border-radius:12px;padding:14px 16px;cursor:pointer;transition:.15s;position:relative;overflow:hidden}
+.kpi:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.kpi.ativo{outline:2px solid var(--verde)}
+.kpi .rot{font-size:11px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.kpi .val{font-family:'JetBrains Mono',monospace;font-size:30px;font-weight:700;margin-top:4px}
+.kpi .bar{position:absolute;left:0;top:0;bottom:0;width:4px}
+.kpi.avanco{cursor:default}
+.kpi.avanco:hover{transform:none;box-shadow:none}
+.kpi.avanco .val{font-size:36px;color:var(--verde)}
+.prog{height:10px;background:#E4ECE6;border-radius:6px;overflow:hidden;margin-top:8px;display:flex}
+.prog span{display:block;height:100%}
+.prog.fino{height:6px;margin-top:0}
+.leg{display:flex;gap:10px;margin-top:6px;font-size:11px;color:var(--mut);flex-wrap:wrap}
+.secao{margin-top:18px}
+.secao>h2{font-size:15px;font-weight:800;margin-bottom:10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.secao>h2 small{font-weight:500;color:var(--mut);font-size:12px}
+.bloco{background:var(--card);border:1px solid var(--borda);border-radius:12px;padding:16px}
+/* linhas */
+.linhas{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.linha{background:var(--card);border:1px solid var(--borda);border-radius:12px;padding:12px 14px;cursor:pointer;transition:.15s;border-top:4px solid var(--c)}
+.linha:hover{box-shadow:0 4px 14px rgba(0,0,0,.06);transform:translateY(-1px)}
+.linha.sel{outline:2px solid var(--c)}
+.linha .ln{font-weight:800;font-size:13px;display:flex;justify-content:space-between;align-items:center}
+.linha .lp{font-family:'JetBrains Mono',monospace;font-size:22px;font-weight:700;color:var(--c)}
+.linha .lm{font-size:11px;color:var(--mut);margin-top:6px}
+.linha .lm b{font-family:'JetBrains Mono',monospace;color:var(--txt)}
+.linha .alerta{font-size:11px;color:#C62839;font-weight:700;margin-top:4px}
+/* dias */
+.dias{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+.dia{flex:1;min-width:54px;border:1px solid var(--borda);border-radius:10px;padding:8px 4px 6px;text-align:center;cursor:pointer;transition:.15s;background:#FAFCFB}
+.dia:hover{border-color:var(--verde2)}
+.dia.hoje{border:2px solid var(--verde)}
+.dia.sel{background:var(--verde);color:#fff;border-color:var(--verde)}
+.dia .dsem{font-size:10px;text-transform:uppercase;color:var(--mut);font-weight:600}
+.dia.sel .dsem{color:#D4EEDD}
+.dia .dnum{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:15px}
+.dia .pilha{height:40px;display:flex;flex-direction:column-reverse;margin:6px auto 4px;width:16px;border-radius:3px;overflow:hidden;background:#EEF2EF}
+.dia .qtd{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700}
+.semdata{display:flex;align-items:center;gap:12px;color:var(--mut);font-size:13px}
+.semdata b{font-family:'JetBrains Mono',monospace;color:var(--txt);font-size:18px}
+/* filtros */
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
+.filtros input,.filtros select{border:1px solid var(--borda);border-radius:8px;padding:8px 10px;font:inherit;background:#fff}
+.filtros input{min-width:260px}
+.chipf{background:var(--verde-claro);color:var(--verde);border-radius:20px;padding:5px 10px;font-size:12px;font-weight:600;cursor:pointer}
+.chipf:hover{background:#D3ECDB}
+.btn-l{border:1px solid var(--borda);background:#fff;border-radius:8px;padding:8px 10px;font:inherit;font-size:12px;cursor:pointer;color:var(--mut)}
+/* máquinas */
+.grupo-linha{margin-bottom:14px}
+.gl-tit{display:flex;align-items:center;gap:8px;font-weight:800;font-size:14px;color:var(--c);margin:4px 0 8px}
+.gl-tit small{color:var(--mut);font-weight:500;font-size:12px}
+.maq{background:#fff;border:1px solid var(--borda);border-left:4px solid var(--c);border-radius:10px;margin-bottom:8px;overflow:hidden}
+.maq-h{display:grid;grid-template-columns:24px 1fr 220px 120px;gap:12px;align-items:center;padding:12px 14px;cursor:pointer}
+.maq-h:hover{background:#F7FBF8}
+.seta{transition:.2s;color:var(--mut);font-size:12px}
+.maq.aberta .seta{transform:rotate(90deg)}
+.maq.unico .seta{font-size:9px;color:var(--c)}
+.maq-n{font-weight:700}
+.dep{font-size:10px;font-weight:700;padding:2px 7px;border-radius:5px;color:#fff;vertical-align:2px;margin-left:4px}
+.maq-n small{display:block;font-weight:500;color:var(--mut);font-size:11px;margin-top:2px}
+.maq-p{font-size:11px;color:var(--mut)}
+.maq-p .t{display:flex;justify-content:space-between;margin-bottom:4px}
+.maq-p b{font-family:'JetBrains Mono',monospace;color:var(--txt)}
+.maq-s{text-align:right}
+.maq-b{display:none;border-top:1px solid var(--borda)}
+.maq.aberta .maq-b{display:block}
+table{width:100%;border-collapse:collapse}
+th{background:#F7FAF8;text-align:left;font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);padding:8px 12px;font-weight:700}
+td{padding:9px 12px;border-top:1px solid #EEF2EF;vertical-align:middle;font-size:13px}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:#F7FBF8}
+.vazio-c{color:#B5C0B9;font-size:12px}
+.st{font-size:11px;font-weight:700;padding:4px 9px;border-radius:20px;color:#fff;white-space:nowrap;display:inline-block}
+.pes{display:inline-block;background:#EEF3F0;border-radius:12px;padding:2px 8px;font-size:11px;margin:1px 2px 1px 0;font-weight:600;cursor:pointer}
+.pes:hover{background:var(--verde);color:#fff}
+.vazio{text-align:center;color:var(--mut);padding:30px}
+/* drawer */
+.fundo{position:fixed;inset:0;background:rgba(10,20,14,.45);opacity:0;pointer-events:none;transition:.2s;z-index:10}
+.fundo.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(540px,100%);background:#fff;z-index:11;transform:translateX(100%);transition:.25s;display:flex;flex-direction:column;box-shadow:-10px 0 30px rgba(0,0,0,.15)}
+.drawer.on{transform:none}
+.dh{padding:18px 20px;border-bottom:1px solid var(--borda);display:flex;gap:12px;align-items:flex-start}
+.dh h3{font-size:17px;font-weight:800}
+.dh .x{margin-left:auto;border:none;background:#F0F5F1;width:32px;height:32px;border-radius:8px;font-size:18px;cursor:pointer;flex-shrink:0}
+.db{padding:16px 20px;overflow-y:auto;flex:1}
+.sub-at{font-size:12px;color:var(--mut)}
+.grid-info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.grid-info div{background:#F6F9F7;border-radius:8px;padding:8px 10px}
+.grid-info span{display:block;font-size:10px;text-transform:uppercase;color:var(--mut);font-weight:700;letter-spacing:.05em}
+.grid-info b{font-size:13px}
+.db h4{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:18px 0 10px}
+.tl{position:relative;padding-left:22px}
+.tl:before{content:"";position:absolute;left:7px;top:4px;bottom:4px;width:2px;background:#E1E8E3}
+.ev{position:relative;margin-bottom:14px}
+.ev .pt{position:absolute;left:-20px;top:3px;width:12px;height:12px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 2px #E1E8E3}
+.ev .qd{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--mut)}
+.ev .tx{margin-top:2px;line-height:1.45}
+.ev .ref{font-size:11px;color:var(--verde);font-weight:600;cursor:pointer;margin-top:2px}
+.dia-sep{font-size:11px;font-weight:800;color:var(--verde);margin:14px 0 8px;text-transform:uppercase;letter-spacing:.05em}
+.mini{border:1px solid var(--borda);border-radius:8px;padding:8px 10px;margin-bottom:6px;cursor:pointer;display:flex;gap:8px;align-items:center}
+.mini:hover{border-color:var(--verde2)}
+.av{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:15px;flex-shrink:0}
+.link-m{display:inline-block;margin-top:14px;font-size:12px;color:var(--verde);font-weight:700;text-decoration:none}
+.link-m:hover{text-decoration:underline}
+.dica{font-size:12px;color:var(--mut);background:#F6F9F7;border-radius:8px;padding:10px 12px;line-height:1.5}
+@media(max-width:1100px){.kpis{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){main,header{padding-left:14px;padding-right:14px}.kpis{grid-template-columns:1fr 1fr}.maq-h{grid-template-columns:20px 1fr 90px}.maq-p{display:none}.col-m{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="marca">GOIÁS VERDE · PCM LUZIÂNIA</div>
+    <h1>Manutenção de Final de Ano 2026</h1>
+    <div class="sub" id="periodo"></div>
+  </div>
+  <div class="dir">Atualizado em <b id="atualizado"></b><br><a id="lkBoard" target="_blank" rel="noopener">Abrir board no Monday ↗</a></div>
+</header>
+
+<main>
+  <div class="kpis" id="kpis"></div>
+
+  <div class="secao">
+    <h2>Linhas da fábrica <small>clique para filtrar</small></h2>
+    <div class="linhas" id="linhas"></div>
+  </div>
+
+  <div class="secao">
+    <h2>Linha do tempo da parada <small id="tlSub"></small></h2>
+    <div class="bloco" id="timeline"></div>
+  </div>
+
+  <div class="secao">
+    <h2>Máquinas e atividades <small id="contagem"></small></h2>
+    <div class="filtros">
+      <input id="busca" placeholder="Buscar máquina, atividade, OS ou executante…">
+      <select id="fLinha"><option value="">Todas as linhas</option></select>
+      <select id="fDep"><option value="">Todos os departamentos</option></select>
+      <select id="fSt"><option value="">Todos os status</option></select>
+      <button class="btn-l" id="btAbrir">Expandir todas</button>
+      <span id="chips"></span>
+    </div>
+    <div id="maquinas"></div>
+  </div>
+</main>
+
+<div class="fundo" id="fundo"></div>
+<aside class="drawer" id="drawer"><div class="dh" id="dHead"></div><div class="db" id="dBody"></div></aside>
+
+<script>
+/* Dados no formato do data/manutencao.json que o GitHub Actions vai gerar a partir do Monday */
+let DATA = {linhas:[]};
+let ATIV = [];
+let corLinha = {};
+let datasAll = [];
+
+const STATUS = {
+  "Programada":          "#579BFC",
+  "Em Andamento":        "#FDAB3D",
+  "Aguardando Material": "#DF2F4A",
+  "Concluída":           "#00C875",
+  "Cancelada":           "#9D50DD"
+};
+const DEP = {"Mecânica":"#1E9350","Elétrica":"#2E6FD9","Automação":"#E08A1E"};
+const ORDEM_ST = ["Concluída","Em Andamento","Aguardando Material","Programada"];
+const SUB_URL = "https://messigean18s-team.monday.com/boards/18440339616/pulses/";
+
+/* ---------- achatar: cada atividade conhece sua máquina e sua linha ---------- */
+
+
+/* ---------- utilidades ---------- */
+const $ = s=>document.querySelector(s);
+const dBR = iso=>{ if(!iso) return ""; const [y,m,d]=iso.slice(0,10).split("-"); return `${d}/${m}/${y}`; };
+const dtBR = s=>`${dBR(s)} ${s.slice(11,16)}`;
+const SEM = ["dom","seg","ter","qua","qui","sex","sáb"];
+const toDate = iso=>new Date(iso+"T12:00:00");
+const hojeISO = (()=>{const d=new Date();return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,10)})();
+const CORES_AV = ["#0B6B3A","#2E6FD9","#E08A1E","#9D50DD","#DF2F4A","#007EB5","#7F5347","#14894C","#C2185B"];
+const ini = n=>n.split(" ").map(p=>p[0]).slice(0,2).join("").toUpperCase();
+const corAv = n=>CORES_AV[[...n].reduce((a,c)=>a+c.charCodeAt(0),0)%CORES_AV.length];
+const esc = s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pctDe = lista=>{const v=lista.filter(a=>a.status!=="Cancelada");return v.length?Math.round(v.filter(a=>a.status==="Concluída").length/v.length*100):0};
+const barra = lista=>{const v=lista.filter(a=>a.status!=="Cancelada");return ORDEM_ST.map(s=>{const n=v.filter(a=>a.status===s).length;return n?`<span style="width:${n/v.length*100}%;background:${STATUS[s]}"></span>`:""}).join("")};
+const pill = s=>`<span class="st" style="background:${STATUS[s]||"#999"}">${esc(s||"—")}</span>`;
+
+const BASE = ()=>ATIV.filter(a=>!filtro.dep||a.dep===filtro.dep);
+const datasF = ()=>BASE().map(a=>a.data).filter(Boolean).sort();
+let filtro = {status:"",dia:"",linha:"",busca:"",exec:"",dep:""};
+const abertas = new Set();
+
+/* ---------- carga dos dados (data/manutencao.json, gerado pelo GitHub Actions) ---------- */
+function opcoes(sel, valores, rotuloTodos){
+  const atual = $(sel).value;
+  $(sel).innerHTML = `<option value="">${rotuloTodos}</option>` + valores.map(v=>`<option>${esc(v)}</option>`).join("");
+  $(sel).value = valores.includes(atual) ? atual : "";
+}
+function aplicarDados(d){
+  DATA = d;
+  ATIV = [];
+  DATA.linhas.forEach(l=>l.maquinas.forEach(m=>m.atividades.forEach(a=>ATIV.push({...a, maquina:m.nome, maqId:m.id, unico:!!m.unico, linha:l.nome, cor:l.cor, dep:a.departamento||m.departamento||"Sem departamento"}))));
+  corLinha = Object.fromEntries(DATA.linhas.map(l=>[l.nome,l.cor]));
+  datasAll = ATIV.map(a=>a.data).filter(Boolean).sort();
+  $("#periodo").textContent = datasAll.length ? `Parada programada de ${dBR(datasAll[0])} a ${dBR(datasAll[datasAll.length-1])}` : "Período da parada: datas ainda não definidas";
+  $("#atualizado").textContent = DATA.atualizado || "—";
+  if(DATA.board_url) $("#lkBoard").href = DATA.board_url;
+  opcoes("#fLinha", DATA.linhas.map(l=>l.nome), "Todas as linhas");
+  opcoes("#fDep", [...new Set([...Object.keys(DEP),...ATIV.map(a=>a.dep)])], "Todos os departamentos");
+  filtro.linha = $("#fLinha").value; filtro.dep = $("#fDep").value;
+  tudo();
+}
+function carregar(){
+  return fetch("data/manutencao.json?v="+Date.now(), {cache:"no-store"})
+    .then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(aplicarDados)
+    .catch(e=>{ if(!ATIV.length) $("#maquinas").innerHTML = `<div class="vazio bloco">Não foi possível carregar os dados (${esc(e.message)}). Tente atualizar a página.</div>`; });
+}
+Object.keys(STATUS).forEach(s=>$("#fSt").insertAdjacentHTML("beforeend",`<option>${s}</option>`));
+
+/* ---------- KPIs ---------- */
+function renderKpis(){
+  const val = BASE().filter(a=>a.status!=="Cancelada");
+  const ok = val.filter(a=>a.status==="Concluída").length;
+  const n = s=>BASE().filter(a=>a.status===s).length;
+  const nMaq = new Set(BASE().map(a=>a.maqId)).size;
+  let h = `<div class="kpi avanco"><div class="rot">Avanço da parada</div><div class="val">${pctDe(BASE())}%</div>
+    <div class="prog">${barra(BASE())}</div>
+    <div class="leg"><span><b class="mono">${ok}</b> de <b class="mono">${val.length}</b> atividades concluídas</span><span>· <b class="mono">${nMaq}</b> máquinas</span></div></div>`;
+  h += `<div class="kpi ${filtro.status===""?"ativo":""}" data-st=""><div class="bar" style="background:var(--verde)"></div><div class="rot">Atividades</div><div class="val">${BASE().length}</div></div>`;
+  ORDEM_ST.forEach(s=>{
+    h += `<div class="kpi ${filtro.status===s?"ativo":""}" data-st="${s}"><div class="bar" style="background:${STATUS[s]}"></div><div class="rot">${s}</div><div class="val" style="color:${STATUS[s]}">${n(s)}</div></div>`;
+  });
+  $("#kpis").innerHTML = h;
+  document.querySelectorAll(".kpi[data-st]").forEach(k=>k.onclick=()=>{filtro.status=k.dataset.st;$("#fSt").value=filtro.status;tudo();});
+}
+
+/* ---------- linhas ---------- */
+function renderLinhas(){
+  $("#linhas").innerHTML = DATA.linhas.map(l=>{
+    const at = BASE().filter(a=>a.linha===l.nome);
+    const n = s=>at.filter(a=>a.status===s).length;
+    const maqs = l.maquinas.filter(m=>at.some(a=>a.maqId===m.id));
+    const maqOk = maqs.filter(m=>at.filter(a=>a.maqId===m.id).every(a=>a.status==="Concluída"||a.status==="Cancelada")).length;
+    return `<div class="linha ${filtro.linha===l.nome?"sel":""}" style="--c:${l.cor}" data-l="${esc(l.nome)}">
+      <div class="ln"><span>${esc(l.nome)}</span><span class="lp">${pctDe(at)}%</span></div>
+      <div class="prog">${barra(at)}</div>
+      <div class="lm"><b>${n("Concluída")}</b>/<b>${at.filter(a=>a.status!=="Cancelada").length}</b> atividades · <b>${maqOk}</b>/<b>${maqs.length}</b> máquinas liberadas</div>
+      ${n("Em Andamento")?`<div class="lm" style="color:#B86E00;font-weight:700">● ${n("Em Andamento")} em andamento</div>`:""}
+      ${n("Aguardando Material")?`<div class="alerta">● ${n("Aguardando Material")} aguardando material</div>`:""}
+    </div>`;
+  }).join("");
+  document.querySelectorAll(".linha").forEach(x=>x.onclick=()=>{filtro.linha = filtro.linha===x.dataset.l?"":x.dataset.l;$("#fLinha").value=filtro.linha;tudo();});
+}
+
+/* ---------- linha do tempo ---------- */
+function renderTimeline(){
+  const datas = datasF();
+  const sem = BASE().filter(a=>!a.data).length;
+  if(!datas.length){
+    $("#tlSub").textContent = "";
+    $("#timeline").innerHTML = `<div class="semdata"><b>${sem}</b> atividades ainda sem data programada. Assim que a coluna <b style="font-size:13px;font-family:Inter">Data</b> for preenchida nos subelementos do Monday, os dias da parada aparecem aqui.</div>`;
+    return;
+  }
+  $("#tlSub").textContent = "clique num dia para filtrar" + (sem?` · ${sem} sem data`:"");
+  let h="", d=toDate(datas[0]), fim=toDate(datas[datas.length-1]);
+  const max = Math.max(1,...datas.map(x=>datas.filter(y=>y===x).length));
+  while(d<=fim){
+    const iso = d.toISOString().slice(0,10);
+    const doDia = BASE().filter(a=>a.data===iso);
+    const pilha = ORDEM_ST.map(s=>{const n=doDia.filter(a=>a.status===s).length;return n?`<span style="height:${n/max*100}%;background:${STATUS[s]}"></span>`:""}).join("");
+    h+=`<div class="dia ${iso===hojeISO?"hoje":""} ${filtro.dia===iso?"sel":""}" data-d="${iso}">
+      <div class="dsem">${iso===hojeISO?"hoje":SEM[d.getDay()]}</div><div class="dnum">${iso.slice(8,10)}</div>
+      <div class="pilha">${pilha}</div><div class="qtd">${doDia.length||"–"}</div></div>`;
+    d.setDate(d.getDate()+1);
+  }
+  $("#timeline").innerHTML = `<div class="dias">${h}</div>`;
+  document.querySelectorAll(".dia").forEach(x=>x.onclick=()=>{filtro.dia = filtro.dia===x.dataset.d?"":x.dataset.d;tudo();});
+}
+
+/* ---------- máquinas ---------- */
+function passa(a){
+  const b = filtro.busca.toLowerCase();
+  return (!filtro.status||a.status===filtro.status)&&(!filtro.dia||a.data===filtro.dia)&&(!filtro.linha||a.linha===filtro.linha)
+    &&(!filtro.exec||a.executantes.includes(filtro.exec))&&(!filtro.dep||a.dep===filtro.dep)
+    &&(!b||[a.nome,a.maquina,a.os,a.linha,...a.executantes].join(" ").toLowerCase().includes(b));
+}
+function renderMaquinas(){
+  const filtrando = filtro.status||filtro.dia||filtro.busca||filtro.exec||filtro.dep;
+  let total=0, html="";
+  DATA.linhas.forEach(l=>{
+    if(filtro.linha && filtro.linha!==l.nome) return;
+    let bl="";
+    l.maquinas.forEach(m=>{
+      const ats = ATIV.filter(a=>a.maqId===m.id);
+      const vis = ats.filter(passa);
+      if(!vis.length) return;
+      total += vis.length;
+      const ok = ats.filter(a=>a.status==="Concluída").length, val = ats.filter(a=>a.status!=="Cancelada").length;
+      const stM = ok===val&&val ? "Concluída" : ats.some(a=>a.status==="Aguardando Material") ? "Aguardando Material" : ats.some(a=>a.status==="Em Andamento"||a.status==="Concluída") ? "Em Andamento" : "Programada";
+      if(m.unico){
+        const a = vis[0];
+        bl += `<div class="maq unico" style="--c:${l.cor}"><div class="maq-h" data-a="${a.id}"><span class="seta">●</span>
+          <div class="maq-n">${esc(a.nome)} <span class="dep" style="background:${DEP[a.dep]||"#888"}">${esc(a.dep)}</span>
+            <small>${a.data?dBR(a.data):"sem data"}${a.os?" · OS "+esc(a.os):""}</small></div>
+          <div class="maq-p">${a.executantes.length?a.executantes.map(n=>`<span class="pes" data-n="${esc(n)}">${esc(n)}</span>`).join(""):'<span class="vazio-c">executantes a definir</span>'}</div>
+          <div class="maq-s">${pill(a.status)}</div></div></div>`;
+        return;
+      }
+      const aberta = abertas.has(m.id) || filtrando;
+      bl += `<div class="maq ${aberta?"aberta":""}" style="--c:${l.cor}" data-m="${m.id}">
+        <div class="maq-h"><span class="seta">▶</span>
+          <div class="maq-n">${esc(m.nome)} ${[...new Set(ats.map(a=>a.dep))].map(d=>`<span class="dep" style="background:${DEP[d]||"#888"}">${esc(d)}</span>`).join(" ")}<small>${ats.length} atividade${ats.length>1?"s":""}${filtrando&&vis.length!==ats.length?` · ${vis.length} no filtro`:""}</small></div>
+          <div class="maq-p"><div class="t"><span><b>${ok}</b>/<b>${val}</b> concluídas</span><b>${pctDe(ats)}%</b></div><div class="prog fino">${barra(ats)}</div></div>
+          <div class="maq-s">${pill(stM)}</div></div>
+        <div class="maq-b"><table><thead><tr><th>Atividade</th><th>Data</th><th class="col-m">OS</th><th>Executantes</th><th>Status</th></tr></thead><tbody>
+        ${vis.map(a=>`<tr data-a="${a.id}"><td>${esc(a.nome)}</td>
+          <td class="mono" style="font-size:12px">${a.data?dBR(a.data):'<span class="vazio-c">sem data</span>'}</td>
+          <td class="mono col-m" style="font-size:12px">${a.os?esc(a.os):'<span class="vazio-c">—</span>'}</td>
+          <td>${a.executantes.length?a.executantes.map(n=>`<span class="pes" data-n="${esc(n)}">${esc(n)}</span>`).join(""):'<span class="vazio-c">a definir</span>'}</td>
+          <td>${pill(a.status)}</td></tr>`).join("")}
+        </tbody></table></div></div>`;
+    });
+    if(bl) html += `<div class="grupo-linha"><div class="gl-tit" style="--c:${l.cor}">● ${esc(l.nome)}</div>${bl}</div>`;
+  });
+  $("#maquinas").innerHTML = html || `<div class="vazio bloco">Nenhuma atividade com esses filtros.</div>`;
+  $("#contagem").textContent = `${total} de ${BASE().length} atividades`;
+  document.querySelectorAll(".maq.unico .maq-h").forEach(h=>h.onclick=()=>abrirAtiv(h.dataset.a));
+  document.querySelectorAll(".maq.unico .pes").forEach(p=>p.onclick=e=>{e.stopPropagation();abrirExec(p.dataset.n);});
+  document.querySelectorAll(".maq:not(.unico) .maq-h").forEach(h=>h.onclick=()=>{const id=h.parentElement.dataset.m;abertas.has(id)?abertas.delete(id):abertas.add(id);h.parentElement.classList.toggle("aberta");});
+  document.querySelectorAll(".maq-b tr[data-a]").forEach(r=>r.onclick=()=>abrirAtiv(r.dataset.a));
+  document.querySelectorAll(".maq-b .pes").forEach(p=>p.onclick=e=>{e.stopPropagation();abrirExec(p.dataset.n);});
+  const c=[];
+  if(filtro.dia) c.push(["dia",`Dia ${dBR(filtro.dia)}`]);
+  if(filtro.exec) c.push(["exec",filtro.exec]);
+  $("#chips").innerHTML = c.map(([k,t])=>`<span class="chipf" data-k="${k}">${esc(t)} ✕</span>`).join(" ");
+  document.querySelectorAll(".chipf").forEach(x=>x.onclick=()=>{filtro[x.dataset.k]="";tudo();});
+}
+$("#btAbrir").onclick=()=>{
+  const todas = DATA.linhas.flatMap(l=>l.maquinas.filter(m=>!m.unico).map(m=>m.id));
+  if(abertas.size>=todas.length){abertas.clear();$("#btAbrir").textContent="Expandir todas";}
+  else{todas.forEach(i=>abertas.add(i));$("#btAbrir").textContent="Recolher todas";}
+  renderMaquinas();
+};
+
+/* ---------- drawer ---------- */
+const corEv = h=> h.tipo==="criou"?"#9FB3A7": h.tipo==="update"?"#2E6FD9" : (STATUS[(h.texto.split("→ ")[1]||"").trim()]||"#666");
+const iconeEv = t=> t==="criou"?"📝": t==="update"?"💬":"🔄";
+const txtEv = h=> h.tipo==="status"?`Status: <b>${esc(h.texto)}</b>`:esc(h.texto);
+function abrir(){ $("#drawer").classList.add("on"); $("#fundo").classList.add("on"); }
+function fechar(){ $("#drawer").classList.remove("on"); $("#fundo").classList.remove("on"); }
+$("#fundo").onclick=fechar; document.addEventListener("keydown",e=>{if(e.key==="Escape")fechar()});
+
+function abrirAtiv(id){
+  const a = ATIV.find(x=>x.id===id);
+  $("#dHead").innerHTML = `<div><div class="sub-at" style="color:${a.cor};font-weight:700">${esc(a.linha)}</div>
+     <h3 style="margin-top:2px">${esc(a.maquina)}</h3>${a.unico?"":`<div style="font-size:14px;margin-top:2px">${esc(a.nome)}</div>`}</div><button class="x" onclick="fechar()">×</button>`;
+  $("#dBody").innerHTML = `${pill(a.status)}
+    <div class="grid-info"><div style="grid-column:1/-1"><span>Departamento</span><b style="color:${DEP[a.dep]||"inherit"}">${esc(a.dep)}</b></div><div><span>Data programada</span><b class="mono">${a.data?dBR(a.data):"—"}</b></div><div><span>Ordem de Serviço</span><b class="mono">${a.os?esc(a.os):"—"}</b></div></div>
+    <h4>Executantes</h4>
+    ${a.executantes.length?a.executantes.map(n=>`<div class="mini" onclick="abrirExec('${esc(n)}')"><div class="av" style="background:${corAv(n)};width:30px;height:30px;font-size:11px">${ini(n)}</div><b>${esc(n)}</b><span style="margin-left:auto;font-size:11px;color:var(--verde);font-weight:600">ver histórico ›</span></div>`).join(""):`<div class="dica">Nenhum executante definido ainda.</div>`}
+    <h4>Histórico</h4>
+    <div class="tl">${[...a.historico].reverse().map(h=>`<div class="ev"><div class="pt" style="background:${corEv(h)}"></div>
+       <div class="qd">${dtBR(h.quando)} · ${esc(h.quem)}</div><div class="tx">${iconeEv(h.tipo)} ${txtEv(h)}</div></div>`).join("")}</div>
+    <div class="dica">O histórico mostra as mudanças de status e os comentários (atualizações) feitos nesta atividade no Monday.</div>
+    <a class="link-m" href="${a.unico?(DATA.board_url+"/pulses/"):SUB_URL}${a.id}" target="_blank" rel="noopener">Abrir no Monday ↗</a>`;
+  abrir();
+}
+
+function abrirExec(n){
+  const at = ATIV.filter(a=>a.executantes.includes(n));
+  const c = s=>at.filter(a=>a.status===s).length;
+  const evs = at.flatMap(a=>a.historico.map(h=>({h,a}))).sort((x,y)=>y.h.quando.localeCompare(x.h.quando));
+  let tl="", dAtual="";
+  evs.forEach(({h,a})=>{
+    const d=h.quando.slice(0,10);
+    if(d!==dAtual){dAtual=d;tl+=`<div class="dia-sep">${SEM[toDate(d).getDay()]} · ${dBR(d)}</div>`;}
+    tl+=`<div class="ev"><div class="pt" style="background:${corEv(h)}"></div><div class="qd">${h.quando.slice(11,16)} · ${esc(a.maquina)}</div>
+      <div class="tx">${iconeEv(h.tipo)} <b>${esc(a.nome)}</b> — ${h.tipo==="status"?"status "+esc(h.texto):esc(h.texto)}</div>
+      <div class="ref" onclick="abrirAtiv('${a.id}')">abrir atividade ›</div></div>`;
+  });
+  $("#dHead").innerHTML = `<div class="av" style="background:${corAv(n)}">${ini(n)}</div><div><h3>${esc(n)}</h3><div class="sub-at">${at.length} atividade(s) · ${c("Concluída")} concluída(s)</div></div><button class="x" onclick="fechar()">×</button>`;
+  $("#dBody").innerHTML = `<h4 style="margin-top:4px">Atividades</h4>
+    ${at.map(a=>`<div class="mini" onclick="abrirAtiv('${a.id}')"><span style="flex:1"><b>${esc(a.maquina)}</b><br><span class="sub-at">${a.unico?esc(a.linha):esc(a.nome)}${a.data?" · "+dBR(a.data):""}</span></span>${pill(a.status)}</div>`).join("")}
+    <span class="chipf" style="display:inline-block;margin-top:6px" onclick="filtro.exec='${esc(n)}';fechar();tudo();">Filtrar a lista por ${esc(n.split(" ")[0])}</span>
+    <h4>Histórico — o que foi feito e quando</h4><div class="tl">${tl}</div>`;
+  abrir();
+}
+
+/* ---------- filtros ---------- */
+$("#busca").oninput=e=>{filtro.busca=e.target.value;renderMaquinas();};
+$("#fLinha").onchange=e=>{filtro.linha=e.target.value;tudo();};
+$("#fDep").onchange=e=>{filtro.dep=e.target.value;tudo();};
+$("#fSt").onchange=e=>{filtro.status=e.target.value;tudo();};
+function tudo(){renderKpis();renderLinhas();renderTimeline();renderMaquinas();}
+carregar();
+setInterval(()=>{ if(!$("#drawer").classList.contains("on")) carregar(); }, 5*60*1000); // atualiza sozinho a cada 5 min
+</script>
+</body>
+</html>
