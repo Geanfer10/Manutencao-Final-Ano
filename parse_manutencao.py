@@ -184,8 +184,13 @@ def buscar_mudancas_status(api, sub_board_id):
 
 
 # ---------------------------------------------------------------- montagem
+def separar_lista(texto):
+    """Coluna suspensa (dropdown): cada opção marcada é um executante/equipe, separadas por vírgula."""
+    return [p.strip() for p in (texto or "").split(",") if p.strip()]
+
+
 def separar_nomes(texto):
-    """'andre/joão carlos, hudson' -> ['Andre', 'João Carlos', 'Hudson']"""
+    """Coluna de texto livre: 'andre/joão carlos, hudson' -> ['Andre', 'João Carlos', 'Hudson']"""
     for sep in ["/", ";", "\n"]:
         texto = texto.replace(sep, ",")
     return [p.strip().title() for p in texto.split(",") if p.strip()]
@@ -219,6 +224,7 @@ def montar(board_id, board, itens, mudancas):
         maquinas = []
         for it in [i for i in itens if i["group"]["id"] == g["id"]]:
             dep_maquina = coluna(it["column_values"], "departamento")
+            impacto_maquina = coluna(it["column_values"], "impacto")
             atividades = []
             subitens = it.get("subitems") or []
             for s in subitens:
@@ -230,8 +236,9 @@ def montar(board_id, board, itens, mudancas):
                     "status": coluna(s["column_values"], "status") or "Programada",
                     "data": coluna(s["column_values"], "data")[:10],
                     "os": coluna(s["column_values"], "n° os", "nº os", "no os", "os"),
-                    "executantes": separar_nomes(execs),
+                    "executantes": separar_lista(execs),
                     "departamento": coluna(s["column_values"], "departamento") or "",
+                    "impacto": coluna(s["column_values"], "impacto") or impacto_maquina,
                     "historico": hist,
                 })
             # Elemento sem subelementos (ex.: Construção Civil): o próprio elemento é a atividade
@@ -244,14 +251,16 @@ def montar(board_id, board, itens, mudancas):
                     "status": coluna(cv, "status") or "Programada",
                     "data": coluna(cv, "data")[:10],
                     "os": coluna(cv, "n° os", "nº os", "no os"),
-                    "executantes": separar_nomes(coluna(cv, "executante") or coluna(cv, "texto")),
+                    "executantes": separar_lista(coluna(cv, "executante")) or separar_nomes(coluna(cv, "texto")),
                     "departamento": "",
+                    "impacto": impacto_maquina,
                     "historico": historico(it, mudancas),
                 })
             maquinas.append({
                 "id": str(it["id"]),
                 "nome": it["name"],
                 "departamento": dep_maquina or "Sem departamento",
+                "impacto": impacto_maquina,
                 "unico": unico,
                 "atividades": atividades,
             })

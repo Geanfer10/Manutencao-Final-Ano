@@ -1,5 +1,5 @@
 {
- "atualizado": "08/12/2026 08:11",
+ "atualizado": "08/12/2026 08:54",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -17,7 +17,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Weder-Marivarley"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -25,7 +27,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568486847",
@@ -33,7 +36,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Weder-Marivarley"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -41,7 +46,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568486848",
@@ -49,7 +55,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Weder-Marivarley"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -57,7 +65,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568486849",
@@ -65,7 +74,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Weder-Marivarley"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -73,7 +84,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568486850",
@@ -81,7 +93,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Weder-Marivarley"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -89,7 +103,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568554690",
@@ -97,7 +112,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Weder-Marivarley"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:46",
@@ -105,7 +122,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568475006",
@@ -113,7 +131,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Weder-Marivarley"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:46",
@@ -121,7 +141,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568489975",
@@ -129,7 +150,10 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Weder",
+        "Weder-Marivarley"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:46",
@@ -137,10 +161,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Alto Impacto"
     },
     {
      "id": "13568401137",
@@ -153,7 +179,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Gian-Jose Bedeu"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -161,7 +189,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568486896",
@@ -169,7 +198,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Gian-Jose Bedeu"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -177,7 +208,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568486897",
@@ -185,7 +217,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Gian-Jose Bedeu"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -193,7 +227,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568486898",
@@ -201,7 +236,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Gian-Jose Bedeu"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -209,7 +246,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568486899",
@@ -217,7 +255,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Gian-Jose Bedeu"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -225,7 +265,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568471313",
@@ -233,7 +274,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Gian-Jose Bedeu"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:48",
@@ -241,7 +284,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568471298",
@@ -249,7 +293,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Gian-Jose Bedeu"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:48",
@@ -257,7 +303,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568471321",
@@ -265,7 +312,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Gian-Jose Bedeu"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:48",
@@ -273,10 +322,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Alto Impacto"
     },
     {
      "id": "13568411371",
@@ -289,7 +340,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Edmar-Anderson"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:38",
@@ -297,10 +350,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Baixo Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Baixo Impacto"
     },
     {
      "id": "13568401438",
@@ -313,7 +368,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Edmar-Anderson"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:38",
@@ -321,10 +378,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Baixo Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Baixo Impacto"
     },
     {
      "id": "13568425958",
@@ -337,7 +396,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Edmar-Anderson"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -345,7 +406,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568486902",
@@ -353,7 +415,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Edmar-Anderson"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -361,7 +425,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568486903",
@@ -369,7 +434,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Edmar-Anderson"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -377,7 +444,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568486904",
@@ -385,7 +453,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Edmar-Anderson"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -393,10 +463,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Alto Impacto"
     }
    ]
   },
@@ -415,7 +487,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -423,7 +497,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482586",
@@ -431,7 +506,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -439,7 +516,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482587",
@@ -447,7 +525,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -455,7 +535,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482588",
@@ -463,7 +544,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -471,7 +554,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482589",
@@ -479,7 +563,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -487,7 +573,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482591",
@@ -495,7 +582,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -503,7 +592,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482592",
@@ -511,7 +601,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -519,10 +611,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Alto Impacto"
     },
     {
      "id": "13568408809",
@@ -535,7 +629,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -543,7 +639,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482595",
@@ -551,7 +648,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -559,7 +658,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482596",
@@ -567,7 +667,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -575,7 +677,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482725",
@@ -583,7 +686,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -591,7 +696,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482726",
@@ -599,7 +705,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:42",
@@ -607,7 +715,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482727",
@@ -615,7 +724,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -623,7 +734,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       },
       {
        "id": "13568482728",
@@ -631,7 +743,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu- Jose Romulo"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -639,10 +753,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Alto Impacto"
     },
     {
      "id": "13568426002",
@@ -655,7 +771,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Lucimar-Levi"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -663,10 +781,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Baixo Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Baixo Impacto"
     },
     {
      "id": "13568435988",
@@ -679,7 +799,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Lucimar-Levi"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -687,10 +809,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Baixo Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Baixo Impacto"
     },
     {
      "id": "13568411486",
@@ -703,7 +827,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Jose romulo- Jose Rafel"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -711,7 +837,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Crítico"
       },
       {
        "id": "13568479744",
@@ -719,7 +846,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Jose romulo- Jose Rafel"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -727,7 +856,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Crítico"
       },
       {
        "id": "13568479746",
@@ -735,7 +865,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Jose romulo- Jose Rafel"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -743,7 +875,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Crítico"
       },
       {
        "id": "13568479747",
@@ -751,7 +884,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Jose romulo- Jose Rafel"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -759,10 +894,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Crítico"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Crítico"
     },
     {
      "id": "13568411370",
@@ -775,7 +912,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Equipe Geral"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -783,7 +922,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Crítico"
       },
       {
        "id": "13568479749",
@@ -791,7 +931,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Equipe Geral"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -799,7 +941,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Crítico"
       },
       {
        "id": "13568479822",
@@ -807,7 +950,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Equipe Geral"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -815,7 +960,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Crítico"
       },
       {
        "id": "13568479824",
@@ -823,7 +969,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Equipe Geral"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -831,7 +979,8 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Crítico"
       },
       {
        "id": "13568479826",
@@ -839,7 +988,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Equipe Geral"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:43",
@@ -847,10 +998,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Crítico"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Crítico"
     },
     {
      "id": "13568600270",
@@ -873,9 +1026,11 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Baixo Impacto"
       }
-     ]
+     ],
+     "impacto": "Baixo Impacto"
     }
    ]
   },
@@ -894,7 +1049,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Jose dos Santos"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -902,10 +1059,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Alto Impacto"
     },
     {
      "id": "13568435823",
@@ -918,7 +1077,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Luiz Gonzaga"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -926,10 +1087,41 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Alto Impacto"
+    },
+    {
+     "id": "13740033674",
+     "nome": "Encestador-Desencestador",
+     "departamento": "Mecânica",
+     "impacto": "Alto Impacto",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13740024710",
+       "nome": "Montagem é desmontagem",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [
+        "Lucimar-Levi"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-08 08:23",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -948,7 +1140,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Marcelo- montagem"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -956,10 +1150,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Crítico"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Crítico"
     },
     {
      "id": "13568408810",
@@ -972,7 +1168,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Dones"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -980,10 +1178,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Baixo Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Baixo Impacto"
     },
     {
      "id": "13568401439",
@@ -996,7 +1196,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Marcelo-montagem"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -1004,10 +1206,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Alto Impacto"
     },
     {
      "id": "13568436305",
@@ -1020,7 +1224,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Welligton"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -1028,10 +1234,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Alto Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Alto Impacto"
     },
     {
      "id": "13568425815",
@@ -1044,7 +1252,9 @@
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Montagem-terceiro"
+       ],
        "historico": [
         {
          "quando": "2026-11-17 09:39",
@@ -1052,10 +1262,12 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Baixo Impacto"
       }
      ],
-     "unico": false
+     "unico": false,
+     "impacto": "Baixo Impacto"
     }
    ]
   },
@@ -1066,7 +1278,7 @@
     {
      "id": "13569811289",
      "nome": "Construção de parede encaixotamento atomatados",
-     "departamento": "Sem departamento",
+     "departamento": "Const.Civil",
      "unico": true,
      "atividades": [
       {
@@ -1088,14 +1300,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Baixo Impacto"
       }
-     ]
+     ],
+     "impacto": "Baixo Impacto"
     },
     {
      "id": "13569842732",
      "nome": "pintura setor atomatados",
-     "departamento": "Sem departamento",
+     "departamento": "Const.Civil",
      "unico": true,
      "atividades": [
       {
@@ -1116,14 +1330,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Baixo Impacto"
       }
-     ]
+     ],
+     "impacto": "Baixo Impacto"
     },
     {
      "id": "13569851314",
      "nome": "pintura setor vegetais",
-     "departamento": "Sem departamento",
+     "departamento": "Const.Civil",
      "unico": true,
      "atividades": [
       {
@@ -1144,14 +1360,16 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Baixo Impacto"
       }
-     ]
+     ],
+     "impacto": "Baixo Impacto"
     },
     {
      "id": "13569865174",
      "nome": "construção de caixas de saida de agua no setor do despalhamento",
-     "departamento": "Sem departamento",
+     "departamento": "Const.Civil",
      "unico": true,
      "atividades": [
       {
@@ -1172,9 +1390,11 @@
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
-       ]
+       ],
+       "impacto": "Baixo Impacto"
       }
-     ]
+     ],
+     "impacto": "Baixo Impacto"
     }
    ]
   }
