@@ -1,5 +1,5 @@
 {
- "atualizado": "08/12/2026 20:53",
+ "atualizado": "09/12/2026 14:03",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1125,6 +1125,114 @@
        "historico": [
         {
          "quando": "2026-12-08 08:56",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13753513923",
+     "nome": "Cadenas TP-BJ 14 e 15",
+     "departamento": "Mecânica",
+     "impacto": "Crítico",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13753513923",
+       "nome": "Cadenas TP-BJ 14 e 15",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:03",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13753512769",
+     "nome": "Cadenas e transferidores TP-BJ 07, 08 e 09",
+     "departamento": "Mecânica",
+     "impacto": "Crítico",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13753512769",
+       "nome": "Cadenas e transferidores TP-BJ 07, 08 e 09",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:03",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13753510898",
+     "nome": "Cadenas TP-BJ 16, 17 e 18 (TP-BJ 03, 04 e 05)",
+     "departamento": "Mecânica",
+     "impacto": "Crítico",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13753510898",
+       "nome": "Cadenas TP-BJ 16, 17 e 18 (TP-BJ 03, 04 e 05)",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:03",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13753514314",
+     "nome": "Cadenas TP-BJ 11 e 12",
+     "departamento": "Mecânica",
+     "impacto": "Crítico",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13753514314",
+       "nome": "Cadenas TP-BJ 11 e 12",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:03",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
