@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 14:58",
+ "atualizado": "09/12/2026 14:59",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -478,7 +478,7 @@
      "id": "13754106049",
      "nome": "Stop de caixa Atomatados",
      "departamento": "Elétrica",
-     "impacto": "",
+     "impacto": "Baixo Impacto",
      "unico": false,
      "atividades": [
       {
@@ -494,7 +494,7 @@
         "João Victor"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:53",
@@ -1224,7 +1224,7 @@
      "id": "13754108058",
      "nome": "Robôs KUKA do encaixotamento (R1 e R2)",
      "departamento": "Automação",
-     "impacto": "",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -1240,7 +1240,7 @@
         "Kauan"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:53",
@@ -1263,7 +1263,7 @@
         "João Paulo"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:53",
@@ -1285,7 +1285,7 @@
         "Antonio"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:53",
@@ -1301,7 +1301,7 @@
      "id": "13754107493",
      "nome": "Painel das valvulas",
      "departamento": "Automação",
-     "impacto": "",
+     "impacto": "Baixo Impacto",
      "unico": false,
      "atividades": [
       {
@@ -1317,7 +1317,7 @@
         "João Victor"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:53",
@@ -1333,7 +1333,7 @@
      "id": "13754130823",
      "nome": "Sistema de visão",
      "departamento": "Automação",
-     "impacto": "",
+     "impacto": "Baixo Impacto",
      "unico": false,
      "atividades": [
       {
@@ -1349,7 +1349,7 @@
         "João Victor"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:53",
@@ -1365,7 +1365,7 @@
      "id": "13754132097",
      "nome": "Sistema de empilhamento de bandejas",
      "departamento": "Automação",
-     "impacto": "",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -1381,7 +1381,7 @@
         "Kauan"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:53",
@@ -1397,7 +1397,7 @@
      "id": "13754106050",
      "nome": "Transfer de bandeja (automação)",
      "departamento": "Automação",
-     "impacto": "",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -1413,7 +1413,7 @@
         "João Paulo"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:53",
@@ -2091,7 +2091,9 @@
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Wellington"
+       ],
        "departamento": "",
        "impacto": "Baixo Impacto",
        "historico": [
