@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 14:14",
+ "atualizado": "09/12/2026 14:15",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -380,7 +380,7 @@
      "id": "13753652887",
      "nome": "Esteirão das Mespacks A, B, C e D",
      "departamento": "Mecânica",
-     "impacto": "",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -393,7 +393,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:14",
@@ -413,7 +413,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:14",
@@ -1402,37 +1402,6 @@
      ]
     },
     {
-     "id": "13568401439",
-     "nome": "Esteiras de abastecimento",
-     "departamento": "Mecânica",
-     "impacto": "Alto Impacto",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13568421122",
-       "nome": "Troca dos guias",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "",
-       "executantes": [
-        "Marcelo-montagem"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:39",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "13568436305",
      "nome": "Bombas BL do flotador",
      "departamento": "Mecânica",
@@ -1570,7 +1539,7 @@
      "id": "13753522279",
      "nome": "Linha de despalhamento",
      "departamento": "Mecânica",
-     "impacto": "",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -1588,7 +1557,7 @@
         "Leandro Rodrigues Moraes"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:04",
@@ -1613,7 +1582,7 @@
         "Leandro Rodrigues Moraes"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:04",
@@ -1638,7 +1607,7 @@
         "Leandro Rodrigues Moraes"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:04",
@@ -1654,7 +1623,7 @@
      "id": "13753511046",
      "nome": "Túnel de descarga do milho",
      "departamento": "Mecânica",
-     "impacto": "",
+     "impacto": "Crítico",
      "unico": false,
      "atividades": [
       {
@@ -1670,7 +1639,7 @@
         "Paulo Ricardo Gomes"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-12-09 14:04",
@@ -1692,7 +1661,7 @@
         "Marcelo- montagem"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-11-17 09:39",
