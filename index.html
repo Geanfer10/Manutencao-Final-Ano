@@ -785,6 +785,10 @@ body.tv .head{margin-bottom:10px}
 .crit-ch b{color:var(--txt);font-size:12.5px}
 body.tv .crit-top{margin-bottom:8px;padding:8px 12px}
 body.tv .alert:nth-of-type(n+4){display:none}
+
+/* 3 KPIs ao lado do total */
+.kpirow.c9{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.kpirow.c9{grid-template-columns:1fr}}
 </style></head><body>
 <div class="bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <header class="top"><div class="top-in">
@@ -1092,7 +1096,6 @@ function kpis(B,c,LOC){
   const crit=V.filter(a=>!fechada(a)&&a.impacto==="Crítico").length;
   return kpi("Atrasada","Em atraso",c["Atrasada"],"var(--atr)",pct(c["Atrasada"],t)+"% do total",
            c["Atrasada"]?`maior atraso: <b>${atrMax}</b> ${atrMax===1?"dia":"dias"}`:`<b>${crit}</b> de impacto crítico em aberto`,"atraso")
-   + kpi("Aguardando Material","Aguardando material",c["Aguardando Material"],"#D9861C",pct(c["Aguardando Material"],t)+"% do total","paradas por falta de peça","mat")
    + kpi("Em Andamento","Em andamento",c["Em Andamento"],"var(--and)",pct(c["Em Andamento"],t)+"% do total",`<b>${hoje}</b> previstas para hoje`,"and")
    + kpi("Concluída","Concluídas",c["Concluída"],"var(--ok)",pct(c["Concluída"],t)+"% do total",`<b>${lib}</b> de ${maqs.length} máquinas liberadas`,"ok");
 }
