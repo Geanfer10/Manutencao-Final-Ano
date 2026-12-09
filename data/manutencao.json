@@ -381,15 +381,35 @@
      "nome": "Esteirão das Mespacks A, B, C e D",
      "departamento": "Mecânica",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13753652887",
-       "nome": "Esteirão das Mespacks A, B, C e D",
+       "id": "13753642847",
+       "nome": "Revisão das engrenagens",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-22",
+       "dias": "22/12",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:14",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13753642849",
+       "nome": "Revisão dos rolamentos",
+       "status": "Programada",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-22",
+       "dias": "22/12",
        "os": "",
        "executantes": [],
        "departamento": "",
@@ -410,15 +430,35 @@
      "nome": "Encaixotamento Atomatados (Mespacks E e F)",
      "departamento": "Mecânica",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13753642875",
-       "nome": "Encaixotamento Atomatados (Mespacks E e F)",
+       "id": "13753642851",
+       "nome": "Revisão das engrenagens",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-22",
+       "dias": "22/12",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:14",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13753642852",
+       "nome": "Revisão dos rolamentos",
+       "status": "Programada",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-22",
+       "dias": "22/12",
        "os": "",
        "executantes": [],
        "departamento": "",
@@ -1306,24 +1346,22 @@
      "nome": "Esteirão de milho",
      "departamento": "Mecânica",
      "impacto": "Crítico",
-     "unico": false,
+     "unico": true,
      "atividades": [
       {
-       "id": "13568449696",
-       "nome": "Troca da corrente e engrenagem",
+       "id": "13568425549",
+       "nome": "Esteirão de milho",
        "status": "Programada",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [
-        "Marcelo- montagem"
-       ],
+       "executantes": [],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
         {
-         "quando": "2026-11-17 09:39",
+         "quando": "2026-11-17 09:38",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
@@ -1636,6 +1674,28 @@
        "historico": [
         {
          "quando": "2026-12-09 14:04",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13568449696",
+       "nome": "Troca da corrente e engrenagem",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Marcelo- montagem"
+       ],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-11-17 09:39",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
