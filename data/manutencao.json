@@ -173,6 +173,29 @@
          "texto": "Atividade cadastrada"
         }
        ]
+      },
+      {
+       "id": "13753502224",
+       "nome": "Substituição do pasteurizador",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [
+        "Elenilton Aparecido A. Pereira",
+        "Edvan Santos Cruz",
+        "Josias de Souza Ferreira",
+        "Brenner Soares da Silva"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:04",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
       }
      ]
     },
@@ -1165,12 +1188,13 @@
      "atividades": [
       {
        "id": "13568420937",
-       "nome": "Revisão geral",
+       "nome": "Troca do rolamento do eixo árvore da enchedeira (S2)",
        "status": "Programada",
        "data": "",
        "os": "",
        "executantes": [
-        "Jose dos Santos"
+        "José dos Santos Silva",
+        "Luis Gonzaga R. Severo"
        ],
        "departamento": "",
        "impacto": "Alto Impacto",
@@ -1194,18 +1218,61 @@
      "atividades": [
       {
        "id": "13568449205",
-       "nome": "Revisão geral",
+       "nome": "Troca do tanque de salmoura (S1)",
        "status": "Programada",
        "data": "",
        "os": "",
        "executantes": [
-        "Luiz Gonzaga"
+        "José dos Santos Silva",
+        "Luis Gonzaga R. Severo"
        ],
        "departamento": "",
        "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-11-17 09:39",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13753502216",
+       "nome": "Revisão do embuchamento da recravadeira (S1)",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [
+        "José dos Santos Silva",
+        "Luis Gonzaga R. Severo"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:04",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13753502218",
+       "nome": "Troca das guias de latas (S1)",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [
+        "José dos Santos Silva",
+        "Luis Gonzaga R. Severo"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:04",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
@@ -1374,12 +1441,15 @@
      "atividades": [
       {
        "id": "13568420826",
-       "nome": "Troca do branqueador",
+       "nome": "Troca do branqueador da esteira de seleção 01 e retort",
        "status": "Programada",
        "data": "",
        "os": "",
        "executantes": [
-        "Montagem-terceiro"
+        "Elenilton Aparecido A. Pereira",
+        "Edvan Santos Cruz",
+        "Josias de Souza Ferreira",
+        "Brenner Soares da Silva"
        ],
        "departamento": "",
        "impacto": "Baixo Impacto",
@@ -1462,20 +1532,71 @@
      "nome": "Linha de despalhamento",
      "departamento": "Mecânica",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13753522279",
-       "nome": "Linha de despalhamento",
+       "id": "13753502219",
+       "nome": "Revisão das bases das esteiras de transporte de milho, sabugo e palha",
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Marcelo Oliveira Faria",
+        "Dione Barbosa Neves",
+        "Wellington Donizeti Henrique",
+        "Leandro Rodrigues Moraes"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
         {
-         "quando": "2026-12-09 14:03",
+         "quando": "2026-12-09 14:04",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13753502220",
+       "nome": "Revisão dos picadores de palha",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [
+        "Marcelo Oliveira Faria",
+        "Dione Barbosa Neves",
+        "Wellington Donizeti Henrique",
+        "Leandro Rodrigues Moraes"
+       ],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:04",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13753502221",
+       "nome": "Revisão de rolamentos e engrenagens de todas as esteiras",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [
+        "Marcelo Oliveira Faria",
+        "Dione Barbosa Neves",
+        "Wellington Donizeti Henrique",
+        "Leandro Rodrigues Moraes"
+       ],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:04",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
@@ -1489,20 +1610,23 @@
      "nome": "Túnel de descarga do milho",
      "departamento": "Mecânica",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13753511046",
-       "nome": "Túnel de descarga do milho",
+       "id": "13753502222",
+       "nome": "Pintura do túnel de descarga",
        "status": "Programada",
        "data": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Iranildo Batista de Araújo",
+        "Paulo Ricardo Gomes"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
         {
-         "quando": "2026-12-09 14:03",
+         "quando": "2026-12-09 14:04",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
