@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 14:55",
+ "atualizado": "09/12/2026 14:57",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1332,7 +1332,7 @@
     {
      "id": "13754130823",
      "nome": "Sistema de visão",
-     "departamento": "Elétrica",
+     "departamento": "Automação",
      "impacto": "",
      "unico": false,
      "atividades": [
@@ -2037,6 +2037,35 @@
        "historico": [
         {
          "quando": "2026-11-17 11:41",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13754185549",
+     "nome": "Embutir barreira  de segurança do sistema do transfer",
+     "departamento": "Const.Civil",
+     "impacto": "Baixo Impacto",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13754185549",
+       "nome": "Embutir barreira  de segurança do sistema do transfer",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:57",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
