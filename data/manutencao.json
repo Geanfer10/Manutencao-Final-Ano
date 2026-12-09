@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 14:54",
+ "atualizado": "09/12/2026 14:55",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1299,14 +1299,14 @@
     },
     {
      "id": "13754107493",
-     "nome": "Painel das volteadoras",
-     "departamento": "Elétrica",
+     "nome": "Painel das valvulas",
+     "departamento": "Automação",
      "impacto": "",
      "unico": false,
      "atividades": [
       {
        "id": "13754119679",
-       "nome": "Revisão do painel das volteadoras",
+       "nome": "Revisão do painel das valvulas",
        "status": "Programada",
        "data": "",
        "data_fim": "",
