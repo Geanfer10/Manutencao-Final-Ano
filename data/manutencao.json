@@ -426,55 +426,6 @@
      ]
     },
     {
-     "id": "13753642875",
-     "nome": "Encaixotamento Atomatados (Mespacks E e F)",
-     "departamento": "Mecânica",
-     "impacto": "Crítico",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13753642851",
-       "nome": "Revisão das engrenagens",
-       "status": "Programada",
-       "data": "2026-12-22",
-       "data_fim": "2026-12-22",
-       "dias": "22/12",
-       "os": "",
-       "executantes": [],
-       "departamento": "",
-       "impacto": "Crítico",
-       "historico": [
-        {
-         "quando": "2026-12-09 14:14",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13753642852",
-       "nome": "Revisão dos rolamentos",
-       "status": "Programada",
-       "data": "2026-12-22",
-       "data_fim": "2026-12-22",
-       "dias": "22/12",
-       "os": "",
-       "executantes": [],
-       "departamento": "",
-       "impacto": "Crítico",
-       "historico": [
-        {
-         "quando": "2026-12-09 14:14",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "13754106049",
      "nome": "Stop de caixa Atomatados",
      "departamento": "Elétrica",
