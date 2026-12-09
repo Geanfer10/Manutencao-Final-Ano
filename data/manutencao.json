@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 14:57",
+ "atualizado": "09/12/2026 14:58",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2060,7 +2060,9 @@
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Wellington"
+       ],
        "departamento": "",
        "impacto": "Baixo Impacto",
        "historico": [
