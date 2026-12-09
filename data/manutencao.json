@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 14:53",
+ "atualizado": "09/12/2026 14:54",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1223,7 +1223,7 @@
     {
      "id": "13754108058",
      "nome": "Robôs KUKA do encaixotamento (R1 e R2)",
-     "departamento": "Elétrica",
+     "departamento": "Automação",
      "impacto": "",
      "unico": false,
      "atividades": [
@@ -1364,7 +1364,7 @@
     {
      "id": "13754132097",
      "nome": "Sistema de empilhamento de bandejas",
-     "departamento": "Elétrica",
+     "departamento": "Automação",
      "impacto": "",
      "unico": false,
      "atividades": [
@@ -1395,14 +1395,14 @@
     },
     {
      "id": "13754106050",
-     "nome": "Transfer de bandeja (elétrica)",
-     "departamento": "Elétrica",
+     "nome": "Transfer de bandeja (automação)",
+     "departamento": "Automação",
      "impacto": "",
      "unico": false,
      "atividades": [
       {
        "id": "13754119676",
-       "nome": "Revisão elétrica do transfer",
+       "nome": "Revisão do transfer (automação)",
        "status": "Programada",
        "data": "",
        "data_fim": "",
