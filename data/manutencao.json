@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 14:03",
+ "atualizado": "09/12/2026 14:04",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -868,7 +868,8 @@
        "data": "",
        "os": "",
        "executantes": [
-        "Jose romulo- Jose Rafel"
+        "José Rômulo Alves Oliveira",
+        "Edimar da Silva Santos"
        ],
        "departamento": "",
        "impacto": "Crítico",
@@ -888,7 +889,8 @@
        "data": "",
        "os": "",
        "executantes": [
-        "Jose romulo- Jose Rafel"
+        "José Rômulo Alves Oliveira",
+        "Edimar da Silva Santos"
        ],
        "departamento": "",
        "impacto": "Crítico",
@@ -903,12 +905,13 @@
       },
       {
        "id": "13568479746",
-       "nome": "Verificação das correntes",
+       "nome": "Troca das correntes",
        "status": "Programada",
        "data": "",
        "os": "",
        "executantes": [
-        "Jose romulo- Jose Rafel"
+        "José Rômulo Alves Oliveira",
+        "Edimar da Silva Santos"
        ],
        "departamento": "",
        "impacto": "Crítico",
@@ -923,12 +926,13 @@
       },
       {
        "id": "13568479747",
-       "nome": "Verificação dos guias",
+       "nome": "Troca das guias",
        "status": "Programada",
        "data": "",
        "os": "",
        "executantes": [
-        "Jose romulo- Jose Rafel"
+        "José Rômulo Alves Oliveira",
+        "Edimar da Silva Santos"
        ],
        "departamento": "",
        "impacto": "Crítico",
@@ -944,106 +948,119 @@
      ]
     },
     {
-     "id": "13568411370",
-     "nome": "Correntes transferidoras de bandeja",
+     "id": "13753512769",
+     "nome": "Cadenas e transferidores TP-BJ 07, 08 e 09",
      "departamento": "Mecânica",
      "impacto": "Crítico",
      "unico": false,
      "atividades": [
       {
-       "id": "13568479748",
-       "nome": "Verificar roldanas",
+       "id": "13753492105",
+       "nome": "Revisão das cadenas e transferidores de bandejas",
        "status": "Programada",
        "data": "",
        "os": "",
        "executantes": [
-        "Equipe Geral"
+        "José Aparecido Q. de Jesus",
+        "Weder da Silva Vieira",
+        "José Rafael C. Caixeta"
        ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
         {
-         "quando": "2026-11-17 09:43",
+         "quando": "2026-12-09 14:03",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "13753514314",
+     "nome": "Cadenas TP-BJ 11 e 12",
+     "departamento": "Mecânica",
+     "impacto": "Crítico",
+     "unico": false,
+     "atividades": [
       {
-       "id": "13568479749",
-       "nome": "Troca das correntes",
+       "id": "13753492107",
+       "nome": "Revisão geral das cadenas",
        "status": "Programada",
        "data": "",
        "os": "",
        "executantes": [
-        "Equipe Geral"
+        "Elizeu Fernandes da Cunha",
+        "Elizan da Silva Queiroz"
        ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
         {
-         "quando": "2026-11-17 09:43",
+         "quando": "2026-12-09 14:03",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "13753513923",
+     "nome": "Cadenas TP-BJ 14 e 15",
+     "departamento": "Mecânica",
+     "impacto": "Crítico",
+     "unico": false,
+     "atividades": [
       {
-       "id": "13568479822",
-       "nome": "Troca dos rolamentos",
+       "id": "13753492135",
+       "nome": "Revisão geral das cadenas",
        "status": "Programada",
        "data": "",
        "os": "",
        "executantes": [
-        "Equipe Geral"
+        "Anderson Pereira de Andrade",
+        "Gian Carlos da Silva Santos"
        ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
         {
-         "quando": "2026-11-17 09:43",
+         "quando": "2026-12-09 14:03",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "13753510898",
+     "nome": "Cadenas TP-BJ 16, 17 e 18 (TP-BJ 03, 04 e 05)",
+     "departamento": "Mecânica",
+     "impacto": "Crítico",
+     "unico": false,
+     "atividades": [
       {
-       "id": "13568479824",
-       "nome": "Troca da guia UHMW",
+       "id": "13753492137",
+       "nome": "Revisão geral das cadenas",
        "status": "Programada",
        "data": "",
        "os": "",
        "executantes": [
-        "Equipe Geral"
+        "Cristiano Pereira de Andrade",
+        "Alan Marques Jerônimo de Lima",
+        "Marivanrley Divino Barbosa"
        ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
         {
-         "quando": "2026-11-17 09:43",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568479826",
-       "nome": "Revisar redutores",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Equipe Geral"
-       ],
-       "departamento": "",
-       "impacto": "Crítico",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:43",
+         "quando": "2026-12-09 14:03",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
@@ -1125,128 +1142,6 @@
        "historico": [
         {
          "quando": "2026-12-08 08:56",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "13753513923",
-     "nome": "Cadenas TP-BJ 14 e 15",
-     "departamento": "Mecânica",
-     "impacto": "Crítico",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13753492135",
-       "nome": "Revisão geral das cadenas",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Anderson Pereira de Andrade",
-        "Gian Carlos da Silva Santos"
-       ],
-       "departamento": "",
-       "impacto": "Crítico",
-       "historico": [
-        {
-         "quando": "2026-12-09 14:03",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "13753512769",
-     "nome": "Cadenas e transferidores TP-BJ 07, 08 e 09",
-     "departamento": "Mecânica",
-     "impacto": "Crítico",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13753492105",
-       "nome": "Revisão das cadenas e transferidores de bandejas",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "José Aparecido Q. de Jesus",
-        "Weder da Silva Vieira",
-        "José Rafael C. Caixeta"
-       ],
-       "departamento": "",
-       "impacto": "Crítico",
-       "historico": [
-        {
-         "quando": "2026-12-09 14:03",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "13753510898",
-     "nome": "Cadenas TP-BJ 16, 17 e 18 (TP-BJ 03, 04 e 05)",
-     "departamento": "Mecânica",
-     "impacto": "Crítico",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13753492137",
-       "nome": "Revisão geral das cadenas",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Cristiano Pereira de Andrade",
-        "Alan Marques Jerônimo de Lima",
-        "Marivanrley Divino Barbosa"
-       ],
-       "departamento": "",
-       "impacto": "Crítico",
-       "historico": [
-        {
-         "quando": "2026-12-09 14:03",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "13753514314",
-     "nome": "Cadenas TP-BJ 11 e 12",
-     "departamento": "Mecânica",
-     "impacto": "Crítico",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13753492107",
-       "nome": "Revisão geral das cadenas",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Elizeu Fernandes da Cunha",
-        "Elizan da Silva Queiroz"
-       ],
-       "departamento": "",
-       "impacto": "Crítico",
-       "historico": [
-        {
-         "quando": "2026-12-09 14:03",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
@@ -1554,6 +1449,60 @@
        "historico": [
         {
          "quando": "2026-12-08 09:54",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13753522279",
+     "nome": "Linha de despalhamento",
+     "departamento": "Mecânica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13753522279",
+       "nome": "Linha de despalhamento",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:03",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13753511046",
+     "nome": "Túnel de descarga do milho",
+     "departamento": "Mecânica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13753511046",
+       "nome": "Túnel de descarga do milho",
+       "status": "Programada",
+       "data": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:03",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
