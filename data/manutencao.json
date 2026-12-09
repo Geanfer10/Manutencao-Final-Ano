@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 14:04",
+ "atualizado": "09/12/2026 14:14",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -18,6 +18,8 @@
        "nome": "Revisão do carro móvel",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Weder-Marivarley"
@@ -38,6 +40,8 @@
        "nome": "Revisão do bico de dosagem",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Weder-Marivarley"
@@ -58,6 +62,8 @@
        "nome": "Revisão do esticador",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Weder-Marivarley"
@@ -78,6 +84,8 @@
        "nome": "Revisão da mordaça superior",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Weder-Marivarley"
@@ -98,6 +106,8 @@
        "nome": "Revisão da faca",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Weder-Marivarley"
@@ -118,6 +128,8 @@
        "nome": "Esteira taliscada",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Weder-Marivarley"
@@ -138,6 +150,8 @@
        "nome": "Empurrador de embalagem",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Weder-Marivarley"
@@ -158,6 +172,8 @@
        "nome": "Esteira indexada",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Weder",
@@ -178,7 +194,9 @@
        "id": "13753502224",
        "nome": "Substituição do pasteurizador",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
+       "dias": "22/12 a 05/01",
        "os": "",
        "executantes": [
         "Elenilton Aparecido A. Pereira",
@@ -200,175 +218,6 @@
      ]
     },
     {
-     "id": "13568401137",
-     "nome": "Mespack F",
-     "departamento": "Mecânica",
-     "impacto": "Alto Impacto",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13568486851",
-       "nome": "Revisão do carro móvel",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Gian-Jose Bedeu"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:42",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568486896",
-       "nome": "Revisão do bico de dosagem",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Gian-Jose Bedeu"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:42",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568486897",
-       "nome": "Revisão do esticador",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Gian-Jose Bedeu"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:42",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568486898",
-       "nome": "Revisão da mordaça superior",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Gian-Jose Bedeu"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:42",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568486899",
-       "nome": "Revisão da faca",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Gian-Jose Bedeu"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:42",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568471313",
-       "nome": "Esteira taliscada",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Gian-Jose Bedeu"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:48",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568471298",
-       "nome": "Empurrador de embalagem",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Gian-Jose Bedeu"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:48",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568471321",
-       "nome": "Esteira indexada",
-       "status": "Programada",
-       "data": "",
-       "os": "",
-       "executantes": [
-        "Gian-Jose Bedeu"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:48",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "13568411371",
      "nome": "Formadora de caixa Atomatados",
      "departamento": "Mecânica",
@@ -380,6 +229,8 @@
        "nome": "Revisão geral",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Edmar-Anderson"
@@ -409,6 +260,8 @@
        "nome": "Revisão geral",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Edmar-Anderson"
@@ -438,6 +291,8 @@
        "nome": "Verificar esteiras",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Edmar-Anderson"
@@ -458,6 +313,8 @@
        "nome": "Verificar rolamentos",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Edmar-Anderson"
@@ -478,6 +335,8 @@
        "nome": "Verificar rodas dentadas",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Edmar-Anderson"
@@ -498,6 +357,8 @@
        "nome": "Verificar redutor",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Edmar-Anderson"
@@ -507,6 +368,64 @@
        "historico": [
         {
          "quando": "2026-11-17 09:42",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13753652887",
+     "nome": "Esteirão das Mespacks A, B, C e D",
+     "departamento": "Mecânica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13753652887",
+       "nome": "Esteirão das Mespacks A, B, C e D",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:14",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13753642875",
+     "nome": "Encaixotamento Atomatados (Mespacks E e F)",
+     "departamento": "Mecânica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13753642875",
+       "nome": "Encaixotamento Atomatados (Mespacks E e F)",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:14",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
@@ -533,6 +452,8 @@
        "nome": "Revisão do carro móvel",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -553,6 +474,8 @@
        "nome": "Revisão do bico de dosagem",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -573,6 +496,8 @@
        "nome": "Revisão do esticador",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -593,6 +518,8 @@
        "nome": "Revisão da mordaça superior",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -613,6 +540,8 @@
        "nome": "Revisão da faca",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -633,6 +562,8 @@
        "nome": "Revisão do mexedor",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -653,6 +584,8 @@
        "nome": "Revisão da mordaça vertical",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -682,6 +615,8 @@
        "nome": "Revisão do carro móvel",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -702,6 +637,8 @@
        "nome": "Revisão do bico de dosagem",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -722,6 +659,8 @@
        "nome": "Revisão do esticador",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -742,6 +681,8 @@
        "nome": "Revisão da mordaça superior",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -762,6 +703,8 @@
        "nome": "Revisão da faca",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -782,6 +725,8 @@
        "nome": "Revisão do mexedor",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -802,6 +747,8 @@
        "nome": "Revisão da mordaça vertical",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Elizeu- Jose Romulo"
@@ -831,6 +778,8 @@
        "nome": "Revisão geral",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Lucimar-Levi"
@@ -860,6 +809,8 @@
        "nome": "Revisão geral",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Lucimar-Levi"
@@ -888,7 +839,9 @@
        "id": "13568479742",
        "nome": "Troca das engrenagens principais",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
+       "dias": "23, 26, 27 e 28/12",
        "os": "",
        "executantes": [
         "José Rômulo Alves Oliveira",
@@ -909,7 +862,9 @@
        "id": "13568479744",
        "nome": "Troca das roldanas",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
+       "dias": "23, 26, 27 e 28/12",
        "os": "",
        "executantes": [
         "José Rômulo Alves Oliveira",
@@ -930,7 +885,9 @@
        "id": "13568479746",
        "nome": "Troca das correntes",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
+       "dias": "23, 26, 27 e 28/12",
        "os": "",
        "executantes": [
         "José Rômulo Alves Oliveira",
@@ -951,7 +908,9 @@
        "id": "13568479747",
        "nome": "Troca das guias",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
+       "dias": "23, 26, 27 e 28/12",
        "os": "",
        "executantes": [
         "José Rômulo Alves Oliveira",
@@ -981,7 +940,9 @@
        "id": "13753492105",
        "nome": "Revisão das cadenas e transferidores de bandejas",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-28",
+       "dias": "22, 26, 27 e 28/12",
        "os": "",
        "executantes": [
         "José Aparecido Q. de Jesus",
@@ -1012,7 +973,9 @@
        "id": "13753492107",
        "nome": "Revisão geral das cadenas",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
+       "dias": "23, 26, 27 e 28/12",
        "os": "",
        "executantes": [
         "Elizeu Fernandes da Cunha",
@@ -1042,7 +1005,9 @@
        "id": "13753492135",
        "nome": "Revisão geral das cadenas",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
+       "dias": "23, 26, 27 e 28/12",
        "os": "",
        "executantes": [
         "Anderson Pereira de Andrade",
@@ -1072,7 +1037,9 @@
        "id": "13753492137",
        "nome": "Revisão geral das cadenas",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
+       "dias": "23, 26, 27 e 28/12",
        "os": "",
        "executantes": [
         "Cristiano Pereira de Andrade",
@@ -1104,6 +1071,8 @@
        "nome": "Troca modulos da esteira",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [],
        "departamento": "",
@@ -1122,6 +1091,8 @@
        "nome": "Verificar engrenagem",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [],
        "departamento": "",
@@ -1140,6 +1111,8 @@
        "nome": "Verificar rolamentos",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [],
        "departamento": "",
@@ -1158,6 +1131,8 @@
        "nome": "Verificar MotorRedutor",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [],
        "departamento": "",
@@ -1190,7 +1165,9 @@
        "id": "13568420937",
        "nome": "Troca do rolamento do eixo árvore da enchedeira (S2)",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
+       "dias": "22/12 a 05/01",
        "os": "",
        "executantes": [
         "José dos Santos Silva",
@@ -1220,7 +1197,9 @@
        "id": "13568449205",
        "nome": "Troca do tanque de salmoura (S1)",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
+       "dias": "22/12 a 05/01",
        "os": "",
        "executantes": [
         "José dos Santos Silva",
@@ -1241,7 +1220,9 @@
        "id": "13753502216",
        "nome": "Revisão do embuchamento da recravadeira (S1)",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
+       "dias": "22/12 a 05/01",
        "os": "",
        "executantes": [
         "José dos Santos Silva",
@@ -1262,7 +1243,9 @@
        "id": "13753502218",
        "nome": "Troca das guias de latas (S1)",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
+       "dias": "22/12 a 05/01",
        "os": "",
        "executantes": [
         "José dos Santos Silva",
@@ -1293,6 +1276,8 @@
        "nome": "Montagem é desmontagem",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Lucimar-Levi"
@@ -1328,6 +1313,8 @@
        "nome": "Troca da corrente e engrenagem",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Marcelo- montagem"
@@ -1357,6 +1344,8 @@
        "nome": "Revisão dos cabeçotes",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Dones"
@@ -1386,6 +1375,8 @@
        "nome": "Troca dos guias",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Marcelo-montagem"
@@ -1415,6 +1406,8 @@
        "nome": "Revisão das bombas",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Welligton"
@@ -1443,7 +1436,9 @@
        "id": "13568420826",
        "nome": "Troca do branqueador da esteira de seleção 01 e retort",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
+       "dias": "22/12 a 05/01",
        "os": "",
        "executantes": [
         "Elenilton Aparecido A. Pereira",
@@ -1476,6 +1471,8 @@
        "nome": "Revisão dos motores da desgranadeiras",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [],
        "departamento": "",
@@ -1494,6 +1491,8 @@
        "nome": "Revisão dos motores da despalhadeiras",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [],
        "departamento": "",
@@ -1512,6 +1511,8 @@
        "nome": "Revisão dos motores da bomba BL",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [],
        "departamento": "",
@@ -1538,7 +1539,9 @@
        "id": "13753502219",
        "nome": "Revisão das bases das esteiras de transporte de milho, sabugo e palha",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
+       "dias": "22/12 a 05/01",
        "os": "",
        "executantes": [
         "Marcelo Oliveira Faria",
@@ -1561,7 +1564,9 @@
        "id": "13753502220",
        "nome": "Revisão dos picadores de palha",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
+       "dias": "22/12 a 05/01",
        "os": "",
        "executantes": [
         "Marcelo Oliveira Faria",
@@ -1584,7 +1589,9 @@
        "id": "13753502221",
        "nome": "Revisão de rolamentos e engrenagens de todas as esteiras",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
+       "dias": "22/12 a 05/01",
        "os": "",
        "executantes": [
         "Marcelo Oliveira Faria",
@@ -1616,7 +1623,9 @@
        "id": "13753502222",
        "nome": "Pintura do túnel de descarga",
        "status": "Programada",
-       "data": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
+       "dias": "22/12 a 05/01",
        "os": "",
        "executantes": [
         "Iranildo Batista de Araújo",
@@ -1653,6 +1662,8 @@
        "nome": "Construção de parede encaixotamento atomatados",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Andre",
@@ -1684,6 +1695,8 @@
        "nome": "pintura setor atomatados",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Diones",
@@ -1714,6 +1727,8 @@
        "nome": "pintura setor vegetais",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Silvestre",
@@ -1744,6 +1759,8 @@
        "nome": "construção de caixas de saida de agua no setor do despalhamento",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Wellington",
@@ -1780,6 +1797,8 @@
        "nome": "Buscar lenha",
        "status": "Programada",
        "data": "2026-12-22",
+       "data_fim": "2026-12-22",
+       "dias": "",
        "os": "",
        "executantes": [
         "Equipe Geral"
@@ -1809,6 +1828,8 @@
        "nome": "Limpeza caldeira secamaq",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Equipe Geral"
@@ -1829,6 +1850,8 @@
        "nome": "Limpeza caldeira H-Bremmer",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Equipe Geral"
@@ -1858,6 +1881,8 @@
        "nome": "Limpeza",
        "status": "Programada",
        "data": "",
+       "data_fim": "",
+       "dias": "",
        "os": "",
        "executantes": [
         "Equipe Geral"
@@ -1887,6 +1912,8 @@
        "nome": "Limpeza de caixa d'agua potavel-Industrial-Clarificada",
        "status": "Programada",
        "data": "2026-12-30",
+       "data_fim": "2026-12-30",
+       "dias": "",
        "os": "",
        "executantes": [
         "Tercerizado"
