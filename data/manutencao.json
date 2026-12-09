@@ -479,17 +479,20 @@
      "nome": "Stop de caixa Atomatados",
      "departamento": "Elétrica",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13754106049",
-       "nome": "Stop de caixa Atomatados",
+       "id": "13754119681",
+       "nome": "Revisão do stop de caixa da linha Atomatados",
        "status": "Programada",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Kauan",
+        "João Victor"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
@@ -1222,17 +1225,65 @@
      "nome": "Robôs KUKA do encaixotamento (R1 e R2)",
      "departamento": "Elétrica",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13754108058",
-       "nome": "Robôs KUKA do encaixotamento (R1 e R2)",
+       "id": "13754119643",
+       "nome": "Substituição das caixas de comando da garra dos robôs",
        "status": "Programada",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Matheus",
+        "Kauan"
+       ],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:53",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13754119644",
+       "nome": "Limpeza e verificação das garras dos robôs R1 e R2 (encaixotamento 1 e 2)",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Antonio",
+        "João Paulo"
+       ],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:53",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13754119673",
+       "nome": "Acompanhar o técnico da KUKA",
+       "status": "Programada",
+       "data": "2026-12-28",
+       "data_fim": "2026-12-30",
+       "dias": "28, 29 e 30/12",
+       "os": "",
+       "executantes": [
+        "Antonio"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
@@ -1251,17 +1302,20 @@
      "nome": "Painel das volteadoras",
      "departamento": "Elétrica",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13754107493",
-       "nome": "Painel das volteadoras",
+       "id": "13754119679",
+       "nome": "Revisão do painel das volteadoras",
        "status": "Programada",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Carlos",
+        "João Victor"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
@@ -1280,17 +1334,20 @@
      "nome": "Sistema de visão",
      "departamento": "Elétrica",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13754130823",
-       "nome": "Sistema de visão",
+       "id": "13754119677",
+       "nome": "Revisão do sistema de visão",
        "status": "Programada",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Carlos",
+        "João Victor"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
@@ -1309,17 +1366,20 @@
      "nome": "Sistema de empilhamento de bandejas",
      "departamento": "Elétrica",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13754132097",
-       "nome": "Sistema de empilhamento de bandejas",
+       "id": "13754119674",
+       "nome": "Revisão do sistema de empilhamento de bandejas",
        "status": "Programada",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Matheus",
+        "Kauan"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
@@ -1338,17 +1398,20 @@
      "nome": "Transfer de bandeja (elétrica)",
      "departamento": "Elétrica",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13754106050",
-       "nome": "Transfer de bandeja (elétrica)",
+       "id": "13754119676",
+       "nome": "Revisão elétrica do transfer",
        "status": "Programada",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Antonio",
+        "João Paulo"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
