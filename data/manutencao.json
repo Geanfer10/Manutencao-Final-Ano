@@ -429,7 +429,7 @@
      "id": "13753642875",
      "nome": "Encaixotamento Atomatados (Mespacks E e F)",
      "departamento": "Mecânica",
-     "impacto": "",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -442,7 +442,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:14",
@@ -462,7 +462,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 14:14",
