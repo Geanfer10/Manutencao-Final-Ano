@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 14:59",
+ "atualizado": "09/12/2026 15:08",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -429,7 +429,7 @@
      "id": "13753642875",
      "nome": "Encaixotamento Atomatados (Mespacks E e F)",
      "departamento": "Mecânica",
-     "impacto": "Alto Impacto",
+     "impacto": "Crítico",
      "unico": false,
      "atividades": [
       {
@@ -442,7 +442,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "Alto Impacto",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-12-09 14:14",
@@ -462,7 +462,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "Alto Impacto",
+       "impacto": "Crítico",
        "historico": [
         {
          "quando": "2026-12-09 14:14",
