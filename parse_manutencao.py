@@ -184,6 +184,19 @@ def buscar_mudancas_status(api, sub_board_id):
 
 
 # ---------------------------------------------------------------- montagem
+def periodo(column_values):
+    """Período (timeline 'AAAA-MM-DD - AAAA-MM-DD') tem prioridade; senão usa a coluna Data."""
+    per = coluna(column_values, "periodo")
+    ini = fim = ""
+    if per:
+        partes = [p.strip() for p in per.split(" - ")]
+        ini = partes[0][:10]
+        fim = (partes[1] if len(partes) > 1 else partes[0])[:10]
+    else:
+        ini = fim = coluna(column_values, "data")[:10]
+    return {"data": ini, "data_fim": fim, "dias": coluna(column_values, "dias previstos")}
+
+
 def separar_lista(texto):
     """Coluna suspensa (dropdown): cada opção marcada é um executante/equipe, separadas por vírgula."""
     return [p.strip() for p in (texto or "").split(",") if p.strip()]
@@ -234,7 +247,7 @@ def montar(board_id, board, itens, mudancas):
                     "id": str(s["id"]),
                     "nome": s["name"],
                     "status": coluna(s["column_values"], "status") or "Programada",
-                    "data": coluna(s["column_values"], "data")[:10],
+                    **periodo(s["column_values"]),
                     "os": coluna(s["column_values"], "n° os", "nº os", "no os", "os"),
                     "executantes": separar_lista(execs),
                     "departamento": coluna(s["column_values"], "departamento") or "",
@@ -249,7 +262,7 @@ def montar(board_id, board, itens, mudancas):
                     "id": str(it["id"]),
                     "nome": it["name"],
                     "status": coluna(cv, "status") or "Programada",
-                    "data": coluna(cv, "data")[:10],
+                    **periodo(cv),
                     "os": coluna(cv, "n° os", "nº os", "no os"),
                     "executantes": separar_lista(coluna(cv, "executante")) or separar_nomes(coluna(cv, "texto")),
                     "departamento": "",
