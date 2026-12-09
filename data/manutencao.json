@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 14:15",
+ "atualizado": "09/12/2026 14:53",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -466,6 +466,35 @@
        "historico": [
         {
          "quando": "2026-12-09 14:14",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13754106049",
+     "nome": "Stop de caixa Atomatados",
+     "departamento": "Elétrica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13754106049",
+       "nome": "Stop de caixa Atomatados",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:53",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
@@ -1180,6 +1209,151 @@
        "historico": [
         {
          "quando": "2026-12-08 08:56",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13754108058",
+     "nome": "Robôs KUKA do encaixotamento (R1 e R2)",
+     "departamento": "Elétrica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13754108058",
+       "nome": "Robôs KUKA do encaixotamento (R1 e R2)",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:53",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13754107493",
+     "nome": "Painel das volteadoras",
+     "departamento": "Elétrica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13754107493",
+       "nome": "Painel das volteadoras",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:53",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13754130823",
+     "nome": "Sistema de visão",
+     "departamento": "Elétrica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13754130823",
+       "nome": "Sistema de visão",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:53",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13754132097",
+     "nome": "Sistema de empilhamento de bandejas",
+     "departamento": "Elétrica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13754132097",
+       "nome": "Sistema de empilhamento de bandejas",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:53",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13754106050",
+     "nome": "Transfer de bandeja (elétrica)",
+     "departamento": "Elétrica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13754106050",
+       "nome": "Transfer de bandeja (elétrica)",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-09 14:53",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
