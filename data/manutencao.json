@@ -1,5 +1,5 @@
 {
- "atualizado": "10/12/2026 14:08",
+ "atualizado": "10/12/2026 15:02",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2366,6 +2366,35 @@
        "historico": [
         {
          "quando": "2026-12-08 09:22",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13763784140",
+     "nome": "Inspeção das caldeiras",
+     "departamento": "Sem departamento",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13763784140",
+       "nome": "Inspeção das caldeiras",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-10 15:02",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
