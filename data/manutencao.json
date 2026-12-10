@@ -1,5 +1,5 @@
 {
- "atualizado": "10/12/2026 13:27",
+ "atualizado": "10/12/2026 13:30",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -418,7 +418,7 @@
     },
     {
      "id": "13753652887",
-     "nome": "Esteirão das Mespacks A, B, C e D",
+     "nome": "Esteirão das Mespacks A, B, C, D, E e F",
      "departamento": "Mecânica",
      "impacto": "Alto Impacto",
      "unico": false,
@@ -501,7 +501,7 @@
      "id": "13762655115",
      "nome": "Pasteurizadores (elétrica)",
      "departamento": "Elétrica",
-     "impacto": "",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -519,7 +519,7 @@
         "Fernando"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-10 13:26",
@@ -535,7 +535,7 @@
      "id": "13762629422",
      "nome": "Pneumática das Mespacks A, B, C, D, E e F",
      "departamento": "Elétrica",
-     "impacto": "",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -550,7 +550,7 @@
         "Davison"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-10 13:26",
