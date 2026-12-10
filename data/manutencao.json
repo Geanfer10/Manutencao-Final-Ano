@@ -1,5 +1,5 @@
 {
- "atualizado": "09/12/2026 20:51",
+ "atualizado": "10/12/2026 13:27",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -489,6 +489,71 @@
        "historico": [
         {
          "quando": "2026-12-09 14:53",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13762655115",
+     "nome": "Pasteurizadores (elétrica)",
+     "departamento": "Elétrica",
+     "impacto": "",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13762681150",
+       "nome": "Mudança dos pasteurizadores",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Gustavo",
+        "Cláudio",
+        "Ryan",
+        "Fernando"
+       ],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-10 13:26",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13762629422",
+     "nome": "Pneumática das Mespacks A, B, C, D, E e F",
+     "departamento": "Elétrica",
+     "impacto": "",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13762681151",
+       "nome": "Preventiva pneumática das Mespacks A, B, C, D, E e F",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Davison"
+       ],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-10 13:26",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
@@ -1562,6 +1627,38 @@
        ]
       }
      ]
+    },
+    {
+     "id": "13762665153",
+     "nome": "Shrinkadeiras",
+     "departamento": "Elétrica",
+     "impacto": "",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13762681152",
+       "nome": "Preventiva das shrinkadeiras",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Valdir",
+        "Pedro"
+       ],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-10 13:26",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1729,7 +1826,10 @@
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Aritoclecio",
+        "Ederson"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
