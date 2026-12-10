@@ -1,5 +1,5 @@
 {
- "atualizado": "10/12/2026 15:14",
+ "atualizado": "10/12/2026 16:37",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2395,6 +2395,41 @@
        "historico": [
         {
          "quando": "2026-12-10 15:02",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Expedição",
+   "cor": "#757575",
+   "maquinas": [
+    {
+     "id": "13764752826",
+     "nome": "Revisão do sistema hidráulico das docas",
+     "departamento": "Mecânica",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13764752826",
+       "nome": "Revisão do sistema hidráulico das docas",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-10 16:37",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
