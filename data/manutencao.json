@@ -1,5 +1,5 @@
 {
- "atualizado": "10/12/2026 15:02",
+ "atualizado": "10/12/2026 15:14",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2376,7 +2376,7 @@
     },
     {
      "id": "13763784140",
-     "nome": "Inspeção das caldeiras",
+     "nome": "Artmec",
      "departamento": "Sem departamento",
      "impacto": "",
      "unico": false,
@@ -2385,8 +2385,8 @@
        "id": "13763805883",
        "nome": "Artimec inspeção nos vasos de pressão",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-28",
+       "data_fim": "2026-12-29",
        "dias": "",
        "os": "",
        "executantes": [],
