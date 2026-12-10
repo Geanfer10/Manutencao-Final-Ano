@@ -1677,8 +1677,8 @@
        "id": "13762747101",
        "nome": "Troca da corrente do elevador",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-27",
        "dias": "",
        "os": "",
        "executantes": [
@@ -1699,8 +1699,8 @@
        "id": "13762746992",
        "nome": "Troca das engrenagem do elevador",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-27",
        "dias": "",
        "os": "",
        "executantes": [
