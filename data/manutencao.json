@@ -1,5 +1,5 @@
 {
- "atualizado": "10/12/2026 13:33",
+ "atualizado": "10/12/2026 13:34",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1681,7 +1681,9 @@
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Marcelo Oliveira Faria"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
@@ -1701,7 +1703,9 @@
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Marcelo Oliveira Faria"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
