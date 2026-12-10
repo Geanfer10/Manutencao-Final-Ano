@@ -1,5 +1,5 @@
 {
- "atualizado": "10/12/2026 13:34",
+ "atualizado": "10/12/2026 13:48",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -10,7 +10,7 @@
      "id": "13755766111",
      "nome": "Grupos geradores",
      "departamento": "Mecânica",
-     "impacto": "",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -28,7 +28,7 @@
         "Brenner Soares da Silva"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-09 17:19",
