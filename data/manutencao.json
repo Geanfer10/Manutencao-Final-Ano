@@ -1,5 +1,5 @@
 {
- "atualizado": "10/12/2026 16:37",
+ "atualizado": "10/12/2026 16:38",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1711,37 +1711,6 @@
        "historico": [
         {
          "quando": "2026-12-10 13:33",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "13568408810",
-     "nome": "Cabeçotes",
-     "departamento": "Mecânica",
-     "impacto": "Baixo Impacto",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13568418711",
-       "nome": "Revisão dos cabeçotes",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "",
-       "executantes": [
-        "Dones"
-       ],
-       "departamento": "",
-       "impacto": "Baixo Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:39",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
