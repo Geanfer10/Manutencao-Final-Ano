@@ -1243,11 +1243,13 @@ function blocoCronograma(B){
   const V=B.filter(a=>valida(a)&&a.data);
   const ini0=V.map(a=>a.data).sort()[0], fim0=V.map(fimDe).sort().at(-1);
   if(!ini0) return `<div class="tile c12"><h3>Cronograma da parada</h3><div class="empty">Nenhuma atividade com data no Monday.</div></div>`;
-  const n=Math.min(45,dias(ini0,fim0)+1), ds=[...Array(n)].map((_,i)=>somaDia(ini0,i));
+  /* 25/12 e 01/01 são feriados sem manutenção: não entram no cronograma */
+  const FERIADOS=["12-25","01-01"];
+  const ds=[...Array(Math.min(45,dias(ini0,fim0)+1))].map((_,i)=>somaDia(ini0,i)).filter(d=>!FERIADOS.includes(d.slice(5))), n=ds.length;
   const col=ds.map(d=>{const L=V.filter(a=>a.data<=d&&fimDe(a)>=d);const c=cont(L);return {d,t:L.length,c};});
   const max=Math.max(1,...col.map(x=>x.t));
   const semData=B.filter(a=>valida(a)&&!a.data).length;
-  const status = HOJE<ini0?`Começa em <b>${dias(HOJE,ini0)}</b> dias`:HOJE>fim0?`Período encerrado em <b>${dC(fim0)}</b>`:`Dia <b>${dias(ini0,HOJE)+1}</b> de <b>${n}</b>`;
+  const status = HOJE<ini0?`Começa em <b>${dias(HOJE,ini0)}</b> dias`:HOJE>fim0?`Período encerrado em <b>${dC(fim0)}</b>`:`Dia <b>${ds.filter(d=>d<=HOJE).length}</b> de <b>${n}</b>`;
   return `<div class="tile c12"><div class="cr-top"><div><h3 style="margin-bottom:6px">Cronograma da parada</h3>
       <div class="tm-v"><span class="num">${n}</span>dias de manutenção</div><div class="tm-l">${dBR(ini0)} a ${dBR(fim0)} · ${status}</div></div>
       <div class="tm-p"><div class="num">${V.length}</div><div class="tm-l">atividades com data${semData?` · <b style="color:#5B6B82">${semData}</b> sem data`:""}</div></div></div>
