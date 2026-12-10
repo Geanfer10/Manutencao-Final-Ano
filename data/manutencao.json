@@ -1,5 +1,5 @@
 {
- "atualizado": "10/12/2026 13:30",
+ "atualizado": "10/12/2026 13:33",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1632,7 +1632,7 @@
      "id": "13762665153",
      "nome": "Shrinkadeiras",
      "departamento": "Elétrica",
-     "impacto": "",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -1648,7 +1648,7 @@
         "Pedro"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-10 13:26",
@@ -1671,11 +1671,11 @@
      "nome": "Esteirão de milho",
      "departamento": "Mecânica",
      "impacto": "Crítico",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13568425549",
-       "nome": "Esteirão de milho",
+       "id": "13762747101",
+       "nome": "Troca da corrente do elevador",
        "status": "Programada",
        "data": "",
        "data_fim": "",
@@ -1686,7 +1686,27 @@
        "impacto": "Crítico",
        "historico": [
         {
-         "quando": "2026-11-17 09:38",
+         "quando": "2026-12-10 13:33",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13762746992",
+       "nome": "Troca das engrenagem do elevador",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-10 13:33",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
