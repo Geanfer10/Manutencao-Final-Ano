@@ -1924,8 +1924,8 @@
       },
       {
        "id": "13794890710",
-       "nome": "Revisâo do motor da esteria mococas",
-       "status": "Programada",
+       "nome": "Revisâo do motor da esteria revravadeira es41",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1939,6 +1939,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-15 10:47",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
