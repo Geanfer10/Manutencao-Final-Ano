@@ -1,5 +1,5 @@
 {
- "atualizado": "15/12/2026 03:00",
+ "atualizado": "15/12/2026 10:41",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1857,7 +1857,7 @@
       {
        "id": "13784167539",
        "nome": "Revisão do motor do elevador linha 1,5",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-14",
        "data_fim": "2026-12-15",
        "dias": "",
@@ -1879,13 +1879,19 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-15 10:41",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
       {
        "id": "13784187442",
        "nome": "Revisão do motor da esteira alimentação 1,5",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1907,6 +1913,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-15 10:41",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
