@@ -1,5 +1,5 @@
 {
- "atualizado": "15/12/2026 10:47",
+ "atualizado": "15/12/2026 10:51",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1924,7 +1924,7 @@
       },
       {
        "id": "13794890710",
-       "nome": "Revisâo do motor da esteria revravadeira es41",
+       "nome": "Revisâo do motor da esteria mococa es41",
        "status": "Em Andamento",
        "data": "",
        "data_fim": "",
@@ -1942,6 +1942,32 @@
         },
         {
          "quando": "2026-12-15 10:47",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13794946697",
+       "nome": "Revião do motor da esteira mococa es42",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-15 10:51",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-15 10:51",
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
