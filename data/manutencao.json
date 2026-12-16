@@ -1,5 +1,5 @@
 {
- "atualizado": "16/12/2026 14:51",
+ "atualizado": "16/12/2026 15:27",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1345,6 +1345,26 @@
        "historico": [
         {
          "quando": "2026-12-09 14:53",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13811109818",
+       "nome": "Verificar condições da válvula de atuação de vácuo",
+       "status": "Programada",
+       "data": "2026-12-28",
+       "data_fim": "2026-12-30",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-16 15:27",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
