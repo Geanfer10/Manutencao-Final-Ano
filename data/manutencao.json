@@ -1,5 +1,5 @@
 {
- "atualizado": "16/12/2026 08:29",
+ "atualizado": "16/12/2026 08:46",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1987,6 +1987,32 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Em Andamento → Concluída"
+        }
+       ]
+      },
+      {
+       "id": "13805668175",
+       "nome": "MOTOR BOMBA DE CIRCULACAO SALMOREIRA 60L2",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "26486",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-16 08:46",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-16 08:46",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
