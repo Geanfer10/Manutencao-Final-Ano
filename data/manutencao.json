@@ -1,5 +1,5 @@
 {
- "atualizado": "16/12/2026 08:46",
+ "atualizado": "16/12/2026 08:50",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1958,7 +1958,7 @@
       },
       {
        "id": "13794946697",
-       "nome": "Revião do motor da esteira mococa es42",
+       "nome": "Revisão do motor da esteira mococa es42",
        "status": "Concluída",
        "data": "2026-12-15",
        "data_fim": "2026-12-15",
@@ -1992,13 +1992,15 @@
       },
       {
        "id": "13805668175",
-       "nome": "MOTOR BOMBA DE CIRCULACAO SALMOREIRA 60L2",
+       "nome": "Revisão MOTOR BOMBA DE CIRCULACAO SALMOREIRA 60L2",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-16",
+       "data_fim": "2026-12-16",
        "dias": "",
        "os": "26486",
-       "executantes": [],
+       "executantes": [
+        "Aritoclecio-Gustavo"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
