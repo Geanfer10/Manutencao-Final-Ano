@@ -2076,11 +2076,13 @@
        "id": "13818281828",
        "nome": "Revisão motor da esteira de saida recravadeira 60l1",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-17",
+       "data_fim": "2026-12-17",
        "dias": "",
        "os": "26575",
-       "executantes": [],
+       "executantes": [
+        "Aritoclecio-Gustavo"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
