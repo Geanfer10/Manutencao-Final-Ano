@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 08:21",
+ "atualizado": "18/12/2026 08:22",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1755,7 +1755,7 @@
        "dias": "",
        "os": "",
        "executantes": [
-        "Welligton"
+        "Wellington Donizeti Henrique"
        ],
        "departamento": "",
        "impacto": "Alto Impacto",
@@ -1765,6 +1765,34 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13828402556",
+       "nome": "Revisão na bomba envio de ervilha",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Wellington Donizeti Henrique"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-18 08:21",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-18 08:22",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
