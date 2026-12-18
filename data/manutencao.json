@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12/2026 21:07",
+ "atualizado": "18/12/2026 08:20",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2047,7 +2047,7 @@
       {
        "id": "13810456017",
        "nome": "Revisão motor esteira saída recravadeira condor",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-16",
        "data_fim": "2026-12-16",
        "dias": "",
@@ -2069,13 +2069,19 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-18 08:20",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
       {
        "id": "13818281828",
        "nome": "Revisão motor da esteira de saida recravadeira 60l1",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-17",
        "data_fim": "2026-12-17",
        "dias": "",
@@ -2097,6 +2103,32 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-18 08:20",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
+        }
+       ]
+      },
+      {
+       "id": "13828389953",
+       "nome": "Revisão motor da bomba de envio de ervilha",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-18 08:20",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
         }
        ]
       }
