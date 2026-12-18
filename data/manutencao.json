@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 09:51",
+ "atualizado": "18/12/2026 09:52",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2507,14 +2507,14 @@
     },
     {
      "id": "13828833965",
-     "nome": "Ad",
-     "departamento": "Sem departamento",
-     "impacto": "",
+     "nome": "Adequação na piscina, melhoria de escoamento de agua quando esta fazendo limpeza",
+     "departamento": "Const.Civil",
+     "impacto": "Baixo Impacto",
      "unico": true,
      "atividades": [
       {
        "id": "13828833965",
-       "nome": "Ad",
+       "nome": "Adequação na piscina, melhoria de escoamento de agua quando esta fazendo limpeza",
        "status": "Programada",
        "data": "",
        "data_fim": "",
@@ -2522,7 +2522,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Baixo Impacto",
        "historico": [
         {
          "quando": "2026-12-18 09:50",
