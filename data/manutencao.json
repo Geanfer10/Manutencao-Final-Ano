@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 08:22",
+ "atualizado": "18/12/2026 08:23",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1772,8 +1772,8 @@
        "id": "13828402556",
        "nome": "Revisão na bomba envio de ervilha",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-18",
+       "data_fim": "2026-12-18",
        "dias": "",
        "os": "",
        "executantes": [
@@ -2660,8 +2660,8 @@
     {
      "id": "13763784140",
      "nome": "Artmec",
-     "departamento": "Sem departamento",
-     "impacto": "",
+     "departamento": "Utilidades",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -2674,7 +2674,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-10 15:02",
