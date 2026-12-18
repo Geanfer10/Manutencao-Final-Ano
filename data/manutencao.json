@@ -2696,7 +2696,7 @@
      "id": "13764752826",
      "nome": "Revisão do sistema hidráulico das docas",
      "departamento": "Mecânica",
-     "impacto": "",
+     "impacto": "Alto Impacto",
      "unico": true,
      "atividades": [
       {
@@ -2709,7 +2709,7 @@
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-10 16:37",
