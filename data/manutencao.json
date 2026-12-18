@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 11:50",
+ "atualizado": "18/12/2026 11:54",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2171,6 +2171,34 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Em Andamento → Concluída"
+        }
+       ]
+      },
+      {
+       "id": "13829825700",
+       "nome": "Revisão motor redutor esteira transferencia recravadeira 60l1",
+       "status": "Concluída",
+       "data": "2026-12-17",
+       "data_fim": "2026-12-17",
+       "dias": "",
+       "os": "26580",
+       "executantes": [
+        "Aritoclecio-Gustavo"
+       ],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-18 11:54",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-18 11:54",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
         }
        ]
       }
