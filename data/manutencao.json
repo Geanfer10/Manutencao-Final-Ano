@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 08:23",
+ "atualizado": "18/12/2026 09:51",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2497,6 +2497,35 @@
        "historico": [
         {
          "quando": "2026-12-09 14:58",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13828833965",
+     "nome": "Ad",
+     "departamento": "Sem departamento",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13828833965",
+       "nome": "Ad",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-18 09:50",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
