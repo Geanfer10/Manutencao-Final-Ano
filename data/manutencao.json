@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 09:52",
+ "atualizado": "18/12/2026 11:50",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2143,7 +2143,7 @@
       {
        "id": "13828389953",
        "nome": "Revisão motor da bomba de envio de ervilha",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-18",
        "data_fim": "2026-12-18",
        "dias": "",
@@ -2165,6 +2165,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-18 11:50",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
