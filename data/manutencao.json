@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026 16:02",
+ "atualizado": "21/12/2026 16:07",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -479,7 +479,7 @@
        "data": "",
        "data_fim": "",
        "dias": "",
-       "os": "",
+       "os": "26838",
        "executantes": [
         "Kauan",
         "João Victor"
@@ -523,6 +523,26 @@
        "historico": [
         {
          "quando": "2026-12-10 13:26",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13847688058",
+       "nome": "26838",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-21 16:06",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
