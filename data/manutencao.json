@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026 16:07",
+ "atualizado": "21/12/2026 16:12",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2308,7 +2308,7 @@
       {
        "id": "13845851660",
        "nome": "Revisão motor esteira saída da enchedeira 60l1",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-21",
        "data_fim": "2026-12-21",
        "dias": "",
@@ -2330,6 +2330,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-21 16:12",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
@@ -2358,6 +2364,34 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Concluída"
+        }
+       ]
+      },
+      {
+       "id": "13847743256",
+       "nome": "Revisão motor esteira pulmão desencestador60l1",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "26839",
+       "executantes": [
+        "Aritoclecio"
+       ],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-21 16:12",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-21 16:12",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
