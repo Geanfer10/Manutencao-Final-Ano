@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026 14:01",
+ "atualizado": "21/12/2026 14:02",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2490,27 +2490,35 @@
     {
      "id": "13846267783",
      "nome": "Desgranadeiras",
-     "departamento": "Sem departamento",
-     "impacto": "",
-     "unico": true,
+     "departamento": "Elétrica",
+     "impacto": "Alto Impacto",
+     "unico": false,
      "atividades": [
       {
-       "id": "13846267783",
-       "nome": "Desgranadeiras",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "id": "13846325562",
+       "nome": "Fixação de Infraestrutura na base das desgranadeiras",
+       "status": "Em Andamento",
+       "data": "2026-12-21",
+       "data_fim": "2027-01-05",
        "dias": "",
-       "os": "",
-       "executantes": [],
+       "os": "26831",
+       "executantes": [
+        "Ryan"
+       ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
-         "quando": "2026-12-21 14:00",
+         "quando": "2026-12-21 14:01",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-21 14:01",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
