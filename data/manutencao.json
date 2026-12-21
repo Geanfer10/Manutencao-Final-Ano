@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026 14:00",
+ "atualizado": "21/12/2026 14:01",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2482,6 +2482,35 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Aguardando Material"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13846267783",
+     "nome": "Desgranadeiras",
+     "departamento": "Sem departamento",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13846267783",
+       "nome": "Desgranadeiras",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-21 14:00",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
         }
        ]
       }
