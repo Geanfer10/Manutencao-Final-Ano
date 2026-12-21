@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026 08:56",
+ "atualizado": "21/12/2026 08:57",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2355,7 +2355,7 @@
       {
        "id": "13568449696",
        "nome": "Troca da corrente e engrenagem",
-       "status": "Programada",
+       "status": "Aguardando Material",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -2371,6 +2371,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-21 08:56",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Aguardando Material"
         }
        ]
       }
