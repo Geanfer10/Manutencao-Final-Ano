@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026 08:40",
+ "atualizado": "21/12/2026 08:41",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -82,7 +82,7 @@
        "data": "",
        "data_fim": "",
        "dias": "",
-       "os": "",
+       "os": "26806",
        "executantes": [
         "Weder-Marivarley"
        ],
@@ -2210,13 +2210,15 @@
       },
       {
        "id": "13843266922",
-       "nome": "rE",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "nome": "Revisão motor da enchedeira 60l1",
+       "status": "Concluída",
+       "data": "2026-12-21",
+       "data_fim": "2026-12-21",
        "dias": "",
-       "os": "",
-       "executantes": [],
+       "os": "26807",
+       "executantes": [
+        "Aritoclecio-Gustavo"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
@@ -2225,6 +2227,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-21 08:40",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
         }
        ]
       }
