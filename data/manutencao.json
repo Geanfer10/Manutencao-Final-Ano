@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 08:26",
+ "atualizado": "22/12/2026 08:27",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -227,6 +227,41 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13852296497",
+     "nome": "Mespack E (Eletrica)",
+     "departamento": "Sem departamento",
+     "impacto": "",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13852286539",
+       "nome": "Conjunto Desbobinador",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-22 08:26",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-22 08:26",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
@@ -640,35 +675,6 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "13852296497",
-     "nome": "Mespack E (Eletrica)",
-     "departamento": "Sem departamento",
-     "impacto": "",
-     "unico": true,
-     "atividades": [
-      {
-       "id": "13852296497",
-       "nome": "Mespack E (Eletrica)",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "",
-       "executantes": [],
-       "departamento": "",
-       "impacto": "",
-       "historico": [
-        {
-         "quando": "2026-12-22 08:26",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
         }
        ]
       }
