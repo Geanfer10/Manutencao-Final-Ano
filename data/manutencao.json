@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 11:30",
+ "atualizado": "22/12/2026 11:31",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -407,11 +407,11 @@
       {
        "id": "13753642847",
        "nome": "Revisão das engrenagens, Revisão dos rolamentos A/B",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "2026-12-22",
        "data_fim": "2026-12-22",
        "dias": "22/12",
-       "os": "26834, 26835, 26836, 26837",
+       "os": "",
        "executantes": [],
        "departamento": "",
        "impacto": "Alto Impacto",
@@ -421,6 +421,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-22 11:30",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
@@ -431,7 +437,7 @@
        "data": "2026-12-22",
        "data_fim": "2026-12-22",
        "dias": "22/12",
-       "os": "26834, 26835, 26836, 26837",
+       "os": "",
        "executantes": [],
        "departamento": "",
        "impacto": "Alto Impacto",
@@ -448,8 +454,28 @@
        "id": "13853606090",
        "nome": "Revisão das engrenagens, Revisão dos rolamentos E",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-22",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-22 11:30",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13853623116",
+       "nome": "Revisão das engrenagens, Revisão dos rolamentos F",
+       "status": "Programada",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-22",
        "dias": "",
        "os": "",
        "executantes": [],
