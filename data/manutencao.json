@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026 22:10",
+ "atualizado": "22/12/2026 08:07",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -594,6 +594,35 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13852212866",
+     "nome": "Pasteurizador (Montagem)",
+     "departamento": "Sem departamento",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13852212866",
+       "nome": "Pasteurizador (Montagem)",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-22 08:07",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
         }
        ]
       }
