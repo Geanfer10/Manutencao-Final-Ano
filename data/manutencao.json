@@ -1672,12 +1672,12 @@
      "nome": "Autoclaves Retort",
      "departamento": "Sem departamento",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13853691685",
-       "nome": "Autoclaves Retort",
-       "status": "Programada",
+       "id": "13853707132",
+       "nome": "Corrente Autoclave Ferlo 07",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1691,6 +1691,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-22 11:40",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
