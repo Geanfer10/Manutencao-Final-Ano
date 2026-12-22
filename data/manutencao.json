@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 08:19",
+ "atualizado": "22/12/2026 08:26",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -48,7 +48,7 @@
    "maquinas": [
     {
      "id": "13568408830",
-     "nome": "Mespack E",
+     "nome": "Mespack E (Mecânica)",
      "departamento": "Mecânica",
      "impacto": "Alto Impacto",
      "unico": false,
@@ -640,6 +640,35 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13852296497",
+     "nome": "Mespack E (Eletrica)",
+     "departamento": "Sem departamento",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13852296497",
+       "nome": "Mespack E (Eletrica)",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-22 08:26",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
         }
        ]
       }
