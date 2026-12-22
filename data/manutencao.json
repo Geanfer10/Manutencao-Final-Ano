@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 11:22",
+ "atualizado": "22/12/2026 11:30",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -406,7 +406,7 @@
      "atividades": [
       {
        "id": "13753642847",
-       "nome": "Revisão das engrenagens",
+       "nome": "Revisão das engrenagens, Revisão dos rolamentos A/B",
        "status": "Programada",
        "data": "2026-12-22",
        "data_fim": "2026-12-22",
@@ -426,7 +426,7 @@
       },
       {
        "id": "13753642849",
-       "nome": "Revisão dos rolamentos",
+       "nome": "Revisão das engrenagens, Revisão dos rolamentos C/D",
        "status": "Programada",
        "data": "2026-12-22",
        "data_fim": "2026-12-22",
@@ -438,6 +438,26 @@
        "historico": [
         {
          "quando": "2026-12-09 14:14",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13853606090",
+       "nome": "Revisão das engrenagens, Revisão dos rolamentos E",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-22 11:30",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
