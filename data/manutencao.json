@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 08:11",
+ "atualizado": "22/12/2026 08:12",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -564,9 +564,9 @@
     },
     {
      "id": "13845964330",
-     "nome": "Mespack F",
-     "departamento": "Sem departamento",
-     "impacto": "",
+     "nome": "Mespack F (Eletrica)",
+     "departamento": "Elétrica",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -581,7 +581,7 @@
         "Davison"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-21 13:35",
@@ -645,7 +645,9 @@
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elenilton Aparecido A. Pereira"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
