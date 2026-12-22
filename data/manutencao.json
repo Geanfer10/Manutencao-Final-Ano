@@ -1624,27 +1624,59 @@
     {
      "id": "13852579226",
      "nome": "Shirinkadeiras (Eletrica)",
-     "departamento": "Sem departamento",
-     "impacto": "",
-     "unico": true,
+     "departamento": "Elétrica",
+     "impacto": "Alto Impacto",
+     "unico": false,
      "atividades": [
       {
-       "id": "13852579226",
-       "nome": "Shirinkadeiras (Eletrica)",
-       "status": "Programada",
+       "id": "13852586945",
+       "nome": "Revisão Eletrica Shirinkadeira 01",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
        "executantes": [],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-22 09:17",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-22 09:17",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13852591566",
+       "nome": "Revisão Eletrica Shirinkadeira 02",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-22 09:17",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-22 09:17",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
