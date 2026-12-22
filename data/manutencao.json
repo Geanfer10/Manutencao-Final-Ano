@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 08:08",
+ "atualizado": "22/12/2026 08:10",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -609,7 +609,7 @@
       {
        "id": "13852227255",
        "nome": "Pasteurizador A/B",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -623,6 +623,38 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-22 08:10",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13852253521",
+       "nome": "Pasteurizador C/D",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-22 08:10",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-22 08:10",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
