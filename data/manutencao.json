@@ -610,8 +610,8 @@
        "id": "13852227255",
        "nome": "Pasteurizador A/B",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
        "dias": "",
        "os": "",
        "executantes": [
@@ -641,12 +641,15 @@
        "id": "13852253521",
        "nome": "Pasteurizador C/D",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2027-01-05",
        "dias": "",
        "os": "",
        "executantes": [
-        "Elenilton Aparecido A. Pereira"
+        "Elenilton Aparecido A. Pereira",
+        "Brenner Soares da Silva",
+        "Josias de Souza Ferreira",
+        "Edvan Santos Cruz"
        ],
        "departamento": "",
        "impacto": "",
