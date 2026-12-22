@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 11:42",
+ "atualizado": "22/12/2026 11:43",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2580,6 +2580,32 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Em Andamento → Concluída"
+        }
+       ]
+      },
+      {
+       "id": "13853719584",
+       "nome": "Revisão motor esteira pulmão encestador 60L1",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "26870",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-22 11:43",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-22 11:43",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
