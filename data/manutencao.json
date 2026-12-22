@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 08:12",
+ "atualizado": "22/12/2026 08:13",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -224,31 +224,6 @@
        "historico": [
         {
          "quando": "2026-11-17 09:46",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13753502224",
-       "nome": "Substituição do pasteurizador",
-       "status": "Programada",
-       "data": "2026-12-22",
-       "data_fim": "2027-01-05",
-       "dias": "22/12 a 05/01",
-       "os": "",
-       "executantes": [
-        "Elenilton Aparecido A. Pereira",
-        "Edvan Santos Cruz",
-        "Josias de Souza Ferreira",
-        "Brenner Soares da Silva"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-12-09 14:04",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
@@ -602,8 +577,8 @@
     {
      "id": "13852212866",
      "nome": "Pasteurizador (Montagem)",
-     "departamento": "Sem departamento",
-     "impacto": "",
+     "departamento": "Mecânica",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -621,7 +596,7 @@
         "Edvan Santos Cruz"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-22 08:08",
@@ -652,7 +627,7 @@
         "Edvan Santos Cruz"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-22 08:10",
