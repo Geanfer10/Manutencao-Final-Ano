@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 08:10",
+ "atualizado": "22/12/2026 08:11",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -614,7 +614,12 @@
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elenilton Aparecido A. Pereira",
+        "Josias de Souza Ferreira",
+        "Brenner Soares da Silva",
+        "Edvan Santos Cruz"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
