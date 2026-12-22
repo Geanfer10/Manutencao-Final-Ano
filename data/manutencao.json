@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 09:17",
+ "atualizado": "22/12/2026 09:18",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1635,8 +1635,10 @@
        "data": "",
        "data_fim": "",
        "dias": "",
-       "os": "",
-       "executantes": [],
+       "os": "26863",
+       "executantes": [
+        "Pedro"
+       ],
        "departamento": "",
        "impacto": "Alto Impacto",
        "historico": [
@@ -1661,8 +1663,10 @@
        "data": "",
        "data_fim": "",
        "dias": "",
-       "os": "",
-       "executantes": [],
+       "os": "26864",
+       "executantes": [
+        "Pedro"
+       ],
        "departamento": "",
        "impacto": "Alto Impacto",
        "historico": [
