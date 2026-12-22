@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 11:43",
+ "atualizado": "22/12/2026 11:47",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -241,7 +241,7 @@
      "atividades": [
       {
        "id": "13852286539",
-       "nome": "Conjunto Desbobinador \" Manofoild \"",
+       "nome": "Conjunto Desbobinador \" Manifoild \"",
        "status": "Em Andamento",
        "data": "2026-12-22",
        "data_fim": "2026-12-22",
@@ -261,6 +261,32 @@
         },
         {
          "quando": "2026-12-22 08:26",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13853745750",
+       "nome": "Sistema de Dosagem De Bicos Manifold",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-22 11:47",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-22 11:47",
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
