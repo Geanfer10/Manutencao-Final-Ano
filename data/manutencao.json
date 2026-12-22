@@ -271,11 +271,13 @@
        "id": "13853745750",
        "nome": "Sistema de Dosagem De Bicos Manifold",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-22",
        "dias": "",
-       "os": "",
-       "executantes": [],
+       "os": "26871",
+       "executantes": [
+        "Davison"
+       ],
        "departamento": "",
        "impacto": "Alto Impacto",
        "historico": [
