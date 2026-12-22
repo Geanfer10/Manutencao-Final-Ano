@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 11:36",
+ "atualizado": "22/12/2026 11:39",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -235,13 +235,13 @@
     {
      "id": "13852296497",
      "nome": "Mespack E (Eletrica)",
-     "departamento": "Sem departamento",
-     "impacto": "",
+     "departamento": "Elétrica",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
        "id": "13852286539",
-       "nome": "Conjunto Desbobinador",
+       "nome": "Conjunto Desbobinador \" Manofoild \"",
        "status": "Em Andamento",
        "data": "2026-12-22",
        "data_fim": "2026-12-22",
@@ -251,7 +251,7 @@
         "Davison"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-22 08:26",
