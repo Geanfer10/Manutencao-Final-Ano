@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 11:35",
+ "atualizado": "22/12/2026 11:36",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1827,37 +1827,8 @@
      ]
     },
     {
-     "id": "13762665153",
-     "nome": "Shrinkadeiras",
-     "departamento": "Elétrica",
-     "impacto": "Alto Impacto",
-     "unico": true,
-     "atividades": [
-      {
-       "id": "13762665153",
-       "nome": "Shrinkadeiras",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "",
-       "executantes": [],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-12-10 13:26",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "13852579226",
-     "nome": "Shirinkadeiras (Eletrica)",
+     "nome": "Shirinkadeiras",
      "departamento": "Elétrica",
      "impacto": "Alto Impacto",
      "unico": false,
@@ -1871,7 +1842,8 @@
        "dias": "",
        "os": "26863",
        "executantes": [
-        "Pedro"
+        "Pedro",
+        "Valdir"
        ],
        "departamento": "",
        "impacto": "Alto Impacto",
@@ -1899,7 +1871,8 @@
        "dias": "",
        "os": "26864",
        "executantes": [
-        "Pedro"
+        "Pedro",
+        "Valdir"
        ],
        "departamento": "",
        "impacto": "Alto Impacto",
@@ -2541,7 +2514,7 @@
       {
        "id": "13847743256",
        "nome": "Revisão motor esteira pulmão desencestador60l1",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-21",
        "data_fim": "2026-12-21",
        "dias": "",
@@ -2563,6 +2536,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-22 11:36",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
