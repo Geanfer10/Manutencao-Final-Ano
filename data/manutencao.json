@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 11:32",
+ "atualizado": "22/12/2026 11:34",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1900,8 +1900,8 @@
      "atividades": [
       {
        "id": "13762681152",
-       "nome": "Preventiva das shrinkadeiras",
-       "status": "Programada",
+       "nome": "Preventiva das shrinkadeiras 01 (Eletrica)",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1915,6 +1915,32 @@
        "historico": [
         {
          "quando": "2026-12-10 13:26",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-22 11:33",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13853642717",
+       "nome": "Preventiva das shrinkadeiras 02 (Eletrica)",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-22 11:34",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
