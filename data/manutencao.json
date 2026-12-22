@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 09:18",
+ "atualizado": "22/12/2026 11:22",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -301,37 +301,6 @@
      ]
     },
     {
-     "id": "13568401438",
-     "nome": "Armadora de caixa Atomatados",
-     "departamento": "Mecânica",
-     "impacto": "Baixo Impacto",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13568429059",
-       "nome": "Revisão geral",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "26820",
-       "executantes": [
-        "Edmar-Anderson"
-       ],
-       "departamento": "",
-       "impacto": "Baixo Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:38",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "13568425958",
      "nome": "Esteiras de transporte de caixa e sachê Atomatados",
      "departamento": "Mecânica",
@@ -430,7 +399,7 @@
     },
     {
      "id": "13753652887",
-     "nome": "Esteirão das Mespacks A, B, C, D, E e F",
+     "nome": "Esteirão das Mespacks",
      "departamento": "Mecânica",
      "impacto": "Alto Impacto",
      "unico": false,
@@ -469,6 +438,37 @@
        "historico": [
         {
          "quando": "2026-12-09 14:14",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13568401438",
+     "nome": "Armadora de caixa Atomatados",
+     "departamento": "Mecânica",
+     "impacto": "Baixo Impacto",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13568429059",
+       "nome": "Revisão geral",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "26820",
+       "executantes": [
+        "Edmar-Anderson"
+       ],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
+       "historico": [
+        {
+         "quando": "2026-11-17 09:38",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
