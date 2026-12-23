@@ -1,5 +1,5 @@
 {
- "atualizado": "23/12/2026 10:56",
+ "atualizado": "23/12/2026 11:09",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -3148,7 +3148,7 @@
       {
        "id": "13754167200",
        "nome": "Abertura de acesso do pistão ao lado do pulmão de ar comprimido automação vegetais",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -3170,6 +3170,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2026-12-23 11:09",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
