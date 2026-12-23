@@ -1,5 +1,5 @@
 {
- "atualizado": "23/12/2026 10:28",
+ "atualizado": "23/12/2026 10:55",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -3187,6 +3187,43 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13861502087",
+     "nome": "Construção de parede sala de preparação",
+     "departamento": "Const.Civil",
+     "impacto": "Baixo Impacto",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13861502087",
+       "nome": "Construção de parede sala de preparação",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Wellington"
+       ],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-23 10:55",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-23 10:55",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
