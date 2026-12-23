@@ -1,5 +1,5 @@
 {
- "atualizado": "23/12/2026 10:22",
+ "atualizado": "23/12/2026 10:24",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2027,34 +2027,6 @@
          "texto": "Atividade cadastrada"
         }
        ]
-      },
-      {
-       "id": "13861302695",
-       "nome": "Pintura Esteirão de Milho",
-       "status": "Em Andamento",
-       "data": "2026-12-22",
-       "data_fim": "2026-12-23",
-       "dias": "",
-       "os": "",
-       "executantes": [
-        "Paulo Ricardo Gomes"
-       ],
-       "departamento": "",
-       "impacto": "Crítico",
-       "historico": [
-        {
-         "quando": "2026-12-23 10:22",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        },
-        {
-         "quando": "2026-12-23 10:22",
-         "quem": "Gean Carlos",
-         "tipo": "status",
-         "texto": "Sem status → Em Andamento"
-        }
-       ]
       }
      ]
     },
@@ -2775,7 +2747,7 @@
       {
        "id": "13753502222",
        "nome": "Pintura do túnel de descarga",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "2026-12-22",
        "data_fim": "2027-01-05",
        "dias": "22/12 a 05/01",
@@ -2792,6 +2764,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-23 10:24",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
