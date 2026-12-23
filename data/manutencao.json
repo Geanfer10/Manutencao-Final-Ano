@@ -1,5 +1,5 @@
 {
- "atualizado": "23/12/2026 09:24",
+ "atualizado": "23/12/2026 10:22",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2025,6 +2025,34 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13861302695",
+       "nome": "Pintura Esteirão de Milho",
+       "status": "Em Andamento",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-23",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Paulo Ricardo Gomes"
+       ],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-23 10:22",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-23 10:22",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
