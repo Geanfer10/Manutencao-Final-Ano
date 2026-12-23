@@ -1358,7 +1358,7 @@
       {
        "id": "13753492137",
        "nome": "Revisão geral das cadenas",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1376,6 +1376,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-23 10:24",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       }
@@ -2751,7 +2757,7 @@
        "data": "2026-12-22",
        "data_fim": "2027-01-05",
        "dias": "22/12 a 05/01",
-       "os": "",
+       "os": "26876",
        "executantes": [
         "Iranildo Batista de Araújo",
         "Paulo Ricardo Gomes"
