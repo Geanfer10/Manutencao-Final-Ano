@@ -1,5 +1,5 @@
 {
- "atualizado": "23/12/2026 10:27",
+ "atualizado": "23/12/2026 10:28",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1362,12 +1362,13 @@
        "id": "13861360588",
        "nome": "Revisão geral das cadenas TP-BJ 15",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "",
        "executantes": [
-        "Anderson Pereira de Andrade"
+        "Anderson Pereira de Andrade",
+        "Gian Carlos da Silva Santos"
        ],
        "departamento": "",
        "impacto": "Crítico",
