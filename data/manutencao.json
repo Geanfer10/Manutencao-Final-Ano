@@ -1,5 +1,5 @@
 {
- "atualizado": "23/12/2026 10:55",
+ "atualizado": "23/12/2026 10:56",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -242,7 +242,7 @@
       {
        "id": "13852286539",
        "nome": "Conjunto Desbobinador \" Manifoild \"",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-22",
        "dias": "",
@@ -264,13 +264,19 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-23 10:56",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
       {
        "id": "13853745750",
        "nome": "Sistema de Dosagem De Bicos Manifold",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-22",
        "dias": "",
@@ -292,6 +298,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-23 10:56",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
