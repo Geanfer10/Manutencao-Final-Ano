@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 13:59",
+ "atualizado": "28/12/2026 14:03",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -302,8 +302,8 @@
        "id": "13879527198",
        "nome": "Conjunto Desbobinador \" Manifold \" Mespack B",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "26905",
        "executantes": [
@@ -324,8 +324,8 @@
        "id": "13879574861",
        "nome": "Conjunto Desbobinador \" Manifold \" Mespack C",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "26906",
        "executantes": [
@@ -346,8 +346,8 @@
        "id": "13879527843",
        "nome": "Conjunto Desbobinador \" Manifoild \" Mespack D",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "26907",
        "executantes": [
@@ -369,7 +369,7 @@
        "nome": "Conjunto Desbobinador \" Manifold \" Mespack E",
        "status": "Concluída",
        "data": "2026-12-22",
-       "data_fim": "2026-12-22",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "26861",
        "executantes": [
@@ -402,8 +402,8 @@
        "id": "13879604174",
        "nome": "Conjunto Desbobinador \" Manifold \" Mespack F",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "26908",
        "executantes": [
