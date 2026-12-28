@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 13:50",
+ "atualizado": "28/12/2026 13:52",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -237,25 +237,33 @@
      "nome": "Manifold Dosagem de Bicos Mespack A/B/C/D/E/F",
      "departamento": "Sem departamento",
      "impacto": "",
-     "unico": true,
+     "unico": false,
      "atividades": [
       {
-       "id": "13879525809",
-       "nome": "Manifold Dosagem de Bicos Mespack A/B/C/D/E/F",
-       "status": "Programada",
+       "id": "13879570477",
+       "nome": "Sistema de Dosagem De Bicos Manifold Mespack E",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
-       "os": "",
-       "executantes": [],
+       "os": "26871",
+       "executantes": [
+        "Davison"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
         {
-         "quando": "2026-12-28 13:49",
+         "quando": "2026-12-28 13:51",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 13:51",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
         }
        ]
       }
