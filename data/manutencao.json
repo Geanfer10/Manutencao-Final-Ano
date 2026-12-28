@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 13:47",
+ "atualizado": "28/12/2026 13:49",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -234,7 +234,7 @@
     },
     {
      "id": "13852296497",
-     "nome": "Mespack E (Eletrica)",
+     "nome": "Manifold Desbobinador Mespack A/B/C/D/E/F",
      "departamento": "Elétrica",
      "impacto": "Alto Impacto",
      "unico": false,
