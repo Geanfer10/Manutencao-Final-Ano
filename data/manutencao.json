@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 11:41",
+ "atualizado": "28/12/2026 11:42",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1543,8 +1543,8 @@
        "id": "13878425831",
        "nome": "Revisão geral das cadenas TP-BJ 17",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "",
        "executantes": [
@@ -1572,12 +1572,13 @@
        "id": "13878425751",
        "nome": "Revisão geral das cadenas TP-BJ 18",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "",
        "executantes": [
-        "Cristiano Pereira de Andrade"
+        "Cristiano Pereira de Andrade",
+        "Alan Marques Jerônimo de Lima"
        ],
        "departamento": "",
        "impacto": "Crítico",
