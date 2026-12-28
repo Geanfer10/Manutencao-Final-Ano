@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 13:56",
+ "atualizado": "28/12/2026 13:58",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -395,6 +395,26 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Em Andamento → Concluída"
+        }
+       ]
+      },
+      {
+       "id": "13879604174",
+       "nome": "Conjunto Desbobinador \" Manifold \" Mespack F",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-28 13:58",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
         }
        ]
       }
