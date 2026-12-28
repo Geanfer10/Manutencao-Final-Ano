@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 12:08",
+ "atualizado": "28/12/2026 12:14",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -479,7 +479,7 @@
       {
        "id": "13753642849",
        "nome": "Revisão das engrenagens, Revisão dos rolamentos C/D",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "2026-12-22",
        "data_fim": "2026-12-22",
        "dias": "22/12",
@@ -493,6 +493,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 12:13",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
