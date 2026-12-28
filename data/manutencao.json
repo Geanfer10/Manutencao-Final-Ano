@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 13:58",
+ "atualizado": "28/12/2026 13:59",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -405,8 +405,10 @@
        "data": "",
        "data_fim": "",
        "dias": "",
-       "os": "",
-       "executantes": [],
+       "os": "26908",
+       "executantes": [
+        "Davison"
+       ],
        "departamento": "",
        "impacto": "Alto Impacto",
        "historico": [
