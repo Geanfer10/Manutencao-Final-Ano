@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 16:41",
+ "atualizado": "28/12/2026 16:58",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -3922,7 +3922,7 @@
       {
        "id": "13861502087",
        "nome": "Construção de parede sala de preparação",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -3944,6 +3944,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-28 16:58",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
