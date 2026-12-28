@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 13:54",
+ "atualizado": "28/12/2026 13:55",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -277,6 +277,94 @@
      "unico": false,
      "atividades": [
       {
+       "id": "13879616756",
+       "nome": "Conjunto Desbobinador \" Manifold \" Mespack A",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Davison"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-28 13:54",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13879527198",
+       "nome": "Conjunto Desbobinador \" Manifold \" Mespack B",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Davison"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-28 13:54",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13879574861",
+       "nome": "Conjunto Desbobinador \" Manifold \" Mespack C",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Davison"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-28 13:55",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13879527843",
+       "nome": "Conjunto Desbobinador \" Manifoild \" Mespack D",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Davison"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-28 13:55",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
        "id": "13852286539",
        "nome": "Conjunto Desbobinador \" Manifold \" Mespack E",
        "status": "Concluída",
@@ -307,46 +395,6 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Em Andamento → Concluída"
-        }
-       ]
-      },
-      {
-       "id": "13879616756",
-       "nome": "Conjunto Desbobinador \" Manifold \" Mespack A",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "",
-       "executantes": [],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-12-28 13:54",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13879527198",
-       "nome": "Conjunto Desbobinador \" Manifoild \" Mespack B",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "",
-       "executantes": [],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-12-28 13:54",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
         }
        ]
       }
