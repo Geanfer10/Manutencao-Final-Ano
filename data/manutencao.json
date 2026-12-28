@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 09:51",
+ "atualizado": "28/12/2026 09:52",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1326,7 +1326,9 @@
        "data_fim": "2026-12-28",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "José Aparecido Q. de Jesus"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
