@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 15:25",
+ "atualizado": "28/12/2026 15:28",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -3287,7 +3287,7 @@
       {
        "id": "13880264225",
        "nome": "Revisão motor esteira de retorno de sabugo",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-28",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -3303,13 +3303,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 15:28",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
         }
        ]
       },
       {
        "id": "13880270405",
        "nome": "Revisão motor da esteira de alimentação desgranadeiras",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -3323,6 +3329,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 15:28",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
         }
        ]
       }
