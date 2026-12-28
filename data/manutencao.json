@@ -3166,11 +3166,13 @@
        "id": "13880238581",
        "nome": "Revisão motor esteira de saida de sabugo das desgranadeiras",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-28",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "26915",
-       "executantes": [],
+       "executantes": [
+        "Aritoclecio"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
@@ -3192,11 +3194,13 @@
        "id": "13880238744",
        "nome": "Revisão motor da esteira de saida de residuo do triturador",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-28",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "26914",
-       "executantes": [],
+       "executantes": [
+        "Aritoclecio"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
