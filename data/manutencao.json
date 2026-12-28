@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 09:20",
+ "atualizado": "28/12/2026 09:46",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2941,11 +2941,13 @@
        "id": "13861020415",
        "nome": "Esteira alimentação desgranadeira",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-28",
+       "data_fim": "2026-12-28",
        "dias": "",
-       "os": "",
-       "executantes": [],
+       "os": "26891",
+       "executantes": [
+        "Marcelo Oliveira Faria"
+       ],
        "departamento": "",
        "impacto": "Alto Impacto",
        "historico": [
