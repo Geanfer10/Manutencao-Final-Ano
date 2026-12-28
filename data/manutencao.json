@@ -517,7 +517,7 @@
       {
        "id": "13879604174",
        "nome": "Conjunto Desbobinador \" Manifold \" Mespack F",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -533,6 +533,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 15:24",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
         }
        ]
       }
