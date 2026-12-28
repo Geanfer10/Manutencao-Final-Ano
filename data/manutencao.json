@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 09:52",
+ "atualizado": "28/12/2026 09:55",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -319,7 +319,7 @@
       {
        "id": "13568428120",
        "nome": "Revisão geral",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -335,6 +335,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 09:55",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       }
@@ -542,13 +548,13 @@
       {
        "id": "13568429059",
        "nome": "Revisão geral",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "26820",
        "executantes": [
-        "Edmar-Anderson"
+        "Lucimar-Levi"
        ],
        "departamento": "",
        "impacto": "Baixo Impacto",
@@ -558,6 +564,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 09:55",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       }
