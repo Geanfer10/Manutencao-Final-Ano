@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 15:17",
+ "atualizado": "28/12/2026 15:18",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -3234,6 +3234,26 @@
        "historico": [
         {
          "quando": "2026-12-28 15:16",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      },
+      {
+       "id": "13880270405",
+       "nome": "Revisão motor da esteira de alimentação desgranadeiras",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-28 15:18",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
