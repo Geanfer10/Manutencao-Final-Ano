@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 14:10",
+ "atualizado": "28/12/2026 14:49",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -235,8 +235,8 @@
     {
      "id": "13879525809",
      "nome": "Manifold Dosagem de Bicos Mespack A/B/C/D/E/F",
-     "departamento": "Sem departamento",
-     "impacto": "",
+     "departamento": "Elétrica",
+     "impacto": "Alto Impacto",
      "unico": false,
      "atividades": [
       {
@@ -251,7 +251,7 @@
         "Davison"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-28 14:06",
@@ -273,7 +273,7 @@
         "Davison"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-28 14:06",
@@ -295,7 +295,7 @@
         "Davison"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-28 14:06",
@@ -317,7 +317,7 @@
         "Davison"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-28 14:06",
@@ -339,7 +339,7 @@
         "Davison"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-28 13:51",
@@ -367,7 +367,7 @@
         "Davison"
        ],
        "departamento": "",
-       "impacto": "",
+       "impacto": "Alto Impacto",
        "historico": [
         {
          "quando": "2026-12-28 14:06",
