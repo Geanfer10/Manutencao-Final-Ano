@@ -1542,12 +1542,15 @@
       {
        "id": "13878425831",
        "nome": "Revisão geral das cadenas TP-BJ 17",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Cristiano Pereira de Andrade",
+        "Alan Marques Jerônimo de Lima"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
@@ -1556,18 +1559,26 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 11:41",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       },
       {
        "id": "13878425751",
-       "nome": "Revisão geral das cadenas TP-BJ 14",
-       "status": "Programada",
+       "nome": "Revisão geral das cadenas TP-BJ 18",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Cristiano Pereira de Andrade"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
@@ -1576,6 +1587,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 11:41",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
