@@ -1408,10 +1408,10 @@
        "id": "13877766374",
        "nome": "Revisão das cadenas TP-BJ12",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
        "dias": "",
-       "os": "",
+       "os": "26897",
        "executantes": [
         "Elizeu Fernandes da Cunha",
         "Elizan da Silva Queiroz"
