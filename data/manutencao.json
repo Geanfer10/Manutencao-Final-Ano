@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 15:15",
+ "atualizado": "28/12/2026 15:16",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -3165,11 +3165,11 @@
       {
        "id": "13880238581",
        "nome": "Revisão motor esteira de saida de sabugo das desgranadeiras",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
-       "os": "",
+       "os": "26915",
        "executantes": [],
        "departamento": "",
        "impacto": "Crítico",
@@ -3179,17 +3179,23 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 15:15",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       },
       {
        "id": "13880238744",
        "nome": "Revisão motor da esteira de saida de residuo do triturador",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
-       "os": "",
+       "os": "26914",
        "executantes": [],
        "departamento": "",
        "impacto": "Crítico",
@@ -3199,6 +3205,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 15:15",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
