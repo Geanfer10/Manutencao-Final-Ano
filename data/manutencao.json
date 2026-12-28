@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 15:16",
+ "atualizado": "28/12/2026 15:17",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -3215,6 +3215,28 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13880264225",
+       "nome": "Revisão motor esteira de retorno de sabugo",
+       "status": "Programada",
+       "data": "2026-12-28",
+       "data_fim": "2026-12-28",
+       "dias": "",
+       "os": "26889",
+       "executantes": [
+        "Aritoclecio"
+       ],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-28 15:16",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
         }
        ]
       }
