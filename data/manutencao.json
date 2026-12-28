@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 14:07",
+ "atualizado": "28/12/2026 14:08",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -247,7 +247,9 @@
        "data_fim": "2026-12-28",
        "dias": "",
        "os": "26909",
-       "executantes": [],
+       "executantes": [
+        "Davison"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
@@ -267,7 +269,9 @@
        "data_fim": "2026-12-28",
        "dias": "",
        "os": "26910",
-       "executantes": [],
+       "executantes": [
+        "Davison"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
@@ -283,11 +287,13 @@
        "id": "13879672541",
        "nome": "Sistema de Dosagem De Bicos Manifold Mespack C",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "26911",
-       "executantes": [],
+       "executantes": [
+        "Davison"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
@@ -303,11 +309,13 @@
        "id": "13879704430",
        "nome": "Sistema de Dosagem De Bicos Manifold Mespack D",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "26912",
-       "executantes": [],
+       "executantes": [
+        "Davison"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
@@ -351,8 +359,8 @@
        "id": "13879652386",
        "nome": "Sistema de Dosagem De Bicos Manifold Mespack F",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "26913",
        "executantes": [],
