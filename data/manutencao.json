@@ -243,8 +243,8 @@
        "id": "13879570477",
        "nome": "Sistema de Dosagem De Bicos Manifold Mespack E",
        "status": "Concluída",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-22",
        "dias": "",
        "os": "26871",
        "executantes": [
@@ -298,40 +298,6 @@
         },
         {
          "quando": "2026-12-22 08:26",
-         "quem": "Gean Carlos",
-         "tipo": "status",
-         "texto": "Sem status → Em Andamento"
-        },
-        {
-         "quando": "2026-12-23 10:56",
-         "quem": "Gean Carlos",
-         "tipo": "status",
-         "texto": "Em Andamento → Concluída"
-        }
-       ]
-      },
-      {
-       "id": "13853745750",
-       "nome": "Sistema de Dosagem De Bicos Manifold Mespack E",
-       "status": "Concluída",
-       "data": "2026-12-22",
-       "data_fim": "2026-12-22",
-       "dias": "",
-       "os": "26871",
-       "executantes": [
-        "Davison"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-12-22 11:47",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        },
-        {
-         "quando": "2026-12-22 11:47",
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
