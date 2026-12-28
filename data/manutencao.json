@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 09:48",
+ "atualizado": "28/12/2026 09:49",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1298,8 +1298,8 @@
        "id": "13877740143",
        "nome": "Revisão das cadenas TP-BJ08",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "",
        "executantes": [],
@@ -1318,8 +1318,8 @@
        "id": "13877724025",
        "nome": "Revisão das cadenas TP-BJ09",
        "status": "Programada",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "",
        "executantes": [],
