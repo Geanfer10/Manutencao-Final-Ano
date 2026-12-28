@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 08:49",
+ "atualizado": "28/12/2026 09:20",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2164,7 +2164,7 @@
       {
        "id": "13568420826",
        "nome": "Troca do branqueador da esteira de seleção 01 e retort",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2027-01-05",
        "dias": "22/12 a 05/01",
@@ -2183,6 +2183,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 09:19",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       }
