@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 15:57",
+ "atualizado": "28/12/2026 16:11",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -242,7 +242,7 @@
       {
        "id": "13879672529",
        "nome": "Sistema de Dosagem De Bicos Manifold Mespack A",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -258,13 +258,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 16:11",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       },
       {
        "id": "13879671411",
        "nome": "Sistema de Dosagem De Bicos Manifold Mespack B",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -280,13 +286,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 16:11",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       },
       {
        "id": "13879672541",
        "nome": "Sistema de Dosagem De Bicos Manifold Mespack C",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -302,13 +314,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 16:11",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       },
       {
        "id": "13879704430",
        "nome": "Sistema de Dosagem De Bicos Manifold Mespack D",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -324,6 +342,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 16:11",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       },
@@ -395,7 +419,7 @@
       {
        "id": "13879616756",
        "nome": "Conjunto Desbobinador \" Manifold \" Mespack A",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -411,13 +435,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 16:11",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       },
       {
        "id": "13879527198",
        "nome": "Conjunto Desbobinador \" Manifold \" Mespack B",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -433,13 +463,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 16:11",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       },
       {
        "id": "13879574861",
        "nome": "Conjunto Desbobinador \" Manifold \" Mespack C",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -455,13 +491,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 16:11",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       },
       {
        "id": "13879527843",
        "nome": "Conjunto Desbobinador \" Manifoild \" Mespack D",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -477,6 +519,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 16:11",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       },
