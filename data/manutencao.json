@@ -363,7 +363,9 @@
        "data_fim": "2026-12-28",
        "dias": "",
        "os": "26913",
-       "executantes": [],
+       "executantes": [
+        "Davison"
+       ],
        "departamento": "",
        "impacto": "",
        "historico": [
