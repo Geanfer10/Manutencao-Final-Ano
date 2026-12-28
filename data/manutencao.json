@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 15:19",
+ "atualizado": "28/12/2026 15:21",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1437,7 +1437,7 @@
       {
        "id": "13568479742",
        "nome": "Troca das engrenagens principais",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1454,13 +1454,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 15:20",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
       {
        "id": "13568479744",
        "nome": "Troca das roldanas",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1477,13 +1483,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 15:20",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
       {
        "id": "13568479746",
        "nome": "Troca das correntes",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1500,13 +1512,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 15:20",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
       {
        "id": "13568479747",
        "nome": "Troca das guias",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1523,6 +1541,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 15:20",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       }
@@ -2092,7 +2116,7 @@
       {
        "id": "13754119677",
        "nome": "Revisão do sistema de visão",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -2109,6 +2133,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-28 15:21",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       }
