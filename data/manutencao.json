@@ -1302,7 +1302,11 @@
        "data_fim": "2026-12-28",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "José Aparecido Q. de Jesus",
+        "Weder da Silva Vieira",
+        "José Rafael C. Caixeta"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
