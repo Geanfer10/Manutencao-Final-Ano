@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 15:18",
+ "atualizado": "28/12/2026 15:19",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -696,6 +696,18 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2026-12-28 15:19",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Concluída → Em Andamento"
+        },
+        {
+         "quando": "2026-12-28 15:19",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
