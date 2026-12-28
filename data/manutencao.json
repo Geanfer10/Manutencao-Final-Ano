@@ -233,6 +233,35 @@
      ]
     },
     {
+     "id": "13879525809",
+     "nome": "Manifold Dosagem de Bicos Mespack A/B/C/D/E/F",
+     "departamento": "Sem departamento",
+     "impacto": "",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13879525809",
+       "nome": "Manifold Dosagem de Bicos Mespack A/B/C/D/E/F",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "",
+       "historico": [
+        {
+         "quando": "2026-12-28 13:49",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        }
+       ]
+      }
+     ]
+    },
+    {
      "id": "13852296497",
      "nome": "Manifold Desbobinador Mespack A/B/C/D/E/F",
      "departamento": "Elétrica",
