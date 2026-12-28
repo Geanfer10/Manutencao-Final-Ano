@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 09:49",
+ "atualizado": "28/12/2026 09:50",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1345,7 +1345,7 @@
      "atividades": [
       {
        "id": "13753492107",
-       "nome": "Revisão geral das cadenas",
+       "nome": "Revisão das cadenas TP-BJ11",
        "status": "Em Andamento",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
@@ -1369,6 +1369,26 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13877766374",
+       "nome": "Revisão das cadenas TP-BJ12",
+       "status": "Programada",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-28 09:49",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
         }
        ]
       }
