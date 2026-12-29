@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 23:44",
+ "atualizado": "29/12/2026 10:20",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1727,7 +1727,7 @@
       {
        "id": "13753492107",
        "nome": "Revisão das cadenas TP-BJ11",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1750,13 +1750,19 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2026-12-29 09:58",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
       {
        "id": "13877766374",
        "nome": "Revisão das cadenas TP-BJ12",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1785,6 +1791,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-29 09:58",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
@@ -2325,6 +2337,136 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Em Andamento → Concluída"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13884729225",
+     "nome": "Mespack R1 (Eletrica)",
+     "departamento": "Elétrica",
+     "impacto": "Alto Impacto",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13884728017",
+       "nome": "Manifold Dosagem de bicos",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "26920",
+       "executantes": [
+        "Davison"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-29 09:46",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 09:46",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13884724117",
+       "nome": "Manifold Desbobinador",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "26922",
+       "executantes": [
+        "Davison"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-29 09:46",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 09:46",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13884729417",
+     "nome": "Mespack R2 (Eletrica)",
+     "departamento": "Elétrica",
+     "impacto": "Alto Impacto",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13884729359",
+       "nome": "Manifold Dosagem de bicos",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "26921",
+       "executantes": [
+        "Davison"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-29 09:46",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 09:46",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13884738832",
+       "nome": "Manifold Desbobinador",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "26923",
+       "executantes": [
+        "Davison"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-29 09:46",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 09:46",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
@@ -3297,7 +3439,7 @@
       {
        "id": "13880238581",
        "nome": "Revisão motor esteira de saida de sabugo das desgranadeiras",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-28",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -3319,13 +3461,19 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-29 09:20",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
       {
        "id": "13880238744",
        "nome": "Revisão motor da esteira de saida de residuo do triturador",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-28",
        "data_fim": "2026-12-28",
        "dias": "",
@@ -3347,6 +3495,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-29 09:20",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
@@ -3403,6 +3557,62 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Concluída"
+        }
+       ]
+      },
+      {
+       "id": "13884618115",
+       "nome": "REVISÃO DO MOTOR DA ROSCA SEM FIM PICADOR DE PALHA",
+       "status": "Em Andamento",
+       "data": "2026-12-29",
+       "data_fim": "2026-12-29",
+       "dias": "",
+       "os": "26918",
+       "executantes": [
+        "Aritoclecio"
+       ],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-29 09:20",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 09:20",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13884609548",
+       "nome": "Revisão no motor da esteira elevatória alimentação dos picadores",
+       "status": "Em Andamento",
+       "data": "2026-12-29",
+       "data_fim": "2026-12-29",
+       "dias": "",
+       "os": "26919",
+       "executantes": [
+        "Aritoclecio"
+       ],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-29 09:22",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 09:22",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
@@ -3505,6 +3715,34 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13884533293",
+       "nome": "Elevador de palha",
+       "status": "Em Andamento",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-29",
+       "dias": "22/12 a 05/01",
+       "os": "",
+       "executantes": [
+        "Marcelo Oliveira Faria"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-29 09:02",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 09:02",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
