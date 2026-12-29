@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12/2026 10:41",
+ "atualizado": "29/12/2026 10:50",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -4485,7 +4485,7 @@
       {
        "id": "13740353346",
        "nome": "Limpeza",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -4501,6 +4501,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 10:50",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       }
@@ -4547,7 +4553,7 @@
       {
        "id": "13763805883",
        "nome": "Artmec inspeção nos vasos de pressão",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-28",
        "data_fim": "2026-12-29",
        "dias": "",
@@ -4561,6 +4567,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 10:50",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
         }
        ]
       }
