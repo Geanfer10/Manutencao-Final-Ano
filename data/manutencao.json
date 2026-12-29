@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12/2026 10:39",
+ "atualizado": "29/12/2026 10:41",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -4374,6 +4374,43 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13885005942",
+     "nome": "Embutir tubulação de dreno dos desaguadores do milho",
+     "departamento": "Const.Civil",
+     "impacto": "Baixo Impacto",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13885005942",
+       "nome": "Embutir tubulação de dreno dos desaguadores do milho",
+       "status": "Concluída",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "João Carlos"
+       ],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-29 10:40",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 10:40",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
         }
        ]
       }
