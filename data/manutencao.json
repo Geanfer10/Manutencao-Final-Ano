@@ -2555,11 +2555,14 @@
        "id": "13884970395",
        "nome": "Revisão Esteira transporte de pilhas TP-PL1",
        "status": "Concluída",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu Fernandes da Cunha",
+        "Weder da Silva Vieira"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
@@ -2585,7 +2588,10 @@
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Elizeu Fernandes da Cunha",
+        "Weder da Silva Vieira"
+       ],
        "departamento": "",
        "impacto": "Crítico",
        "historico": [
