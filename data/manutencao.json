@@ -4343,6 +4343,41 @@
        ]
       }
      ]
+    },
+    {
+     "id": "13884977875",
+     "nome": "Fabricação de Canaleta para escoamento de água do despalhamento",
+     "departamento": "Const.Civil",
+     "impacto": "Baixo Impacto",
+     "unico": true,
+     "atividades": [
+      {
+       "id": "13884977875",
+       "nome": "Fabricação de Canaleta para escoamento de água do despalhamento",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Baixo Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-29 10:39",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 10:39",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
+        }
+       ]
+      }
+     ]
     }
    ]
   },
