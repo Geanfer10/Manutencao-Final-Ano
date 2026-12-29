@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12/2026 10:20",
+ "atualizado": "29/12/2026 10:38",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1627,16 +1627,15 @@
      "atividades": [
       {
        "id": "13753492105",
-       "nome": "Revisão das cadenas TP-BJ07",
+       "nome": "Revisão das cadenas TP-BJ10",
        "status": "Em Andamento",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "22, 26, 27 e 28/12",
        "os": "26829",
        "executantes": [
-        "José Aparecido Q. de Jesus",
-        "Weder da Silva Vieira",
-        "José Rafael C. Caixeta"
+        "Marivanrley Divino Barbosa",
+        "Elizan da Silva Queiroz"
        ],
        "departamento": "",
        "impacto": "Crítico",
@@ -1664,9 +1663,8 @@
        "dias": "22, 26, 27 e 28/12",
        "os": "26892",
        "executantes": [
-        "José Aparecido Q. de Jesus",
-        "Weder da Silva Vieira",
-        "José Rafael C. Caixeta"
+        "Marivanrley Divino Barbosa",
+        "Elizan da Silva Queiroz"
        ],
        "departamento": "",
        "impacto": "Crítico",
@@ -1694,9 +1692,8 @@
        "dias": "22, 26, 27 e 28/12",
        "os": "26895",
        "executantes": [
-        "José Aparecido Q. de Jesus",
-        "José Rafael C. Caixeta",
-        "Weder da Silva Vieira"
+        "Marivanrley Divino Barbosa",
+        "Elizan da Silva Queiroz"
        ],
        "departamento": "",
        "impacto": "Crítico",
@@ -1712,6 +1709,35 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        }
+       ]
+      },
+      {
+       "id": "13884959501",
+       "nome": "Revisão Elevador TF-BJ4",
+       "status": "Concluída",
+       "data": "2026-12-22",
+       "data_fim": "2026-12-23",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Marivanrley Divino Barbosa",
+        "Elizan da Silva Queiroz"
+       ],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-29 10:32",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 10:32",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
         }
        ]
       }
@@ -1733,8 +1759,8 @@
        "dias": "23, 26, 27 e 28/12",
        "os": "26896",
        "executantes": [
-        "Elizeu Fernandes da Cunha",
-        "Elizan da Silva Queiroz"
+        "Gian Carlos da Silva Santos",
+        "Anderson Pereira de Andrade"
        ],
        "departamento": "",
        "impacto": "Crítico",
@@ -1768,8 +1794,8 @@
        "dias": "23, 26, 27 e 28/12",
        "os": "26897",
        "executantes": [
-        "Elizeu Fernandes da Cunha",
-        "Elizan da Silva Queiroz"
+        "Gian Carlos da Silva Santos",
+        "Anderson Pereira de Andrade"
        ],
        "departamento": "",
        "impacto": "Crítico",
@@ -1812,7 +1838,7 @@
       {
        "id": "13753492135",
        "nome": "Revisão geral das cadenas TP-BJ 14",
-       "status": "Em Andamento",
+       "status": "Programada",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1835,13 +1861,19 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2026-12-29 10:31",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Programada"
         }
        ]
       },
       {
        "id": "13861360588",
        "nome": "Revisão geral das cadenas TP-BJ 15",
-       "status": "Em Andamento",
+       "status": "Programada",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1864,6 +1896,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-29 10:31",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Programada"
         }
        ]
       }
@@ -1871,45 +1909,15 @@
     },
     {
      "id": "13753510898",
-     "nome": "Cadenas TP-BJ 16, 17 e 18 (TP-BJ 03, 04 E 05)",
+     "nome": "Cadenas TP-BJ 17 / PL3, PL4 E PL5",
      "departamento": "Mecânica",
      "impacto": "Crítico",
      "unico": false,
      "atividades": [
       {
-       "id": "13753492137",
-       "nome": "Revisão geral das cadenas TP-BJ 16",
-       "status": "Em Andamento",
-       "data": "2026-12-23",
-       "data_fim": "2026-12-28",
-       "dias": "23, 26, 27 e 28/12",
-       "os": "26900",
-       "executantes": [
-        "Cristiano Pereira de Andrade",
-        "Alan Marques Jerônimo de Lima",
-        "Marivanrley Divino Barbosa"
-       ],
-       "departamento": "",
-       "impacto": "Crítico",
-       "historico": [
-        {
-         "quando": "2026-12-09 14:03",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        },
-        {
-         "quando": "2026-12-23 10:24",
-         "quem": "Gean Carlos",
-         "tipo": "status",
-         "texto": "Programada → Em Andamento"
-        }
-       ]
-      },
-      {
        "id": "13878425831",
        "nome": "Revisão geral das cadenas TP-BJ 17",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1932,17 +1940,23 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-29 10:35",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
       {
-       "id": "13878425751",
-       "nome": "Revisão geral das cadenas TP-BJ 18",
-       "status": "Em Andamento",
+       "id": "13884952722",
+       "nome": "Revisão Esteira transporte de pilhas TP-PL5",
+       "status": "Concluída",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
-       "dias": "23, 26, 27 e 28/12",
-       "os": "26902",
+       "dias": "",
+       "os": "",
        "executantes": [
         "Cristiano Pereira de Andrade",
         "Alan Marques Jerônimo de Lima"
@@ -1951,16 +1965,74 @@
        "impacto": "Crítico",
        "historico": [
         {
-         "quando": "2026-12-28 11:41",
+         "quando": "2026-12-29 10:34",
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
         },
         {
-         "quando": "2026-12-28 11:41",
+         "quando": "2026-12-29 10:35",
          "quem": "Gean Carlos",
          "tipo": "status",
-         "texto": "Sem status → Em Andamento"
+         "texto": "Sem status → Concluída"
+        }
+       ]
+      },
+      {
+       "id": "13884950356",
+       "nome": "Revisão Esteira transporte de pilhas TP-PL4",
+       "status": "Concluída",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Cristiano Pereira de Andrade",
+        "Alan Marques Jerônimo de Lima"
+       ],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-29 10:34",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 10:35",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
+        }
+       ]
+      },
+      {
+       "id": "13884972932",
+       "nome": "Revisão Esteira transporte de pilhas TP-PL3",
+       "status": "Concluída",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-28",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Cristiano Pereira de Andrade",
+        "Alan Marques Jerônimo de Lima"
+       ],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-29 10:34",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 10:35",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
         }
        ]
       }
@@ -2464,6 +2536,67 @@
         },
         {
          "quando": "2026-12-29 09:46",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "13884973181",
+     "nome": "Cadenas TP-PL1 E TP-PL2",
+     "departamento": "Mecânica",
+     "impacto": "Crítico",
+     "unico": false,
+     "atividades": [
+      {
+       "id": "13884970395",
+       "nome": "Revisão Esteira transporte de pilhas TP-PL1",
+       "status": "Concluída",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-29 10:37",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 10:37",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
+        }
+       ]
+      },
+      {
+       "id": "13884971039",
+       "nome": "Revisão Esteira transporte de pilhas TP-PL2",
+       "status": "Em Andamento",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [],
+       "departamento": "",
+       "impacto": "Crítico",
+       "historico": [
+        {
+         "quando": "2026-12-29 10:37",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 10:37",
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
