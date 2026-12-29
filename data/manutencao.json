@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12/2026 10:59",
+ "atualizado": "29/12/2026 11:06",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2868,12 +2868,14 @@
       {
        "id": "13885138110",
        "nome": "Revisão Mecânica Shirinkadeira 01",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Lucimar-Levi"
+       ],
        "departamento": "",
        "impacto": "Alto Impacto",
        "historico": [
@@ -2882,18 +2884,26 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 11:06",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       },
       {
        "id": "13885186972",
        "nome": "Revisão Mecânica Shirinkadeira 02",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
        "os": "",
-       "executantes": [],
+       "executantes": [
+        "Lucimar-Levi"
+       ],
        "departamento": "",
        "impacto": "Alto Impacto",
        "historico": [
@@ -2902,6 +2912,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 11:06",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Em Andamento"
         }
        ]
       }
