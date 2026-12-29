@@ -2556,7 +2556,7 @@
        "nome": "Revisão Esteira transporte de pilhas TP-PL1",
        "status": "Concluída",
        "data": "2026-12-23",
-       "data_fim": "2026-12-28",
+       "data_fim": "2026-12-29",
        "dias": "",
        "os": "",
        "executantes": [
@@ -2584,8 +2584,8 @@
        "id": "13884971039",
        "nome": "Revisão Esteira transporte de pilhas TP-PL2",
        "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "data": "2026-12-23",
+       "data_fim": "2026-12-29",
        "dias": "",
        "os": "",
        "executantes": [
