@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 16:58",
+ "atualizado": "28/12/2026 23:44",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -3961,37 +3961,6 @@
    "nome": "Utilidades",
    "cor": "#cab641",
    "maquinas": [
-    {
-     "id": "13740334315",
-     "nome": "Retirada de lenha em sobradinho",
-     "departamento": "Utilidades",
-     "impacto": "Baixo Impacto",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13740325168",
-       "nome": "Buscar lenha",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "",
-       "executantes": [
-        "Equipe Geral"
-       ],
-       "departamento": "",
-       "impacto": "Baixo Impacto",
-       "historico": [
-        {
-         "quando": "2026-12-08 09:20",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
     {
      "id": "13740330837",
      "nome": "Caldeiras",
