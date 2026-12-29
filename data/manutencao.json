@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12/2026 10:50",
+ "atualizado": "29/12/2026 10:51",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -4454,7 +4454,7 @@
       {
        "id": "13740312430",
        "nome": "Limpeza caldeira H-Bremmer",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -4470,6 +4470,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-29 10:50",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       }
