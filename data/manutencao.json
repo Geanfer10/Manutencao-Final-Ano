@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12/2026 16:39",
+ "atualizado": "30/12/2026 16:40",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -4458,7 +4458,7 @@
       {
        "id": "13740353923",
        "nome": "Limpeza de caixa d'agua potavel-Industrial-Clarificada",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "2026-12-30",
        "data_fim": "2026-12-30",
        "dias": "",
@@ -4474,6 +4474,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-30 16:39",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       }
