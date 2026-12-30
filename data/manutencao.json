@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12/2026 13:46",
+ "atualizado": "30/12/2026 14:22",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1892,7 +1892,7 @@
       {
        "id": "13740192140",
        "nome": "Troca modulos da esteira",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1906,13 +1906,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-30 14:22",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       },
       {
        "id": "13740163745",
        "nome": "Verificar engrenagem",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1926,13 +1932,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-30 14:22",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       },
       {
        "id": "13740192382",
        "nome": "Verificar rolamentos",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1946,13 +1958,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-30 14:22",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       },
       {
        "id": "13740192301",
        "nome": "Verificar MotorRedutor",
-       "status": "Programada",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1966,6 +1984,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-30 14:22",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Concluída"
         }
        ]
       }
