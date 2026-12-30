@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12/2026 00:13",
+ "atualizado": "30/12/2026 08:51",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -46,192 +46,6 @@
    "nome": "Linha Atomatados",
    "cor": "#D32F2F",
    "maquinas": [
-    {
-     "id": "13568408830",
-     "nome": "Mespack E (Mecânica)",
-     "departamento": "Mecânica",
-     "impacto": "Alto Impacto",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13568486845",
-       "nome": "Revisão do carro móvel",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "26805",
-       "executantes": [
-        "Weder-Marivarley"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:42",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568486847",
-       "nome": "Revisão do bico de dosagem",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "26806",
-       "executantes": [
-        "Weder-Marivarley"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:42",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568486848",
-       "nome": "Revisão do esticador",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "26809",
-       "executantes": [
-        "Weder-Marivarley"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:42",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568486849",
-       "nome": "Revisão da mordaça superior",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "26810",
-       "executantes": [
-        "Weder-Marivarley"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:42",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568486850",
-       "nome": "Revisão da faca",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "26811",
-       "executantes": [
-        "Weder-Marivarley"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:42",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568554690",
-       "nome": "Esteira taliscada",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "26812",
-       "executantes": [
-        "Weder-Marivarley"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:46",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568475006",
-       "nome": "Empurrador de embalagem",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "26813",
-       "executantes": [
-        "Weder-Marivarley"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:46",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      },
-      {
-       "id": "13568489975",
-       "nome": "Esteira indexada",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "26814",
-       "executantes": [
-        "Weder",
-        "Weder-Marivarley"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-11-17 09:46",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
     {
      "id": "13879525809",
      "nome": "Manifold Dosagem de Bicos Mespack A/B/C/D/E/F",
@@ -780,9 +594,9 @@
       {
        "id": "13753642849",
        "nome": "Revisão das engrenagens, Revisão dos rolamentos C/D",
-       "status": "Em Andamento",
-       "data": "",
-       "data_fim": "",
+       "status": "Concluída",
+       "data": "2026-12-29",
+       "data_fim": "2026-12-29",
        "dias": "",
        "os": "26835",
        "executantes": [],
@@ -800,6 +614,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2026-12-30 08:51",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
