@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12/2026 08:51",
+ "atualizado": "30/12/2026 08:52",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1323,7 +1323,7 @@
       {
        "id": "13568479742",
        "nome": "Troca das engrenagens principais",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1346,6 +1346,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2026-12-30 08:51",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
@@ -1381,7 +1387,7 @@
       {
        "id": "13568479746",
        "nome": "Troca das correntes",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1404,13 +1410,19 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2026-12-30 08:52",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
       {
        "id": "13568479747",
        "nome": "Troca das guias",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1433,6 +1445,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2026-12-30 08:52",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
@@ -2403,7 +2421,7 @@
       {
        "id": "13884971039",
        "nome": "Revisão Esteira transporte de pilhas TP-PL2",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-23",
        "data_fim": "2026-12-29",
        "dias": "",
@@ -2426,6 +2444,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-30 08:52",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
