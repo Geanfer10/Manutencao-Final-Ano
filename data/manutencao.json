@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12/2026 16:40",
+ "atualizado": "30/12/2026 16:42",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -4406,6 +4406,34 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Concluída"
+        }
+       ]
+      },
+      {
+       "id": "13895324714",
+       "nome": "Montagem Valvulas caldeira Secamac Descarga de fundo",
+       "status": "Concluída",
+       "data": "",
+       "data_fim": "",
+       "dias": "",
+       "os": "",
+       "executantes": [
+        "Cristiano Pereira de Andrade"
+       ],
+       "departamento": "",
+       "impacto": "Alto Impacto",
+       "historico": [
+        {
+         "quando": "2026-12-30 16:42",
+         "quem": "Gean Carlos",
+         "tipo": "criou",
+         "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2026-12-30 16:42",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Sem status → Concluída"
         }
        ]
       }
