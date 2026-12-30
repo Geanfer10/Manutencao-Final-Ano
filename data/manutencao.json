@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12/2026 15:43",
+ "atualizado": "30/12/2026 16:39",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -4524,7 +4524,7 @@
       {
        "id": "13877962933",
        "nome": "limpeza da piscina de decantação",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -4544,6 +4544,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Sem status → Em Andamento"
+        },
+        {
+         "quando": "2026-12-30 16:39",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
