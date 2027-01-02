@@ -920,7 +920,7 @@
       {
        "id": "13568482586",
        "nome": "Revisão do bico de dosagem",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -936,13 +936,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
       {
        "id": "13568482587",
        "nome": "Revisão do esticador",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -958,13 +964,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
       {
        "id": "13568482588",
        "nome": "Revisão da mordaça superior",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -980,13 +992,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
       {
        "id": "13568482589",
        "nome": "Revisão da faca",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1002,13 +1020,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
       {
        "id": "13568482591",
        "nome": "Revisão do mexedor",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1024,13 +1048,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
       {
        "id": "13568482592",
        "nome": "Revisão da mordaça vertical",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1046,6 +1076,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       }
@@ -1061,7 +1097,7 @@
       {
        "id": "13568482594",
        "nome": "Revisão do carro móvel",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1077,13 +1113,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
       {
        "id": "13568482595",
        "nome": "Revisão do bico de dosagem",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1099,13 +1141,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
       {
        "id": "13568482596",
        "nome": "Revisão do esticador",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1121,13 +1169,19 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
       {
        "id": "13568482725",
        "nome": "Revisão da mordaça superior",
-       "status": "Programada",
+       "status": "Em Andamento",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -1143,6 +1197,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
@@ -1165,6 +1225,12 @@
          "quem": "Gean Carlos",
          "tipo": "criou",
          "texto": "Atividade cadastrada"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Programada → Em Andamento"
         }
        ]
       },
