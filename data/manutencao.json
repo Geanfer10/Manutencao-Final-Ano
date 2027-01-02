@@ -1,5 +1,5 @@
 {
- "atualizado": "02/01/2027 08:38",
+ "atualizado": "02/01/2027 08:39",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -1367,6 +1367,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
@@ -1417,7 +1423,7 @@
       {
        "id": "13568479744",
        "nome": "Troca das roldanas",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-23",
        "data_fim": "2026-12-28",
        "dias": "23, 26, 27 e 28/12",
@@ -1440,6 +1446,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
@@ -1525,7 +1537,7 @@
       {
        "id": "13753492105",
        "nome": "Revisão das cadenas TP-BJ10",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "22, 26, 27 e 28/12",
@@ -1548,13 +1560,19 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
       {
        "id": "13877740143",
        "nome": "Revisão das cadenas TP-BJ08",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "22, 26, 27 e 28/12",
@@ -1577,13 +1595,19 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
       {
        "id": "13877724025",
        "nome": "Revisão das cadenas TP-BJ09",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "2026-12-22",
        "data_fim": "2026-12-28",
        "dias": "22, 26, 27 e 28/12",
@@ -1606,6 +1630,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2027-01-02 08:38",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       },
