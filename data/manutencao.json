@@ -1,5 +1,5 @@
 {
- "atualizado": "01/01/2027 20:10",
+ "atualizado": "02/01/2027 08:38",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -754,37 +754,6 @@
         "Cláudio",
         "Ryan",
         "Fernando"
-       ],
-       "departamento": "",
-       "impacto": "Alto Impacto",
-       "historico": [
-        {
-         "quando": "2026-12-10 13:26",
-         "quem": "Gean Carlos",
-         "tipo": "criou",
-         "texto": "Atividade cadastrada"
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "13762629422",
-     "nome": "Pneumática das Mespacks A, B, C, D, E e F",
-     "departamento": "Elétrica",
-     "impacto": "Alto Impacto",
-     "unico": false,
-     "atividades": [
-      {
-       "id": "13762681151",
-       "nome": "Preventiva pneumática das Mespacks A, B, C, D, E e F",
-       "status": "Programada",
-       "data": "",
-       "data_fim": "",
-       "dias": "",
-       "os": "",
-       "executantes": [
-        "Davison"
        ],
        "departamento": "",
        "impacto": "Alto Impacto",
