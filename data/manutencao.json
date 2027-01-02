@@ -1,5 +1,5 @@
 {
- "atualizado": "02/01/2027 08:39",
+ "atualizado": "02/01/2027 12:57",
  "board_url": "https://messigean18s-team.monday.com/boards/18440329593",
  "linhas": [
   {
@@ -2217,7 +2217,7 @@
       {
        "id": "13754119677",
        "nome": "Revisão do sistema de visão",
-       "status": "Em Andamento",
+       "status": "Concluída",
        "data": "",
        "data_fim": "",
        "dias": "",
@@ -2240,6 +2240,12 @@
          "quem": "Gean Carlos",
          "tipo": "status",
          "texto": "Programada → Em Andamento"
+        },
+        {
+         "quando": "2027-01-02 08:39",
+         "quem": "Gean Carlos",
+         "tipo": "status",
+         "texto": "Em Andamento → Concluída"
         }
        ]
       }
